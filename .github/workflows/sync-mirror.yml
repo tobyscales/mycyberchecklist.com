@@ -1,0 +1,91 @@
+name: Sync to The Cyber Safety Guide
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: sync-mirror
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout primary repository
+        uses: actions/checkout@v4
+
+      - name: Stage and rebrand static site
+        run: |
+          rm -rf /tmp/mirror_stage
+          mkdir -p /tmp/mirror_stage
+          rsync -a \
+            --exclude='.git' \
+            --exclude='.github' \
+            --exclude='CNAME' \
+            ./ /tmp/mirror_stage/
+
+          python3 - <<'PY'
+          from pathlib import Path
+
+          stage = Path('/tmp/mirror_stage')
+
+          index_path = stage / 'index.html'
+          html = index_path.read_text(encoding='utf-8')
+          replacements = [
+              ('<title>MyCyberChecklist.com</title>', '<title>The Cyber Safety Guide</title>'),
+              ('<h1 id="site-title">MyCyberChecklist.com</h1>', '<h1 id="site-title">The Cyber Safety Guide</h1>'),
+              ('content="MyCyberChecklist.com"', 'content="The Cyber Safety Guide"'),
+              ('https://mycyberchecklist.com/', 'https://thecybersafetyguide.com/'),
+          ]
+          for old, new in replacements:
+              assert old in html, f'Expected string not found in index.html: {old}'
+              html = html.replace(old, new)
+          index_path.write_text(html, encoding='utf-8')
+
+          readme_path = stage / 'README.md'
+          if readme_path.exists():
+              readme = readme_path.read_text(encoding='utf-8')
+              readme = readme.replace('# MyCyberChecklist.com', '# The Cyber Safety Guide', 1)
+              readme_path.write_text(readme, encoding='utf-8')
+
+          (stage / 'CNAME').write_text('thecybersafetyguide.com\n', encoding='utf-8')
+          PY
+
+      - name: Push to mirror repository
+        env:
+          MIRROR_DEPLOY_KEY: ${{ secrets.MIRROR_DEPLOY_KEY }}
+          SOURCE_SHA: ${{ github.sha }}
+        run: |
+          mkdir -p ~/.ssh
+          chmod 700 ~/.ssh
+          printf '%s\n' "$MIRROR_DEPLOY_KEY" > ~/.ssh/mirror_deploy_key
+          chmod 600 ~/.ssh/mirror_deploy_key
+          ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts
+
+          export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/mirror_deploy_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes"
+          SOURCE_MSG="$(git log -1 --pretty=%s)"
+
+          rm -rf /tmp/mirror_repo
+          git clone git@github.com:tobyscales/thecybersafetyguide.com.git /tmp/mirror_repo
+          cd /tmp/mirror_repo
+          git checkout main 2>/dev/null || git checkout -b main
+
+          rsync -a --delete --exclude='.git' /tmp/mirror_stage/ /tmp/mirror_repo/
+
+          git config user.name "Toby Scales"
+          git config user.email "tobyscales@users.noreply.github.com"
+          git add -A
+
+          if git diff --cached --quiet; then
+            echo "Mirror is already up to date."
+            exit 0
+          fi
+
+          git commit -m "Sync from mycyberchecklist.com (${SOURCE_SHA:0:7}): ${SOURCE_MSG}"
+          git push -u origin main
