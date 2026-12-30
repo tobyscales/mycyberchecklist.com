@@ -8,13 +8,13 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Gmail / Google",
         "sections": [
           {
-            "title": "1. Audit Devices, Activity & Recovery",
+            "title": "1. Check Devices, Activity & Recovery",
             "subtitle": "Kick out unfamiliar sessions and verify your recovery phone & email.",
             "linkLabel": "Open Google Security Checkup",
             "url": "https://myaccount.google.com/security-checkup",
             "screenshot": "assets/howto/email-google-security-checkup.webp",
             "screenshotAlt": "Illustration: Google Security Checkup showing Your devices Sign out button, Recent security activity, and Sign-in and recovery checks",
-            "caption": "myaccount.google.com/security-checkup — audit devices, 28-day activity, and recovery details.",
+            "caption": "myaccount.google.com/security-checkup: check devices, 28-day activity, and recovery details.",
             "steps": [
               {
                 "badge": "1",
@@ -60,8 +60,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Audit Filters and Blocked Addresses:",
-                "text": "Click the Filters and Blocked Addresses tab to the left and delete any filter you didn’t create—especially rules set to “Skip the Inbox,” “Delete it,” or “Forward it to.”"
+                "lead": "Check Filters and Blocked Addresses:",
+                "text": "Click the Filters and Blocked Addresses tab to the left and delete any filter you didn’t create, especially rules set to “Skip the Inbox,” “Delete it,” or “Forward it to.”"
               },
               {
                 "badge": "3",
@@ -78,13 +78,13 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Apple / iCloud",
         "sections": [
           {
-            "title": "Audit Trusted Devices & Account Recovery",
+            "title": "Check Trusted Devices & Account Recovery",
             "subtitle": "Remove unknown hardware and confirm Two-Factor Authentication & Recovery Contacts.",
             "linkLabel": "Open Apple Devices",
             "url": "https://account.apple.com/account/manage/section/devices",
             "screenshot": "assets/howto/email-apple-devices.webp",
             "screenshotAlt": "Illustration: Apple Account Devices screen showing Remove from account button, Sign-In and Security sidebar, and iPhone/Mac Recovery Contacts path",
-            "caption": "account.apple.com — review every device tied to your Apple Account & iCloud Mail.",
+            "caption": "account.apple.com: review every device tied to your Apple Account & iCloud Mail.",
             "steps": [
               {
                 "badge": "1",
@@ -119,7 +119,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "url": "https://account.live.com/Activity",
             "screenshot": "assets/howto/email-microsoft-activity.webp",
             "screenshotAlt": "Illustration: Microsoft Recent activity screen highlighting This wasn’t me button, Secure your account banner, and routine sign-in rows",
-            "caption": "account.live.com/Activity — review Unusual activity and 30-day sign-in logs.",
+            "caption": "account.live.com/Activity: review Unusual activity and 30-day sign-in logs.",
             "steps": [
               {
                 "badge": "1",
@@ -131,7 +131,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
                 "badge": "2",
                 "tone": "amber",
                 "lead": "Click Secure your account:",
-                "text": "Follow the Secure your account prompt to rotate your password, verify MFA methods, and trigger Sign out everywhere."
+                "text": "Follow the Secure your account prompt to change your password, verify MFA methods, and trigger Sign out everywhere."
               },
               {
                 "badge": "3",
@@ -170,7 +170,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/sim-verizon.webp",
             "screenshotAlt": "Illustration: My Verizon Number Lock screen showing Edit button, per-line On/Off toggles, Save changes, and SIM Protection sidebar item",
-            "caption": "verizon.com/digital/nsa/secure/ui/acct/privacy/numberlock — Account › Account settings › Security settings.",
+            "caption": "verizon.com/digital/nsa/secure/ui/acct/privacy/numberlock: Account › Account settings › Security settings.",
             "steps": [
               {
                 "badge": "1",
@@ -256,13 +256,13 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/sim-tmobile.webp",
             "screenshotAlt": "Illustration: T-Mobile Magenta web portal showing Privacy & notifications › SIM protection master toggle for all lines and Save changes button",
-            "caption": "t-mobile.com/my-account/settings/security/fraud-block/sim-swap — SIM protection & Port Out Protection.",
+            "caption": "t-mobile.com/my-account/settings/security/fraud-block/sim-swap: SIM protection & Port Out Protection.",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
                 "lead": "Toggle SIM protection for all lines On:",
-                "text": "You land directly on T-Mobile’s SIM swap security page — flip the master switch “Toggle SIM protection for all lines in this account” to On."
+                "text": "You land directly on T-Mobile’s SIM swap security page. Flip the master switch “Toggle SIM protection for all lines in this account” to On."
               },
               {
                 "badge": "2",
@@ -291,7 +291,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "url": "https://fi.google.com/account#settings/privacy",
             "screenshot": "assets/howto/sim-googlefi.webp",
             "screenshotAlt": "Illustration: Google Fi Wireless web dashboard showing left member sidebar, Phone settings › Privacy & security, Sign in to manage Number lock link, and toggle",
-            "caption": "fi.google.com/account#settings/privacy — Phone settings › Privacy & security.",
+            "caption": "fi.google.com/account#settings/privacy: Phone settings › Privacy & security.",
             "steps": [
               {
                 "badge": "1",
@@ -319,7 +319,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
     "tip": "Store your carrier Account PIN in your password manager right alongside your carrier login so you can temporarily unlock your line in seconds when upgrading phones."
   },
   "enable-mfa": {
-    "why": "Multi-factor authentication stops over 99% of automated password attacks. Passkeys and hardware keys go one step further—they are cryptographically bound to the real website, so even a perfect phishing page cannot steal them.",
+    "why": "Multi-factor authentication stops over 99% of automated password attacks. Passkeys and hardware keys go one step further. They only work on the real website, so even a perfect phishing page can’t steal them.",
     "providers": [
       {
         "id": "google",
@@ -332,7 +332,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "url": "https://myaccount.google.com/signinoptions/twosv",
             "screenshot": "assets/howto/mfa-google-2sv.webp",
             "screenshotAlt": "Illustration: Google 2-Step Verification showing Authenticator app setup, Backup codes download, and SMS deprecation",
-            "caption": "myaccount.google.com/signinoptions/twosv — configure app codes and save offline backup codes.",
+            "caption": "myaccount.google.com/signinoptions/twosv: configure app codes and save offline backup codes.",
             "steps": [
               {
                 "badge": "1",
@@ -349,7 +349,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "3",
                 "tone": "red",
-                "lead": "Demote SMS as primary:",
+                "lead": "Stop relying on text messages:",
                 "text": "Once passkeys or an authenticator app are working, avoid relying on SMS text messages as your default second factor."
               }
             ]
@@ -361,7 +361,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "url": "https://myaccount.google.com/signinoptions/passkeys",
             "screenshot": "assets/howto/mfa-google-passkeys.webp",
             "screenshotAlt": "Illustration: Google Passkeys page showing Create a passkey button and Hardware Security Key option",
-            "caption": "myaccount.google.com/signinoptions/passkeys — create synced passkeys or register hardware keys.",
+            "caption": "myaccount.google.com/signinoptions/passkeys: create synced passkeys or register hardware keys.",
             "steps": [
               {
                 "badge": "1",
@@ -372,7 +372,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Optional gold standard — Security Keys:",
+                "lead": "Security keys (optional):",
                 "text": "If you use a YubiKey or Titan Key, register two keys (one for daily use, one kept safely at home as backup)."
               },
               {
@@ -417,14 +417,14 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Optional — Hardware Security Keys:",
+                "lead": "Hardware security keys (optional):",
                 "text": "High-risk users can tap Security Keys to require physical FIDO2 keys instead of 6-digit codes on new devices."
               },
               {
                 "badge": "3",
                 "tone": "blue",
                 "lead": "Turn ON Passwords & Keychain sync:",
-                "text": "Under iCloud → Passwords & Keychain, ensure Sync this iPhone/Mac is ON so passkeys work seamlessly across all Apple devices."
+                "text": "Under iCloud → Passwords & Keychain, ensure Sync this iPhone/Mac is ON so passkeys work across all Apple devices."
               }
             ]
           }
@@ -470,7 +470,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Other Sites",
         "sections": [
           {
-            "title": "Audit MFA Support Across Banks, Cloud & Social Accounts",
+            "title": "See Which of Your Accounts Support MFA",
             "subtitle": "Use 2FA Directory to see which of your accounts support passkeys or authenticator apps.",
             "linkLabel": "Open 2FA Directory (US)",
             "url": "https://2fa.directory/us/",
@@ -510,7 +510,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
     "tip": "Whenever a site displays one-time backup recovery codes during MFA setup, immediately paste them into the Notes field for that login inside your password manager."
   },
   "credit-freeze": {
-    "why": "With nearly every American’s Social Security number exposed in past corporate data breaches, a free credit freeze at all three bureaus is the single strongest lock against fraudulent loans and credit cards.",
+    "why": "With nearly every American’s Social Security number exposed in past corporate data breaches, a free credit freeze at all three bureaus makes it much harder for someone to open a loan or credit card in your name.",
     "providers": [
       {
         "id": "us-freezes",
@@ -529,7 +529,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/credit-equifax.webp",
             "screenshotAlt": "Illustration: myEquifax Security Freeze dashboard showing Place a Freeze button and FROZEN status",
-            "caption": "equifax.com — create a free myEquifax account and place a Security Freeze.",
+            "caption": "equifax.com: create a free myEquifax account and place a Security Freeze.",
             "steps": [
               {
                 "badge": "1",
@@ -552,7 +552,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ]
           },
           {
-            "title": "2. Freeze Experian (Free — Skip Paid Upsells)",
+            "title": "2. Freeze Experian (Free, Skip the Paid Offers)",
             "subtitle": "Use the free federal Security Freeze, not the paid CreditLock plan.",
             "linkLabel": "Open Experian Freeze Portal",
             "url": "https://usa.experian.com/mfe/regulatory/security-freeze",
@@ -564,7 +564,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/credit-experian.webp",
             "screenshotAlt": "Illustration: Experian Security Freeze Center distinguishing Free Security Freeze toggle from paid CreditLock upsell",
-            "caption": "usa.experian.com/mfe/regulatory/security-freeze — choose the free Security Freeze.",
+            "caption": "usa.experian.com/mfe/regulatory/security-freeze: choose the free Security Freeze.",
             "steps": [
               {
                 "badge": "1",
@@ -576,7 +576,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
                 "badge": "2",
                 "tone": "red",
                 "lead": "Ignore paid CreditLock prompts:",
-                "text": "Experian aggressively promotes paid CreditLock subscriptions — click “No thanks” and stick to the free freeze."
+                "text": "Experian aggressively promotes paid CreditLock subscriptions. Click “No thanks” and stick to the free freeze."
               },
               {
                 "badge": "3",
@@ -599,7 +599,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/credit-transunion.webp",
             "screenshotAlt": "Illustration: TransUnion Service Center with the free Add Freeze button and a reminder to skip paid monitoring offers",
-            "caption": "service.transunion.com — sign in to the free TransUnion Service Center Credit Freeze.",
+            "caption": "service.transunion.com: sign in to the free TransUnion Service Center Credit Freeze.",
             "steps": [
               {
                 "badge": "1",
@@ -617,7 +617,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
                 "badge": "3",
                 "tone": "blue",
                 "lead": "All 3 bureaus locked:",
-                "text": "Confirm Equifax, Experian, and TransUnion are all frozen—freezes never hurt your credit score."
+                "text": "Confirm Equifax, Experian, and TransUnion are all frozen. Freezes never hurt your credit score."
               }
             ]
           }
@@ -628,7 +628,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Free Reports & Kids",
         "sections": [
           {
-            "title": "Pull Baseline Reports & Freeze Minor Children’s Credit",
+            "title": "Get Your Free Reports & Freeze Minor Children’s Credit",
             "subtitle": "Inspect all 3 reports for unfamiliar accounts and protect children’s SSNs.",
             "linkLabel": "Request Free Credit Reports",
             "url": "https://www.annualcreditreport.com/requestReport/landingPage.action",
@@ -640,7 +640,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/credit-annualreport.webp",
             "screenshotAlt": "Illustration: AnnualCreditReport.com showing Request your free credit reports button, audit checklist, and minor child guidance",
-            "caption": "annualcreditreport.com/requestReport/landingPage.action — direct free weekly report wizard.",
+            "caption": "annualcreditreport.com/requestReport/landingPage.action: direct free weekly report wizard.",
             "steps": [
               {
                 "badge": "1",
@@ -651,13 +651,13 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Audit 3 areas:",
+                "lead": "Check 3 areas:",
                 "text": "Check Open Accounts, Hard Inquiries, and Personal Addresses for anything you don’t recognize."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Parents — protect minor children:",
+                "lead": "Parents, protect your children too:",
                 "text": "Children’s clean SSNs are prime targets for synthetic identity fraud. Use the Child Credit Report guide to check and freeze minor files at all 3 bureaus."
               }
             ]
@@ -706,7 +706,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         ]
       }
     ],
-    "tip": "Freezing your credit does NOT affect your credit score, existing credit cards, or background checks—it only stops brand-new credit lines from being opened silently."
+    "tip": "Freezing your credit does NOT affect your credit score, existing credit cards, or background checks. It only stops new accounts from being opened without you."
   },
   "password-manager": {
     "why": "Reused passwords are the #1 reason a breach at a small retail shop turns into a drained bank account. A password manager generates unique 16–20+ character passwords automatically and refuses to autofill on lookalike phishing domains.",
@@ -732,7 +732,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/pw-bitwarden.webp",
             "screenshotAlt": "Illustration: Bitwarden vault showing 4-word master passphrase, 20-character random generator, and security question notes",
-            "caption": "bitwarden.com — free cross-platform vault + browser extension + mobile autofill.",
+            "caption": "bitwarden.com: free cross-platform vault + browser extension + mobile autofill.",
             "steps": [
               {
                 "badge": "1",
@@ -773,7 +773,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/pw-1password.webp",
             "screenshotAlt": "Illustration: 1Password setup showing browser/mobile autofill, Emergency Kit PDF, and priority migration list",
-            "caption": "1password.com — family-friendly vault with passkeys, Watchtower breach alerts, and Emergency Kit.",
+            "caption": "1password.com: family-friendly vault with passkeys, Watchtower breach alerts, and Emergency Kit.",
             "steps": [
               {
                 "badge": "1",
@@ -785,7 +785,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
                 "badge": "2",
                 "tone": "amber",
                 "lead": "Print your Emergency Kit PDF:",
-                "text": "Your Secret Key is never stored on 1Password’s servers—print the Emergency Kit and store it in a locked home safe."
+                "text": "Your Secret Key is never stored on 1Password’s servers, so print the Emergency Kit and store it in a locked home safe."
               },
               {
                 "badge": "3",
@@ -885,7 +885,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "sections": [
           {
             "title": "Check Android OS & Google Play System Updates",
-            "subtitle": "Android receives security fixes through two channels—check both.",
+            "subtitle": "Android receives security fixes through two channels. Check both.",
             "linkLabel": "Update Android Guide",
             "url": "https://support.google.com/android/answer/7680439",
             "screenshot": "assets/howto/upd-android.webp",
@@ -920,7 +920,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "sections": [
           {
             "title": "Keep Chrome, Safari, Edge & Firefox Current",
-            "subtitle": "Web browsers face constant zero-day exploits—relaunch whenever prompted.",
+            "subtitle": "Web browsers face constant zero-day exploits, so relaunch whenever prompted.",
             "linkLabel": "Update Chrome Guide",
             "url": "https://support.google.com/chrome/answer/95414",
             "screenshot": "assets/howto/upd-chrome.webp",
@@ -984,7 +984,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
                 "badge": "3",
                 "tone": "blue",
                 "lead": "Run Back Up Now once:",
-                "text": "Confirm your first baseline backup finishes with today’s timestamp."
+                "text": "Confirm your first backup finishes with today’s timestamp."
               }
             ]
           },
@@ -1100,7 +1100,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "url": "https://www.backblaze.com/cloud-backup/personal",
             "screenshot": "assets/howto/bkp-backblaze.webp",
             "screenshotAlt": "Illustration: Backblaze Personal Backup showing Continuous Backup status and Private Encryption Key setting",
-            "caption": "backblaze.com/cloud-backup/personal — continuous offsite cloud backup.",
+            "caption": "backblaze.com/cloud-backup/personal: continuous offsite cloud backup.",
             "steps": [
               {
                 "badge": "1",
@@ -1112,7 +1112,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
                 "badge": "2",
                 "tone": "amber",
                 "lead": "Set a Private Encryption Key:",
-                "text": "Under Settings → Security, add a Private Encryption Key (save it in your password manager—Backblaze cannot reset it)."
+                "text": "Under Settings → Security, add a Private Encryption Key (save it in your password manager, because Backblaze cannot reset it)."
               },
               {
                 "badge": "3",
@@ -1125,10 +1125,10 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         ]
       }
     ],
-    "tip": "An untested backup isn’t a backup—once a year, try restoring one random file from your cloud or external drive to be sure you still have the decryption key."
+    "tip": "An untested backup isn’t a backup. Once a year, try restoring one random file from your cloud or external drive to be sure you still have the decryption key."
   },
   "bank-alerts": {
-    "why": "Instant transaction alerts catch stolen cards and unauthorized transfers in seconds instead of weeks—and paying with credit or mobile wallets keeps scammers away from your checking cash.",
+    "why": "Instant transaction alerts catch stolen cards and unauthorized transfers in seconds instead of weeks. Paying with credit or mobile wallets keeps scammers away from your checking cash.",
     "providers": [
       {
         "id": "chase",
@@ -1153,7 +1153,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
                 "badge": "1",
                 "tone": "green",
                 "lead": "Set single-transaction alert to $1.00:",
-                "text": "Criminals run tiny $1 “test charges” before big purchases—investigate any unfamiliar $1 alert immediately."
+                "text": "Criminals run tiny $1 “test charges” before big purchases. Look into any $1 alert you don’t recognize."
               },
               {
                 "badge": "2",
@@ -1194,7 +1194,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
                 "badge": "2",
                 "tone": "amber",
                 "lead": "Bookmark bank URLs directly:",
-                "text": "Save direct browser bookmarks for every financial institution—never click Google search ads to log into a bank."
+                "text": "Save direct browser bookmarks for every financial institution. Never click Google search ads to log into a bank."
               },
               {
                 "badge": "3",
@@ -1207,7 +1207,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         ]
       }
     ],
-    "tip": "If you ever spot an unrecognized charge, call the phone number printed on the back of your physical card—never a phone number from a text message or email."
+    "tip": "If you ever spot an unrecognized charge, call the phone number printed on the back of your physical card, never a phone number from a text message or email."
   },
   "disk-encryption-findmy": {
     "why": "A lost or stolen phone or laptop shouldn’t hand over your emails, saved photos, or tax PDFs. Full-disk encryption, a 6+ digit passcode, and Find My protect your data even if the device never comes back.",
@@ -1256,7 +1256,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ]
           },
           {
-            "title": "2. Harden iPhone Passcode & Stolen Device Protection",
+            "title": "2. Set a Strong iPhone Passcode & Stolen Device Protection",
             "subtitle": "Block shoulder-surfing thieves from taking over your Apple Account.",
             "linkLabel": "iPhone Passcode Guide",
             "url": "https://support.apple.com/en-us/119586",
@@ -1377,10 +1377,10 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         ]
       }
     ],
-    "tip": "Never leave your recovery key on a sticky note inside your laptop bag—store FileVault and BitLocker keys inside your password manager so you can reach them from your phone."
+    "tip": "Never leave your recovery key on a sticky note inside your laptop bag. Store FileVault and BitLocker keys inside your password manager so you can reach them from your phone."
   },
   "phishing-deepfake-defense": {
-    "why": "Even strong technical controls can be bypassed if a convincing scam text, QR code, or AI-cloned voice call tricks you into handing over a code or wiring money. A 10-second verification habit neutralizes almost every social-engineering attack.",
+    "why": "Even strong technical controls can be bypassed if a convincing scam text, QR code, or AI-cloned voice call tricks you into handing over a code or wiring money. Taking a few seconds to check is your best defense.",
     "providers": [
       {
         "id": "spot",
@@ -1399,7 +1399,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
                 "badge": "1",
                 "tone": "red",
                 "lead": "Pause on urgency & verify out-of-band:",
-                "text": "If a message threatens “Account suspended in 24 hours” or “Unpaid toll/IRS warrant,” never click its link or call its number—open your own bookmark or call the number on the back of your card."
+                "text": "If a message threatens “Account suspended in 24 hours” or “Unpaid toll/IRS warrant,” never click its link or call its number. Open your own bookmark or call the number on the back of your card."
               },
               {
                 "badge": "2",
@@ -1453,7 +1453,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         ]
       }
     ],
-    "tip": "Golden rule: No real bank, carrier, tech-support agent, or government agency will EVER ask you to read back an MFA code, install remote-access software, or pay with gift cards or crypto."
+    "tip": "No real bank, carrier, tech-support agent, or government agency will EVER ask you to read back an MFA code, install remote-access software, or pay with gift cards or crypto."
   },
   "browser-protection": {
     "why": "Scammers routinely buy top Google Search ads pointing to fake software downloads and lookalike bank logins. A trusted content blocker plus Enhanced Safe Browsing strips out malicious ads and warns you before malware loads.",
@@ -1486,7 +1486,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Prune unknown extensions:",
+                "lead": "Remove unknown extensions:",
                 "text": "Visit chrome://extensions and remove any coupon, PDF, or toolbar extension you don’t actively recognize."
               }
             ]
@@ -1498,7 +1498,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "url": "https://support.google.com/chrome/answer/9890866",
             "screenshot": "assets/howto/brw-chrome-safebrowsing.webp",
             "screenshotAlt": "Illustration: Chrome Security settings showing Enhanced protection selected and Always use secure connections ON",
-            "caption": "chrome://settings/security — select Enhanced protection.",
+            "caption": "chrome://settings/security: select Enhanced protection.",
             "steps": [
               {
                 "badge": "1",
@@ -1510,7 +1510,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
                 "badge": "2",
                 "tone": "amber",
                 "lead": "Enable Always use secure connections:",
-                "text": "Toggle HTTPS-First Mode ON—and never click “Proceed anyway” past a browser certificate warning."
+                "text": "Toggle HTTPS-First Mode ON. Never click “Proceed anyway” past a browser certificate warning."
               }
             ]
           }
@@ -1527,7 +1527,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "url": "https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/",
             "screenshot": "assets/howto/brw-ublock-firefox.webp",
             "screenshotAlt": "Illustration: Firefox Add-ons page for uBlock Origin highlighting Add to Firefox and Allow in Private Windows",
-            "caption": "addons.mozilla.org — official Recommended uBlock Origin add-on.",
+            "caption": "addons.mozilla.org: official Recommended uBlock Origin add-on.",
             "steps": [
               {
                 "badge": "1",
@@ -1544,8 +1544,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Audit about:addons:",
-                "text": "Remove unused extensions—fewer extensions mean a smaller attack surface."
+                "lead": "Check about:addons:",
+                "text": "Remove extensions you don’t use. Fewer extensions means fewer ways in."
               }
             ]
           },
@@ -1556,7 +1556,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "url": "https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop",
             "screenshot": "assets/howto/brw-firefox-etp.webp",
             "screenshotAlt": "Illustration: Firefox Privacy & Security showing Strict Enhanced Tracking Protection, Deceptive Content check, and HTTPS-Only Mode",
-            "caption": "about:preferences#privacy — select Strict + HTTPS-Only Mode.",
+            "caption": "about:preferences#privacy: select Strict + HTTPS-Only Mode.",
             "steps": [
               {
                 "badge": "1",
@@ -1657,17 +1657,17 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         ]
       }
     ],
-    "tip": "If you ever see a full-screen fake “Your computer is infected — call Microsoft Support” browser popup, just force-quit the browser (Cmd+Q / Alt+F4). Never call the number."
+    "tip": "If you ever see a full-screen fake “Your computer is infected, call Microsoft Support” browser popup, just force-quit the browser (Cmd+Q / Alt+F4). Never call the number."
   },
   "prune-apps-oauth": {
-    "why": "Every “Sign in with Google/Microsoft” button you clicked years ago may still hold live tokens to read your email, contacts, or cloud files. Pruning old OAuth links and tightening phone permissions shrinks your exposure.",
+    "why": "Every “Sign in with Google/Microsoft” button you clicked years ago may still hold live tokens to read your email, contacts, or cloud files. Removing old OAuth links and limiting phone permissions cuts them off.",
     "providers": [
       {
         "id": "oauth",
         "label": "Google & Microsoft OAuth",
         "sections": [
           {
-            "title": "1. Revoke Stale Google Third-Party App Connections",
+            "title": "1. Remove Old Google Third-Party App Connections",
             "subtitle": "Disconnect old apps that still have Gmail, Drive, or Calendar access.",
             "linkLabel": "Open Google App Connections",
             "url": "https://myaccount.google.com/connections",
@@ -1679,7 +1679,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/oauth-google.webp",
             "screenshotAlt": "Illustration: Google Third-party apps screen showing Delete all connections button on dormant app",
-            "caption": "myaccount.google.com/connections — audit and revoke unused third-party access.",
+            "caption": "myaccount.google.com/connections: review and remove unused third-party access.",
             "steps": [
               {
                 "badge": "1",
@@ -1691,18 +1691,18 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
                 "badge": "2",
                 "tone": "amber",
                 "lead": "Prioritize sensitive scopes:",
-                "text": "Filter by “Access to Google Account data” first—remove anything with Gmail, Contacts, or Drive permissions you don’t strictly need."
+                "text": "Filter by “Access to Google Account data” first. Remove anything with Gmail, Contacts, or Drive permissions you don’t strictly need."
               }
             ]
           },
           {
-            "title": "2. Revoke Stale Microsoft App Permissions",
+            "title": "2. Remove Old Microsoft App Permissions",
             "subtitle": "Clean up old third-party apps connected to Outlook or OneDrive.",
             "linkLabel": "Open Microsoft App Access",
             "url": "https://account.live.com/consent/Manage",
             "screenshot": "assets/howto/oauth-microsoft.webp",
             "screenshotAlt": "Illustration: Microsoft App Permissions screen highlighting Remove these permissions button",
-            "caption": "account.live.com/consent/Manage — remove old OAuth grants.",
+            "caption": "account.live.com/consent/Manage: remove old OAuth grants.",
             "steps": [
               {
                 "badge": "1",
@@ -1714,7 +1714,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
                 "badge": "2",
                 "tone": "amber",
                 "lead": "Check annually:",
-                "text": "Put a quick yearly reminder on your calendar to prune newly accumulated app connections."
+                "text": "Put a quick yearly reminder on your calendar to clear out new app connections."
               }
             ]
           }
@@ -1766,7 +1766,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Android Permissions",
         "sections": [
           {
-            "title": "Audit Android Location & Permission Manager",
+            "title": "Check Android Location & Permission Manager",
             "subtitle": "Revoke background location, camera, microphone, and SMS access.",
             "linkLabel": "Android Location Guide",
             "url": "https://support.google.com/android/answer/3467281",
@@ -1777,7 +1777,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Audit Location permissions:",
+                "lead": "Check location permissions:",
                 "text": "Move apps out of “Allowed all the time” to “Allow only while using the app” (or “Don’t allow”)."
               },
               {
@@ -1789,7 +1789,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Stick to Google Play & prune dormant apps:",
+                "lead": "Stick to Google Play & delete unused apps:",
                 "text": "Keep “Install unknown apps” OFF and uninstall apps you no longer use."
               }
             ]
@@ -1797,7 +1797,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         ]
       }
     ],
-    "tip": "Financial aggregators (Plaid, Yodlee, Mint successors) often retain read-only bank access long after you stop using a budgeting app—revoke unused financial links inside your bank’s “Connected Apps” page too."
+    "tip": "Financial aggregators (Plaid, Yodlee, Mint successors) often retain read-only bank access long after you stop using a budgeting app. Revoke unused financial links inside your bank’s “Connected Apps” page too."
   },
   "social-media-privacy": {
     "why": "Attackers scrape public social profiles for birthdates, hometowns, family names, and travel dates to guess security questions, target spear-phishing emails, or craft convincing AI voice scams.",
@@ -1824,7 +1824,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Remove public PII & dormant accounts:",
+                "lead": "Remove personal info & old accounts:",
                 "text": "Hide birthdates, phone numbers, and home addresses, delete old accounts you don’t use, and post vacation photos AFTER you return home."
               },
               {
@@ -1848,7 +1848,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "url": "https://www.facebook.com/privacy/checkup/",
             "screenshot": "assets/howto/soc-facebook.webp",
             "screenshotAlt": "Illustration: Facebook Privacy Checkup showing Friends/Only me settings, disabling search engine lookup, and removing old apps",
-            "caption": "facebook.com/privacy/checkup/ — step through all three privacy tiles.",
+            "caption": "facebook.com/privacy/checkup/: step through all three privacy tiles.",
             "steps": [
               {
                 "badge": "1",
@@ -1893,7 +1893,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/soc-linkedin.webp",
             "screenshotAlt": "Illustration: LinkedIn Privacy settings showing Email visibility Only me, hiding Connections list, and AI data opt-out",
-            "caption": "linkedin.com/mypreferences/d/settings/email-address-visibility — direct Visibility & GenAI controls.",
+            "caption": "linkedin.com/mypreferences/d/settings/email-address-visibility: direct Visibility & GenAI controls.",
             "steps": [
               {
                 "badge": "1",
@@ -1959,10 +1959,10 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         ]
       }
     ],
-    "tip": "Check Venmo too—Venmo transactions are Public by default! Open Venmo → Settings → Privacy → set Default Privacy Settings to Private and change Past Transactions to Private."
+    "tip": "Check Venmo too. Its transactions are public by default. Open Venmo → Settings → Privacy → set Default Privacy Settings to Private and change Past Transactions to Private."
   },
   "breach-check": {
-    "why": "Automated credential-stuffing bots continuously test leaked email/password pairs from old breaches against banks, airlines, and shopping sites. Scanning once and enabling breach alerts lets you rotate exposed logins before bots reach them.",
+    "why": "Automated credential-stuffing bots continuously test leaked email/password pairs from old breaches against banks, airlines, and shopping sites. Scanning once and enabling breach alerts lets you change exposed passwords before bots reach them.",
     "providers": [
       {
         "id": "hibp",
@@ -1998,8 +1998,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "3",
                 "tone": "red",
-                "lead": "Rotate exposed AND reused passwords:",
-                "text": "Change your password on any breached service—and on EVERY other site where you ever reused that same password."
+                "lead": "Change exposed and reused passwords:",
+                "text": "Change your password on any breached service, and anywhere else you used the same one."
               }
             ]
           }
@@ -2016,7 +2016,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "url": "https://passwords.google.com/checkup/start",
             "screenshot": "assets/howto/breach-google.webp",
             "screenshotAlt": "Illustration: Google Password Checkup highlighting Compromised passwords Change password button and Reused passwords",
-            "caption": "passwords.google.com/checkup/start — prioritize Compromised passwords first.",
+            "caption": "passwords.google.com/checkup/start: prioritize Compromised passwords first.",
             "steps": [
               {
                 "badge": "1",
@@ -2051,7 +2051,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "url": "https://support.apple.com/guide/iphone/automatically-fill-in-strong-passwords-iphf9219d8c9/ios",
             "screenshot": "assets/howto/breach-apple.webp",
             "screenshotAlt": "Illustration: Apple Passwords Security Recommendations showing data leak alert, Change Password button, and Detect Compromised Passwords ON",
-            "caption": "Passwords app → Security — rotate leaked and reused credentials.",
+            "caption": "Passwords app → Security: change leaked and reused passwords.",
             "steps": [
               {
                 "badge": "1",
@@ -2076,18 +2076,18 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         ]
       }
     ],
-    "tip": "If you use Bitwarden or 1Password, run their built-in Watchtower / Vault Health report too—it flags compromised, reused, and weak logins across your entire vault in one view."
+    "tip": "If you use Bitwarden or 1Password, run their built-in Watchtower / Vault Health report too. It lists leaked, reused, and weak passwords in one place."
   },
   "harden-home-wifi": {
     "why": "Your home router sits in front of every phone, laptop, and smart-home gadget you own. Changing default admin logins, isolating IoT devices, and setting malware-blocking DNS protects your whole household automatically.",
     "providers": [
       {
         "id": "router",
-        "label": "Router Hardening",
+        "label": "Router Settings",
         "sections": [
           {
             "title": "Lock Down Your Home Router Admin & Wi-Fi Settings",
-            "subtitle": "Apply 3 quick hardening changes inside your router’s admin app or web console.",
+            "subtitle": "Make 3 quick changes in your router’s admin app or web console.",
             "linkLabel": "Open CISA Home Network Security",
             "url": "https://www.cisa.gov/news-events/news/home-network-security",
             "screenshot": "assets/howto/wifi-router.webp",
@@ -2142,13 +2142,13 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Option A — Quad9 (Malware & Phishing Blocking):",
+                "lead": "Option A, Quad9 (Malware & Phishing Blocking):",
                 "text": "Set Primary DNS to 9.9.9.9 and Secondary DNS to 149.112.112.112 (non-profit, no personal IP logging)."
               },
               {
                 "badge": "2",
                 "tone": "blue",
-                "lead": "Option B — Cloudflare Malware Block:",
+                "lead": "Option B, Cloudflare Malware Block:",
                 "text": "Set Primary DNS to 1.1.1.2 and Secondary DNS to 1.0.0.2 (or 1.1.1.3 / 1.0.0.3 to also filter adult content for kids)."
               },
               {
@@ -2172,7 +2172,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "url": "https://my.nextdns.io/",
             "screenshot": "assets/howto/wifi-nextdns.webp",
             "screenshotAlt": "Illustration: NextDNS dashboard highlighting Security Threat Feeds ON, Privacy Blocklists, and iPhone/Android/Router setup profiles",
-            "caption": "my.nextdns.io — free tier covers up to 300,000 queries/month.",
+            "caption": "my.nextdns.io: free tier covers up to 300,000 queries/month.",
             "steps": [
               {
                 "badge": "1",
@@ -2218,20 +2218,20 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Option A — Free Public AdGuard DNS (No Account):",
+                "lead": "Option A, Free Public AdGuard DNS (No Account):",
                 "text": "In your router’s WAN/Internet DNS settings, enter Primary 94.140.14.14 and Secondary 94.140.15.15 to block ads, trackers, and phishing across every Wi-Fi device (or 94.140.14.15 / 94.140.15.16 for Family Protection with Safe Search & adult blocking)."
               },
               {
                 "badge": "2",
                 "tone": "blue",
-                "lead": "Option B — Private AdGuard DNS Dashboard:",
+                "lead": "Option B, Private AdGuard DNS Dashboard:",
                 "text": "Create a free account on adguard-dns.io/en/dashboard/ to customize blocklists (AdGuard + OISD), inspect the real-time Query Log, unblock false positives in 1 click, and apply per-device parental rules."
               },
               {
                 "badge": "3",
                 "tone": "amber",
                 "lead": "Enable Encrypted DoH / DoT on Router & Phones:",
-                "text": "Use DoH (https://dns.adguard-dns.com/dns-query) or DoT (tls://dns.adguard-dns.com) — or download the Private AdGuard DNS Apple/Android profile so phones stay protected away from home."
+                "text": "Use DoH (https://dns.adguard-dns.com/dns-query) or DoT (tls://dns.adguard-dns.com), or download the Private AdGuard DNS Apple/Android profile so phones stay protected away from home."
               }
             ]
           }

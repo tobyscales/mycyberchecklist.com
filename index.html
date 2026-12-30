@@ -4,16 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MyCyberChecklist.com</title>
-  <meta name="description" content="15 practical steps to lock down your accounts, devices, and home network, with illustrated step-by-step walkthroughs.">
+  <meta name="description" content="15 steps to lock down your accounts, devices, and home network, with pictures for each one.">
   <link rel="canonical" href="https://mycyberchecklist.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MyCyberChecklist.com">
   <meta property="og:title" content="MyCyberChecklist.com">
-  <meta property="og:description" content="15 practical steps to lock down your accounts, devices, and home network, with illustrated walkthroughs.">
+  <meta property="og:description" content="15 steps to lock down your accounts, devices, and home network, with pictures for each one.">
   <meta property="og:url" content="https://mycyberchecklist.com/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="MyCyberChecklist.com">
-  <meta name="twitter:description" content="15 practical steps to lock down your accounts, devices, and home network, with illustrated walkthroughs.">
+  <meta name="twitter:description" content="15 steps to lock down your accounts, devices, and home network, with pictures for each one.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2316A34A' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/%3E%3Cpath d='M9 12l2 2 4-4'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,8 +23,6 @@
 <body>
   <div class="sticky-score-bar" id="sticky-score-bar" aria-hidden="true">
     <div class="sticky-score-inner">
-      <span class="sticky-pct" id="sticky-pct">0%</span>
-      <span class="posture-pill sticky-pill" id="sticky-pill">Not Started</span>
       <div class="sticky-track-wrap">
         <div class="progress-track" id="sticky-progressbar">
           <div class="progress-segment" id="sticky-seg-p1"><div class="progress-fill fill-p1" id="sticky-bar-p1"></div></div>
@@ -32,7 +30,7 @@
           <div class="progress-segment" id="sticky-seg-p3"><div class="progress-fill fill-p3" id="sticky-bar-p3"></div></div>
         </div>
       </div>
-      <span class="sticky-count" id="sticky-count">0/15</span>
+      <span class="sticky-count" id="sticky-count">0 of 15 done</span>
     </div>
   </div>
 
@@ -40,7 +38,7 @@
     <header class="editorial-header">
       <div class="header-main">
         <h1 id="site-title">MyCyberChecklist.com</h1>
-        <p class="editorial-sub">15 practical steps to lock down your accounts, devices, and home network -- start at the top.</p>
+        <p class="editorial-sub">15 steps to lock down your accounts, devices, and home network. Start at the top.</p>
       </div>
       <div class="utility-bar" id="top-actions">
         <span class="save-pill" id="save-pill" title="Your checkmarks are stored locally in this browser">
@@ -54,10 +52,10 @@
     </header>
 
     <main>
-      <section class="hero-card" id="hero-card" aria-label="Security impact progress">
+      <section class="hero-card" id="hero-card" aria-label="Your progress">
         <div class="hero-grid">
-          <div class="rings-wrap" aria-hidden="true">
-            <svg class="rings-svg" viewBox="0 0 180 180">
+          <div class="rings-wrap" id="rings" role="img" aria-label="0 of 15 done">
+            <svg class="rings-svg" aria-hidden="true" viewBox="0 0 180 180">
               <circle class="ring-bg" cx="90" cy="90" r="80" stroke="var(--p3-track)" />
               <circle class="ring-fg" id="ring-p3" cx="90" cy="90" r="80" stroke="var(--p3)" transform="rotate(-90 90 90)" stroke-dasharray="502.65" stroke-dashoffset="502.65" />
               <circle class="ring-bg" cx="90" cy="90" r="67" stroke="var(--p2-track)" />
@@ -66,33 +64,15 @@
               <circle class="ring-fg" id="ring-p1" cx="90" cy="90" r="54" stroke="var(--p1)" transform="rotate(-90 90 90)" stroke-dasharray="339.29" stroke-dashoffset="339.29" />
             </svg>
             <div class="rings-center">
-              <div class="hero-pct" id="impact-pct">0%</div>
-              <span class="hero-pct-lbl">Impact</span>
+              <div class="hero-count" id="done-count">0</div>
+              <span class="hero-count-lbl" id="done-total">of 15 done</span>
             </div>
           </div>
 
           <div class="hero-right">
-            <div class="hero-top">
-              <div class="hero-title-group">
-                <h2 class="hero-heading">Close Your Security Rings</h2>
-                <span class="posture-pill" id="posture-pill">Not Started</span>
-              </div>
-              <span class="completed-summary" id="completed-summary">0 of 15 done · 0/52 pts</span>
-            </div>
-
-            <p class="posture-copy" id="posture-copy">Start with the 5 Critical steps. They block most real-world account takeovers.</p>
-
-            <div class="progress-track" id="overall-progressbar" role="progressbar" aria-label="Security impact progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
-              <div class="progress-segment" id="seg-p1"><div class="progress-fill fill-p1" id="bar-p1"></div></div>
-              <div class="progress-segment" id="seg-p2"><div class="progress-fill fill-p2" id="bar-p2"></div></div>
-              <div class="progress-segment" id="seg-p3"><div class="progress-fill fill-p3" id="bar-p3"></div></div>
-            </div>
-
-            <div class="next-step-hint" id="next-step-hint">
-              <span id="next-step-icon" aria-hidden="true"></span>
-              <span class="next-step-text" id="next-step-text"></span>
-              <span class="next-step-lift" id="next-step-lift"></span>
-            </div>
+            <h2 class="hero-heading">Your progress</h2>
+            <p class="posture-copy" id="posture-copy">Start with the 5 Critical steps. They matter most.</p>
+            <p class="next-step-hint is-hidden" id="next-step-hint"></p>
           </div>
         </div>
 
@@ -107,8 +87,6 @@
             <div class="milestone-name"><span class="priority-dot dot-p1"></span><span>Critical</span></div>
             <span class="milestone-count" id="chip-count-p1">0/5</span>
           </div>
-          <span class="milestone-step" id="step-p1">Inner Ring · 48% of score</span>
-          <div class="milestone-bar"><div class="milestone-fill fill-p1" id="mfill-p1"></div></div>
         </button>
 
         <button type="button" class="milestone-card" id="chip-p2" data-priority="2" aria-pressed="false">
@@ -116,8 +94,6 @@
             <div class="milestone-name"><span class="priority-dot dot-p2"></span><span>High</span></div>
             <span class="milestone-count" id="chip-count-p2">0/4</span>
           </div>
-          <span class="milestone-step" id="step-p2">Middle Ring · 29% of score</span>
-          <div class="milestone-bar"><div class="milestone-fill fill-p2" id="mfill-p2"></div></div>
         </button>
 
         <button type="button" class="milestone-card" id="chip-p3" data-priority="3" aria-pressed="false">
@@ -125,8 +101,6 @@
             <div class="milestone-name"><span class="priority-dot dot-p3"></span><span>Advanced Security Measures</span></div>
             <span class="milestone-count" id="chip-count-p3">0/6</span>
           </div>
-          <span class="milestone-step" id="step-p3">Outer Ring · 23% of score</span>
-          <div class="milestone-bar"><div class="milestone-fill fill-p3" id="mfill-p3"></div></div>
         </button>
       </section>
 
@@ -154,6 +128,7 @@
       <a href="https://www.ic3.gov/" target="_blank" rel="noopener noreferrer">FBI IC3 ↗</a>
       <a href="https://www.ncsc.gov.uk/collection/phishing-scams" target="_blank" rel="noopener noreferrer">UK NCSC ↗</a>
       <a href="https://www.europol.europa.eu/report-a-crime/report-cybercrime-online" target="_blank" rel="noopener noreferrer">EU Europol ↗</a>
+      <span class="last-updated">Last updated December 2026</span>
     </footer>
   </div>
 
@@ -176,7 +151,6 @@
     </div>
     <div class="drawer-body" id="drawer-body"></div>
     <div class="drawer-ftr">
-      <span class="drawer-impact" id="drawer-impact"></span>
       <button type="button" class="drawer-complete-btn" id="btn-drawer-complete">
         <span id="drawer-complete-ico" aria-hidden="true"></span>
         <span id="drawer-complete-lbl">Mark Complete</span>
@@ -204,7 +178,7 @@
           "points": 5,
           "time": "10 min",
           "title": "Secure your primary email address",
-          "summary": "Lock down your inbox with MFA, remove unknown devices, and check forwarding rules.",
+          "summary": "Whoever controls your inbox can reset most of your other passwords. Turn on MFA, sign out devices you don’t recognize, and check for forwarding rules you didn’t create.",
           "links": [
             {
               "label": "Google Security Checkup",
@@ -236,7 +210,7 @@
           "points": 5,
           "time": "10 min",
           "title": "Secure your mobile phone number",
-          "summary": "Set a carrier account PIN and Number Lock to block SIM swaps.",
+          "summary": "Thieves can move your number to their own phone and get your login codes. A carrier account PIN and Number Lock help stop these SIM swaps.",
           "links": [
             {
               "label": "Verizon Number Lock",
@@ -327,8 +301,8 @@
           "priority": 1,
           "points": 5,
           "time": "15 min",
-          "title": "Freeze your credit & check your free reports",
-          "summary": "Place free US credit freezes at all three bureaus to block new loans, and review baseline reports.",
+          "title": "Freeze your credit",
+          "summary": "A credit freeze makes it much harder to open a loan in your name. It’s free at all three bureaus in the US. While you’re there, look over your credit reports.",
           "links": [
             {
               "label": "myEquifax Freeze",
@@ -380,7 +354,7 @@
           "points": 5,
           "time": "15 min",
           "title": "Use a password manager with unique passwords",
-          "summary": "Generate unique 16+ character logins and store random security-question answers in your vault.",
+          "summary": "One leaked password shouldn’t open your other accounts. A password manager creates a different one for every site and remembers them for you.",
           "links": [
             {
               "label": "Bitwarden Vault",
@@ -411,7 +385,7 @@
           "priority": 2,
           "points": 4,
           "time": "10 min",
-          "title": "Enable bank alerts, bookmark portals & use credit",
+          "title": "Protect your bank accounts",
           "summary": "Turn on instant transaction alerts, bookmark bank URLs, and pay with credit or mobile wallets. Going forward, ONLY access your bank accounts through those bookmarks (never from an email, even if it appears legitimate).",
           "links": [
             {
@@ -427,7 +401,7 @@
               "url": "https://global.americanexpress.com/account-management/alerts"
             }
           ],
-          "steps": "In each bank/card app, enable push/SMS alerts for charges, transfers, and new logins -- investigate even $1 test charges immediately. Save direct bookmarks for banks instead of clicking search ads, and skip saving raw card numbers on retail sites."
+          "steps": "In each bank/card app, enable push/SMS alerts for charges, transfers, and new logins. Look into even $1 charges you don’t recognize. Save direct bookmarks for banks instead of clicking search ads, and skip saving raw card numbers on retail sites."
         },
         {
           "id": "phishing-deepfake-defense",
@@ -435,8 +409,8 @@
           "priority": 2,
           "points": 4,
           "time": "Ongoing",
-          "title": "Verify urgent links, QR codes & AI voice calls",
-          "summary": "Confirm unexpected requests directly via official channels and set a family safe word.",
+          "title": "Double-check urgent messages and calls",
+          "summary": "Scammers rush you so you won’t check. Hang up or close the message, then contact the company yourself. AI voice calls can sound just like a relative, so agree on a family safe word.",
           "links": [
             {
               "label": "CISA Phishing Tips",
@@ -455,8 +429,8 @@
           "priority": 2,
           "points": 4,
           "time": "5 min",
-          "title": "Install an ad blocker & turn on Safe Browsing",
-          "summary": "Block malicious ads with a trusted content blocker and keep phishing warnings enabled.",
+          "title": "Install an ad blocker",
+          "summary": "Fake ads can lead to malware or a scam site. An ad blocker hides them, and Safe Browsing warns you about dangerous pages.",
           "links": [
             {
               "label": "Install uBlock Origin Lite",
@@ -491,7 +465,7 @@
               "url": "https://support.microsoft.com/en-us/edge/how-can-smartscreen-help-protect-me-in-microsoft-edge"
             }
           ],
-          "steps": "Never click past browser HTTPS certificate warnings, and prune browser extensions down to tools you actively recognize and trust."
+          "steps": "Never click past browser HTTPS certificate warnings, and remove browser extensions you don’t recognize."
         },
         {
           "id": "auto-updates",
@@ -531,8 +505,8 @@
           "priority": 3,
           "points": 2,
           "time": "10 min",
-          "title": "Lock, encrypt & enable Find My on all devices",
-          "summary": "Use a 6+ digit passcode with biometrics, confirm disk encryption, and enable remote wipe.",
+          "title": "Lock and encrypt your devices",
+          "summary": "If your phone or laptop is stolen, the thief shouldn’t get your data too. Use a passcode of 6 digits or more, check that disk encryption is on, and turn on Find My so you can erase it from anywhere.",
           "links": [
             {
               "label": "macOS FileVault Guide",
@@ -583,8 +557,8 @@
           "priority": 3,
           "points": 2,
           "time": "15 min",
-          "title": "Set up automated encrypted backups",
-          "summary": "Back up key files automatically to cloud storage (with end-to-end encryption enabled where available) and an offline drive.",
+          "title": "Back up your files automatically",
+          "summary": "Ransomware, theft, or a spilled coffee can wipe out years of photos. Keep one copy in the cloud and one on an offline drive. Turn on end-to-end encryption where it’s offered.",
           "links": [
             {
               "label": "iCloud Backup Guide",
@@ -615,8 +589,8 @@
           "priority": 3,
           "points": 2,
           "time": "10 min",
-          "title": "Prune unused apps, OAuth access & permissions",
-          "summary": "Use official stores, delete dormant apps, revoke old OAuth links, and trim AirDrop/location access.",
+          "title": "Remove apps you no longer use",
+          "summary": "Old apps can keep reading your email, contacts, and location long after you stop using them. Delete the ones you don’t need, disconnect them from your Google and Microsoft accounts, and limit what the rest can see.",
           "links": [
             {
               "label": "Google App Connections",
@@ -651,8 +625,8 @@
           "priority": 3,
           "points": 2,
           "time": "10 min",
-          "title": "Tighten social media privacy & limit public PII",
-          "summary": "Restrict profile visibility, hide personal details, and post travel photos after returning home.",
+          "title": "Make your social media private",
+          "summary": "Scammers use birthdays, hometowns, and travel posts to guess security answers and write convincing messages. Limit who can see your profile, and post trip photos after you’re home.",
           "links": [
             {
               "label": "Privacy Settings Hub",
@@ -691,8 +665,8 @@
           "priority": 3,
           "points": 2,
           "time": "5 min",
-          "title": "Check for breached emails & leaked passwords",
-          "summary": "Scan for past data breaches, enable alerts, and rotate any exposed or reused logins.",
+          "title": "Check for leaked passwords",
+          "summary": "Criminals try leaked passwords on banks, email, and shopping sites. See whether yours are out there, change any that are, and sign up for alerts about the next data breach.",
           "links": [
             {
               "label": "Have I Been Pwned",
@@ -711,7 +685,7 @@
               "url": "https://support.apple.com/guide/iphone/automatically-fill-in-strong-passwords-iphf9219d8c9/ios"
             }
           ],
-          "steps": "Credential-stuffing bots automatically test leaked email/password pairs across banking and shopping sites. Change any compromised password -- and anywhere else you ever reused it."
+          "steps": "Credential-stuffing bots automatically test leaked email/password pairs across banking and shopping sites. Change any compromised password, and anywhere else you used it."
         },
         {
           "id": "harden-home-wifi",
@@ -719,8 +693,8 @@
           "priority": 3,
           "points": 2,
           "time": "15 min",
-          "title": "Harden home Wi-Fi & enable protective DNS",
-          "summary": "Change default router logins, enable WPA3, isolate guests/IoT, and set malware-blocking DNS.",
+          "title": "Secure your home Wi-Fi",
+          "summary": "Every device in your home connects through your router. Change its default password, use WPA3, put guests and smart-home gadgets on their own network, and set a DNS that blocks malware.",
           "links": [
             {
               "label": "CISA Home Network Security",
