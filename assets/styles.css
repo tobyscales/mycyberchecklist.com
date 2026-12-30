@@ -393,6 +393,7 @@ body {
 .recovery-footer strong { color: var(--ink-primary); font-weight: 600; }
 .recovery-footer a { color: var(--accent); text-decoration: none; font-weight: 500; }
 .last-updated { margin-left: auto; }
+@media (max-width: 640px) { .last-updated { margin-left: 0; } }
 .recovery-footer a:hover { text-decoration: underline; }
 
 /* =========================================================================
