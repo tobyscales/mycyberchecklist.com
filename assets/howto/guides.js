@@ -1379,9 +1379,6 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "subtitle": "",
             "linkLabel": "Open CISA Phishing Tips",
             "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
-            "screenshot": "assets/howto/real-phish-cisa.webp",
-            "screenshotAlt": "CISA page titled Know how to spot phishing, listing three steps: Recognize, Resist, and Delete",
-            "caption": "cisa.gov: the government’s own advice on spotting phishing.",
             "steps": [
               {
                 "badge": "1",
@@ -1583,12 +1580,6 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "subtitle": "Edge is dropping support for the full uBlock Origin, so use this version.",
             "linkLabel": "Install uBlock Origin Lite (Edge)",
             "url": "https://microsoftedge.microsoft.com/addons/detail/ublock-origin-lite/cimighlppcgcoapaliogpjjdehbnofhn",
-            "extraLinks": [
-              {
-                "label": "Full uBlock Origin (being phased out)",
-                "url": "https://microsoftedge.microsoft.com/addons/detail/ublock-origin/odfafepnkmbhccpbejgmiehpchacaeak"
-              }
-            ],
             "screenshot": "assets/howto/real-brw-ublock-edge.webp",
             "screenshotAlt": "Microsoft Edge Add-ons page for uBlock Origin Lite with the Get button marked",
             "caption": "Microsoft Edge Add-ons: uBlock Origin Lite. Get is gray here because we opened the page in a different browser. In Edge you can click it.",

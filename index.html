@@ -454,10 +454,6 @@
               "url": "https://microsoftedge.microsoft.com/addons/detail/ublock-origin-lite/cimighlppcgcoapaliogpjjdehbnofhn"
             },
             {
-              "label": "Full uBlock Origin (being phased out)",
-              "url": "https://microsoftedge.microsoft.com/addons/detail/ublock-origin/odfafepnkmbhccpbejgmiehpchacaeak"
-            },
-            {
               "label": "Edge Tracking Prevention Guide",
               "url": "https://support.microsoft.com/en-us/edge/learn-about-tracking-prevention-in-microsoft-edge"
             },
@@ -501,8 +497,124 @@
           "steps": "Attackers reverse-engineer new patches within hours to target unpatched devices. Retire old hardware that no longer receives security updates and keep built-in antivirus protection enabled."
         },
         {
-          "id": "disk-encryption-findmy",
+          "id": "prune-apps-oauth",
           "rank": 10,
+          "priority": 3,
+          "points": 3,
+          "time": "10 min",
+          "title": "Remove apps you no longer use",
+          "summary": "An app you tried once may still be able to read your email or see where you are. Delete what you don’t use, and check what’s still connected to your Google and Microsoft accounts.",
+          "links": [
+            {
+              "label": "Google App Connections",
+              "url": "https://myaccount.google.com/connections"
+            },
+            {
+              "label": "Filter: Account Data Access",
+              "url": "https://myaccount.google.com/connections?filters=3,4"
+            },
+            {
+              "label": "Microsoft App Access",
+              "url": "https://account.live.com/consent/Manage"
+            },
+            {
+              "label": "Apple Privacy Controls",
+              "url": "https://support.apple.com/en-us/102515"
+            },
+            {
+              "label": "Apple AirDrop Guide",
+              "url": "https://support.apple.com/en-us/119857"
+            },
+            {
+              "label": "Android Location Guide",
+              "url": "https://support.google.com/android/answer/3467281"
+            }
+          ],
+          "steps": "Set AirDrop to “Contacts Only” or Off, switch non-navigation apps from “Always” to “While Using” location access, and disconnect unused third-party financial or social integrations."
+        },
+        {
+          "id": "social-media-privacy",
+          "rank": 11,
+          "priority": 3,
+          "points": 3,
+          "time": "10 min",
+          "title": "Make your social media private",
+          "summary": "Birthdays, hometowns, and travel plans help scammers pretend to know you. Limit who can see your profile, and wait until you’re home to post the trip photos.",
+          "links": [
+            {
+              "label": "Privacy Settings Hub",
+              "url": "https://www.staysafeonline.org/articles/manage-your-privacy-settings"
+            },
+            {
+              "label": "Facebook Privacy Checkup",
+              "url": "https://www.facebook.com/privacy/checkup/"
+            },
+            {
+              "label": "LinkedIn Email Visibility",
+              "url": "https://www.linkedin.com/mypreferences/d/settings/email-address-visibility"
+            },
+            {
+              "label": "Connections Visibility",
+              "url": "https://www.linkedin.com/mypreferences/d/settings/connections-visibility"
+            },
+            {
+              "label": "GenAI Data Opt-Out",
+              "url": "https://www.linkedin.com/mypreferences/d/settings/data-for-ai-improvement"
+            },
+            {
+              "label": "Instagram Account Privacy",
+              "url": "https://www.instagram.com/accounts/who_can_see_your_content/"
+            },
+            {
+              "label": "Accounts Center 2FA",
+              "url": "https://accountscenter.instagram.com/password_and_security/"
+            }
+          ],
+          "steps": "Remove public birthdates, phone numbers, and addresses, delete dormant accounts, opt out of third-party data sharing, and never reuse personal passwords on shared streaming accounts."
+        },
+        {
+          "id": "harden-home-wifi",
+          "rank": 12,
+          "priority": 3,
+          "points": 3,
+          "time": "15 min",
+          "title": "Secure your home Wi-Fi",
+          "summary": "Start by changing the password your router came with. Then turn on WPA3, set up a guest network for visitors and smart-home gadgets, and switch to a DNS that blocks malware.",
+          "links": [
+            {
+              "label": "CISA Home Network Security",
+              "url": "https://www.cisa.gov/news-events/news/home-network-security"
+            },
+            {
+              "label": "Quad9 DNS Addresses",
+              "url": "https://quad9.net/service/service-addresses-and-features/"
+            },
+            {
+              "label": "Quad9 Setup Docs",
+              "url": "https://docs.quad9.net/"
+            },
+            {
+              "label": "Cloudflare Malware Block",
+              "url": "https://one.one.one.one/family/"
+            },
+            {
+              "label": "NextDNS Dashboard",
+              "url": "https://my.nextdns.io/"
+            },
+            {
+              "label": "AdGuard Public DNS",
+              "url": "https://adguard-dns.io/en/public-dns.html"
+            },
+            {
+              "label": "AdGuard Private DNS Dashboard",
+              "url": "https://adguard-dns.io/en/dashboard/"
+            }
+          ],
+          "steps": "In your router admin settings: replace default admin/Wi-Fi passwords, turn on firmware updates, disable Remote Management/WPS/UPnP, put smart-home gadgets on a Guest/IoT network, and set WAN DNS to Quad9 (9.9.9.9), Cloudflare (1.1.1.2), AdGuard DNS (94.140.14.14), or NextDNS."
+        },
+        {
+          "id": "disk-encryption-findmy",
+          "rank": 13,
           "priority": 3,
           "points": 2,
           "time": "10 min",
@@ -554,7 +666,7 @@
         },
         {
           "id": "encrypted-backups",
-          "rank": 11,
+          "rank": 14,
           "priority": 3,
           "points": 2,
           "time": "15 min",
@@ -585,84 +697,8 @@
           "steps": "Use the 3-2-1 rule: 3 copies of important files, on 2 different media, with 1 offsite/cloud copy. Keep your external drive disconnected between backups so ransomware cannot encrypt it."
         },
         {
-          "id": "prune-apps-oauth",
-          "rank": 12,
-          "priority": 3,
-          "points": 2,
-          "time": "10 min",
-          "title": "Remove apps you no longer use",
-          "summary": "An app you tried once may still be able to read your email or see where you are. Delete what you don’t use, and check what’s still connected to your Google and Microsoft accounts.",
-          "links": [
-            {
-              "label": "Google App Connections",
-              "url": "https://myaccount.google.com/connections"
-            },
-            {
-              "label": "Filter: Account Data Access",
-              "url": "https://myaccount.google.com/connections?filters=3,4"
-            },
-            {
-              "label": "Microsoft App Access",
-              "url": "https://account.live.com/consent/Manage"
-            },
-            {
-              "label": "Apple Privacy Controls",
-              "url": "https://support.apple.com/en-us/102515"
-            },
-            {
-              "label": "Apple AirDrop Guide",
-              "url": "https://support.apple.com/en-us/119857"
-            },
-            {
-              "label": "Android Location Guide",
-              "url": "https://support.google.com/android/answer/3467281"
-            }
-          ],
-          "steps": "Set AirDrop to “Contacts Only” or Off, switch non-navigation apps from “Always” to “While Using” location access, and disconnect unused third-party financial or social integrations."
-        },
-        {
-          "id": "social-media-privacy",
-          "rank": 13,
-          "priority": 3,
-          "points": 2,
-          "time": "10 min",
-          "title": "Make your social media private",
-          "summary": "Birthdays, hometowns, and travel plans help scammers pretend to know you. Limit who can see your profile, and wait until you’re home to post the trip photos.",
-          "links": [
-            {
-              "label": "Privacy Settings Hub",
-              "url": "https://www.staysafeonline.org/articles/manage-your-privacy-settings"
-            },
-            {
-              "label": "Facebook Privacy Checkup",
-              "url": "https://www.facebook.com/privacy/checkup/"
-            },
-            {
-              "label": "LinkedIn Email Visibility",
-              "url": "https://www.linkedin.com/mypreferences/d/settings/email-address-visibility"
-            },
-            {
-              "label": "Connections Visibility",
-              "url": "https://www.linkedin.com/mypreferences/d/settings/connections-visibility"
-            },
-            {
-              "label": "GenAI Data Opt-Out",
-              "url": "https://www.linkedin.com/mypreferences/d/settings/data-for-ai-improvement"
-            },
-            {
-              "label": "Instagram Account Privacy",
-              "url": "https://www.instagram.com/accounts/who_can_see_your_content/"
-            },
-            {
-              "label": "Accounts Center 2FA",
-              "url": "https://accountscenter.instagram.com/password_and_security/"
-            }
-          ],
-          "steps": "Remove public birthdates, phone numbers, and addresses, delete dormant accounts, opt out of third-party data sharing, and never reuse personal passwords on shared streaming accounts."
-        },
-        {
           "id": "breach-check",
-          "rank": 14,
+          "rank": 15,
           "priority": 3,
           "points": 2,
           "time": "5 min",
@@ -687,46 +723,6 @@
             }
           ],
           "steps": "Credential-stuffing bots automatically test leaked email/password pairs across banking and shopping sites. Change any compromised password, and anywhere else you used it."
-        },
-        {
-          "id": "harden-home-wifi",
-          "rank": 15,
-          "priority": 3,
-          "points": 2,
-          "time": "15 min",
-          "title": "Secure your home Wi-Fi",
-          "summary": "Start by changing the password your router came with. Then turn on WPA3, set up a guest network for visitors and smart-home gadgets, and switch to a DNS that blocks malware.",
-          "links": [
-            {
-              "label": "CISA Home Network Security",
-              "url": "https://www.cisa.gov/news-events/news/home-network-security"
-            },
-            {
-              "label": "Quad9 DNS Addresses",
-              "url": "https://quad9.net/service/service-addresses-and-features/"
-            },
-            {
-              "label": "Quad9 Setup Docs",
-              "url": "https://docs.quad9.net/"
-            },
-            {
-              "label": "Cloudflare Malware Block",
-              "url": "https://one.one.one.one/family/"
-            },
-            {
-              "label": "NextDNS Dashboard",
-              "url": "https://my.nextdns.io/"
-            },
-            {
-              "label": "AdGuard Public DNS",
-              "url": "https://adguard-dns.io/en/public-dns.html"
-            },
-            {
-              "label": "AdGuard Private DNS Dashboard",
-              "url": "https://adguard-dns.io/en/dashboard/"
-            }
-          ],
-          "steps": "In your router admin settings: replace default admin/Wi-Fi passwords, turn on firmware updates, disable Remote Management/WPS/UPnP, put smart-home gadgets on a Guest/IoT network, and set WAN DNS to Quad9 (9.9.9.9), Cloudflare (1.1.1.2), AdGuard DNS (94.140.14.14), or NextDNS."
         }
       ];
     /* __ITEMS_DATA_END__ */
