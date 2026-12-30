@@ -8,7 +8,7 @@ on:
 
 concurrency:
   group: sync-mirror
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 permissions:
   contents: read
@@ -64,7 +64,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh
           chmod 700 ~/.ssh
-          printf '%s\n' "$MIRROR_DEPLOY_KEY" > ~/.ssh/mirror_deploy_key
+          # printf '%s\n' "$MIRROR_DEPLOY_KEY" > ~/.ssh/mirror_deploy_key
           chmod 600 ~/.ssh/mirror_deploy_key
           ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts
 
