@@ -13,7 +13,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Open Google Security Checkup",
             "url": "https://myaccount.google.com/security-checkup",
             "screenshot": "assets/howto/email-google-security-checkup.webp",
-            "screenshotAlt": "Annotated Google Security Checkup showing Your devices Sign out button, Recent security activity, and Sign-in and recovery checks",
+            "screenshotAlt": "Illustration: Google Security Checkup showing Your devices Sign out button, Recent security activity, and Sign-in and recovery checks",
             "caption": "myaccount.google.com/security-checkup — audit devices, 28-day activity, and recovery details.",
             "steps": [
               {
@@ -48,7 +48,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/email-gmail-forwarding.webp",
-            "screenshotAlt": "Annotated Gmail Forwarding and POP/IMAP settings highlighting Disable forwarding, Filters and Blocked Addresses tab, and suspicious forwarding addresses",
+            "screenshotAlt": "Illustration: Gmail Forwarding and POP/IMAP settings highlighting Disable forwarding, Filters and Blocked Addresses tab, and suspicious forwarding addresses",
             "caption": "Gmail Settings → Forwarding and POP/IMAP & Filters and Blocked Addresses.",
             "steps": [
               {
@@ -83,7 +83,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Open Apple Devices",
             "url": "https://account.apple.com/account/manage/section/devices",
             "screenshot": "assets/howto/email-apple-devices.webp",
-            "screenshotAlt": "Annotated Apple Account Devices screen showing Remove from account button, Sign-In and Security sidebar, and iPhone/Mac Recovery Contacts path",
+            "screenshotAlt": "Illustration: Apple Account Devices screen showing Remove from account button, Sign-In and Security sidebar, and iPhone/Mac Recovery Contacts path",
             "caption": "account.apple.com — review every device tied to your Apple Account & iCloud Mail.",
             "steps": [
               {
@@ -118,7 +118,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Open Microsoft Recent Activity",
             "url": "https://account.live.com/Activity",
             "screenshot": "assets/howto/email-microsoft-activity.webp",
-            "screenshotAlt": "Annotated Microsoft Recent activity screen highlighting This wasn’t me button, Secure your account banner, and routine sign-in rows",
+            "screenshotAlt": "Illustration: Microsoft Recent activity screen highlighting This wasn’t me button, Secure your account banner, and routine sign-in rows",
             "caption": "account.live.com/Activity — review Unusual activity and 30-day sign-in logs.",
             "steps": [
               {
@@ -169,7 +169,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/sim-verizon.webp",
-            "screenshotAlt": "Authentic My Verizon Number Lock screen showing Edit button, per-line On/Off toggles, Save changes, and SIM Protection sidebar item",
+            "screenshotAlt": "Illustration: My Verizon Number Lock screen showing Edit button, per-line On/Off toggles, Save changes, and SIM Protection sidebar item",
             "caption": "verizon.com/digital/nsa/secure/ui/acct/privacy/numberlock — Account › Account settings › Security settings.",
             "steps": [
               {
@@ -199,25 +199,25 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "AT&T",
         "sections": [
           {
-            "title": "Lock Account in myAT&T App + Set Extra Security Passcode",
-            "subtitle": "AT&T requires the myAT&T mobile app for Wireless Account Lock; manage your Passcode online.",
+            "title": "Lock Your Account in the AT&T App + Set a Passcode",
+            "subtitle": "AT&T only offers Wireless Account Lock in its app. The passcode can be set online.",
             "linkLabel": "Open AT&T Sign-in & Passcode",
             "url": "https://www.att.com/acctmgmt/profile/signininfo",
             "extraLinks": [
               {
                 "label": "Wireless Account Lock Guide",
-                "url": "https://www.att.com/support/article/wireless/KM1488734/"
+                "url": "https://www.att.com/support/article/wireless/000102016/"
               }
             ],
             "screenshot": "assets/howto/sim-att.webp",
-            "screenshotAlt": "Split view showing myAT&T mobile app Wireless Account Lock Swipe to lock slider alongside att.com Profile Extra Security Passcode settings",
-            "caption": "myAT&T app (Services → Mobile Security → Wireless Account Lock) + att.com/acctmgmt/profile/signininfo.",
+            "screenshotAlt": "Illustration: AT&T app Wireless account lock screen with a Swipe to lock slider, next to the extra security passcode setting on att.com",
+            "caption": "AT&T app → person icon → Wireless account lock, and att.com/acctmgmt/profile/signininfo.",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Swipe to lock inside the myAT&T app:",
-                "text": "Open the myAT&T app on your phone → Services → Mobile Security → Wireless Account Lock, then drag the blue “Swipe to lock” slider until status reads “Account locked.”"
+                "lead": "Swipe to lock in the AT&T app:",
+                "text": "Open the AT&T app, tap the person icon, scroll to Wireless account lock, then swipe to lock."
               },
               {
                 "badge": "2",
@@ -228,8 +228,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Why the app is required:",
-                "text": "AT&T restricts toggling Wireless Account Lock to an authenticated mobile device on the account for extra security."
+                "lead": "Use a phone on your account:",
+                "text": "AT&T requires the app on a device that is active on your wireless account. AT&T Prepaid customers can use the lock too."
               }
             ]
           }
@@ -255,7 +255,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/sim-tmobile.webp",
-            "screenshotAlt": "Authentic T-Mobile Magenta web portal showing Privacy & notifications › SIM protection master toggle for all lines and Save changes button",
+            "screenshotAlt": "Illustration: T-Mobile Magenta web portal showing Privacy & notifications › SIM protection master toggle for all lines and Save changes button",
             "caption": "t-mobile.com/my-account/settings/security/fraud-block/sim-swap — SIM protection & Port Out Protection.",
             "steps": [
               {
@@ -273,8 +273,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Add Port Out Protection in T-Life app:",
-                "text": "Open the T-Life app → Account → See Plans → Manage add-ons → check Port Out Protection for each line → Continue → Agree & Submit."
+                "lead": "Add Port Out Protection in the T-Life app:",
+                "text": "Open the Manage tab → See Plans → Manage add-ons → check Port Out Protection → Continue → Agree & Submit. Repeat for each line."
               }
             ]
           }
@@ -290,7 +290,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Open Google Fi Number Lock",
             "url": "https://fi.google.com/account#settings/privacy",
             "screenshot": "assets/howto/sim-googlefi.webp",
-            "screenshotAlt": "Authentic Google Fi Wireless web dashboard showing left member sidebar, Phone settings › Privacy & security, Sign in to manage Number lock link, and toggle",
+            "screenshotAlt": "Illustration: Google Fi Wireless web dashboard showing left member sidebar, Phone settings › Privacy & security, Sign in to manage Number lock link, and toggle",
             "caption": "fi.google.com/account#settings/privacy — Phone settings › Privacy & security.",
             "steps": [
               {
@@ -331,7 +331,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Open Google 2-Step Verification",
             "url": "https://myaccount.google.com/signinoptions/twosv",
             "screenshot": "assets/howto/mfa-google-2sv.webp",
-            "screenshotAlt": "Annotated Google 2-Step Verification showing Authenticator app setup, Backup codes download, and SMS deprecation",
+            "screenshotAlt": "Illustration: Google 2-Step Verification showing Authenticator app setup, Backup codes download, and SMS deprecation",
             "caption": "myaccount.google.com/signinoptions/twosv — configure app codes and save offline backup codes.",
             "steps": [
               {
@@ -360,7 +360,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Open Google Passkeys",
             "url": "https://myaccount.google.com/signinoptions/passkeys",
             "screenshot": "assets/howto/mfa-google-passkeys.webp",
-            "screenshotAlt": "Annotated Google Passkeys page showing Create a passkey button and Hardware Security Key option",
+            "screenshotAlt": "Illustration: Google Passkeys page showing Create a passkey button and Hardware Security Key option",
             "caption": "myaccount.google.com/signinoptions/passkeys — create synced passkeys or register hardware keys.",
             "steps": [
               {
@@ -405,7 +405,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/mfa-apple.webp",
-            "screenshotAlt": "Annotated Apple Sign-In & Security settings showing Two-Factor Authentication On, Security Keys, and iCloud Keychain Passkeys",
+            "screenshotAlt": "Illustration: Apple Sign-In & Security settings showing Two-Factor Authentication On, Security Keys, and iCloud Keychain Passkeys",
             "caption": "iPhone / Mac Settings → [Your Name] → Sign-In & Security.",
             "steps": [
               {
@@ -440,7 +440,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Open Microsoft Advanced Security",
             "url": "https://account.live.com/proofs/manage/additional",
             "screenshot": "assets/howto/mfa-microsoft.webp",
-            "screenshotAlt": "Annotated Microsoft Advanced security options highlighting Two-step verification ON, Add method, and Recovery code",
+            "screenshotAlt": "Illustration: Microsoft Advanced security options highlighting Two-step verification ON, Add method, and Recovery code",
             "caption": "account.microsoft.com/security → Advanced security options.",
             "steps": [
               {
@@ -480,21 +480,21 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
                 "url": "https://passkeys.2fa.directory/"
               }
             ],
-            "screenshot": "assets/howto/mfa-2fa-directory.webp",
-            "screenshotAlt": "Annotated 2FA Directory search showing Passkey, TOTP app, and SMS support columns with direct setup doc links",
-            "caption": "2fa.directory — look up direct MFA setup instructions for any service.",
+            "screenshot": "assets/howto/real-mfa-2fa-directory.webp",
+            "screenshotAlt": "2FA Directory search results for Dropbox with the search box and the Docs link marked",
+            "caption": "2fa.directory: a search for Dropbox. A check mark means that method is supported.",
             "steps": [
               {
                 "badge": "1",
-                "tone": "blue",
+                "tone": "green",
                 "lead": "Search your highest-value accounts:",
                 "text": "Check banking, brokerages, retirement accounts, cloud storage, tax portals, and social media."
               },
               {
                 "badge": "2",
-                "tone": "green",
-                "lead": "Click Docs ↗ for direct setup guides:",
-                "text": "Pick Passkey or App (TOTP) wherever green checkmarks appear."
+                "tone": "blue",
+                "lead": "Click the Docs icon for setup steps:",
+                "text": "“Software” means an authenticator app and “Hardware” means a security key. Use the Passkey Directory link above to check for passkeys."
               },
               {
                 "badge": "3",
@@ -528,7 +528,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/credit-equifax.webp",
-            "screenshotAlt": "Annotated myEquifax Security Freeze dashboard showing Place a Freeze button and FROZEN status",
+            "screenshotAlt": "Illustration: myEquifax Security Freeze dashboard showing Place a Freeze button and FROZEN status",
             "caption": "equifax.com — create a free myEquifax account and place a Security Freeze.",
             "steps": [
               {
@@ -563,7 +563,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/credit-experian.webp",
-            "screenshotAlt": "Annotated Experian Security Freeze Center distinguishing Free Security Freeze toggle from paid CreditLock upsell",
+            "screenshotAlt": "Illustration: Experian Security Freeze Center distinguishing Free Security Freeze toggle from paid CreditLock upsell",
             "caption": "usa.experian.com/mfe/regulatory/security-freeze — choose the free Security Freeze.",
             "steps": [
               {
@@ -598,7 +598,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/credit-transunion.webp",
-            "screenshotAlt": "Annotated TransUnion Service Center showing free Add Freeze button and skipping TrueIdentity upsell",
+            "screenshotAlt": "Illustration: TransUnion Service Center with the free Add Freeze button and a reminder to skip paid monitoring offers",
             "caption": "service.transunion.com — sign in to the free TransUnion Service Center Credit Freeze.",
             "steps": [
               {
@@ -610,8 +610,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "2",
                 "tone": "red",
-                "lead": "Skip TrueIdentity upsells:",
-                "text": "Decline paid monitoring offers and navigate straight to the free Credit Freeze tab."
+                "lead": "Skip paid monitoring offers:",
+                "text": "Decline any paid credit monitoring and go straight to the free Credit Freeze."
               },
               {
                 "badge": "3",
@@ -639,7 +639,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/credit-annualreport.webp",
-            "screenshotAlt": "Annotated AnnualCreditReport.com showing Request your free credit reports button, audit checklist, and minor child guidance",
+            "screenshotAlt": "Illustration: AnnualCreditReport.com showing Request your free credit reports button, audit checklist, and minor child guidance",
             "caption": "annualcreditreport.com/requestReport/landingPage.action — direct free weekly report wizard.",
             "steps": [
               {
@@ -679,9 +679,9 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
                 "url": "https://www.equifax.ca/personal/"
               }
             ],
-            "screenshot": "assets/howto/credit-intl.webp",
-            "screenshotAlt": "Annotated UK CIFAS Protective Registration and Canada Equifax credit protection options",
-            "caption": "CIFAS Protective Registration (UK) and Equifax Canada.",
+            "screenshot": "assets/howto/real-credit-intl.webp",
+            "screenshotAlt": "Cifas page titled I want to apply for protective registration",
+            "caption": "cifas.org.uk: apply for Protective Registration (UK).",
             "steps": [
               {
                 "badge": "1",
@@ -731,7 +731,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/pw-bitwarden.webp",
-            "screenshotAlt": "Annotated Bitwarden vault showing 4-word master passphrase, 20-character random generator, and security question notes",
+            "screenshotAlt": "Illustration: Bitwarden vault showing 4-word master passphrase, 20-character random generator, and security question notes",
             "caption": "bitwarden.com — free cross-platform vault + browser extension + mobile autofill.",
             "steps": [
               {
@@ -772,7 +772,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/pw-1password.webp",
-            "screenshotAlt": "Annotated 1Password setup showing browser/mobile autofill, Emergency Kit PDF, and priority migration list",
+            "screenshotAlt": "Illustration: 1Password setup showing browser/mobile autofill, Emergency Kit PDF, and priority migration list",
             "caption": "1password.com — family-friendly vault with passkeys, Watchtower breach alerts, and Emergency Kit.",
             "steps": [
               {
@@ -808,7 +808,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "iPhone & Mac",
         "sections": [
           {
-            "title": "Enable Automatic Updates & Rapid Security Responses",
+            "title": "Turn On Automatic Updates",
             "subtitle": "Keep iOS, iPadOS, macOS, and App Store apps patched overnight.",
             "linkLabel": "Update iPhone / iPad",
             "url": "https://support.apple.com/en-us/118575",
@@ -819,20 +819,20 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/upd-apple.webp",
-            "screenshotAlt": "Annotated Apple Software Update screen showing Automatically Install OS Updates, Security Responses & System Files, and App Updates ON",
+            "screenshotAlt": "Illustration: iPhone Automatic Updates screen with Automatically Install on for iPhone updates and for System Files, plus App Store app updates on",
             "caption": "Settings / System Settings → General → Software Update → Automatic Updates.",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Enable Automatically Install OS Updates:",
-                "text": "Open Settings → General → Software Update → Automatic Updates and turn ON automatic installation."
+                "lead": "Turn on Automatically Install:",
+                "text": "Open Settings → General → Software Update → Automatic Updates and turn on Automatically Install under iPhone Updates."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Keep Security Responses & System Files ON:",
-                "text": "Delivers urgent zero-day patches automatically between full OS upgrades."
+                "lead": "Turn it on for System Files too:",
+                "text": "On the same screen, turn on Automatically Install under System Files. These improve your phone between full updates."
               },
               {
                 "badge": "3",
@@ -854,7 +854,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Windows Update Guide",
             "url": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/install-windows-updates",
             "screenshot": "assets/howto/upd-windows.webp",
-            "screenshotAlt": "Annotated Windows Update settings highlighting Check for updates, Get latest updates toggle ON, and Microsoft Defender Active",
+            "screenshotAlt": "Illustration: Windows Update settings highlighting Check for updates, Get latest updates toggle ON, and Microsoft Defender Active",
             "caption": "Windows Settings → Windows Update.",
             "steps": [
               {
@@ -889,20 +889,20 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Update Android Guide",
             "url": "https://support.google.com/android/answer/7680439",
             "screenshot": "assets/howto/upd-android.webp",
-            "screenshotAlt": "Annotated Android System & Updates screen showing OS Security update, Google Play system update, and Play Store auto-update",
-            "caption": "Android Settings → Security & privacy → System & updates.",
+            "screenshotAlt": "Illustration: Android Software updates screen with the security update and Google Play system update, plus Play Store auto-update",
+            "caption": "Android Settings → System → Software updates. Wording varies by phone maker.",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Install Android Security update:",
-                "text": "Open Settings → System → System update (or Security & privacy → System & updates) and install pending OS patches."
+                "lead": "Install software updates:",
+                "text": "Open Settings → System → Software updates and install anything pending."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Install Google Play system update:",
-                "text": "Tap Google Play system update right below it to pull core Google security modules directly."
+                "lead": "Check the Google Play system update:",
+                "text": "Open Settings → About phone → Android version → Google Play system update."
               },
               {
                 "badge": "3",
@@ -924,7 +924,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Update Chrome Guide",
             "url": "https://support.google.com/chrome/answer/95414",
             "screenshot": "assets/howto/upd-chrome.webp",
-            "screenshotAlt": "Annotated Chrome About page highlighting Relaunch button and top-right Update indicator",
+            "screenshotAlt": "Illustration: Chrome About page highlighting Relaunch button and top-right Update indicator",
             "caption": "Open chrome://settings/help to check and apply browser patches immediately.",
             "steps": [
               {
@@ -965,7 +965,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "iCloud Backup Guide",
             "url": "https://support.apple.com/en-us/108366",
             "screenshot": "assets/howto/bkp-icloud.webp",
-            "screenshotAlt": "Annotated iPhone iCloud Backup settings showing Back Up This iPhone ON and Advanced Data Protection",
+            "screenshotAlt": "Illustration: iPhone iCloud Backup settings showing Back Up This iPhone ON and Advanced Data Protection",
             "caption": "iPhone Settings → [Your Name] → iCloud → iCloud Backup.",
             "steps": [
               {
@@ -994,7 +994,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Time Machine Guide",
             "url": "https://support.apple.com/en-us/104984",
             "screenshot": "assets/howto/bkp-timemachine.webp",
-            "screenshotAlt": "Annotated macOS Time Machine settings highlighting Add Backup Disk, Encrypt Backup toggle ON, and ransomware disconnect tip",
+            "screenshotAlt": "Illustration: macOS Time Machine settings highlighting Add Backup Disk, Encrypt Backup toggle ON, and ransomware disconnect tip",
             "caption": "macOS System Settings → General → Time Machine.",
             "steps": [
               {
@@ -1029,7 +1029,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Windows Backup Guide",
             "url": "https://support.microsoft.com/en-us/windows/back-up-and-restore-with-windows-backup-87a81f8a-78fa-456e-b521-ac0560e32338",
             "screenshot": "assets/howto/bkp-windows.webp",
-            "screenshotAlt": "Annotated Windows Backup app showing Folders sync ON, Apps & Settings ON, and offline drive 3-2-1 tip",
+            "screenshotAlt": "Illustration: Windows Backup app showing Folders sync ON, Apps & Settings ON, and offline drive 3-2-1 tip",
             "caption": "Start Menu → Windows Backup.",
             "steps": [
               {
@@ -1059,31 +1059,31 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Android",
         "sections": [
           {
-            "title": "Enable Backup by Google One & Google Photos",
+            "title": "Turn On Android Backup",
             "subtitle": "Encrypted automatic backup of app data, texts, contacts, and photos.",
             "linkLabel": "Android Backup Guide",
             "url": "https://support.google.com/android/answer/2819582",
             "screenshot": "assets/howto/bkp-android.webp",
-            "screenshotAlt": "Annotated Android Backup by Google One showing automatic backup ON and Google Photos backup ON",
-            "caption": "Android Settings → Google → Backup.",
+            "screenshotAlt": "Illustration: Android Backup screen with Device data and Photos & videos switched on, and a Back up now button",
+            "caption": "Android Settings → Google → All services → Backup.",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Turn ON Backup by Google One:",
-                "text": "Automatically saves SMS/MMS, call history, contacts, app data, and device settings."
+                "lead": "Turn on Device data:",
+                "text": "Open Settings → Google → All services → Backup and turn on Device data. It covers apps, texts, call history, and settings."
               },
               {
                 "badge": "2",
                 "tone": "blue",
-                "lead": "Verify Google Photos Backup:",
-                "text": "Open Google Photos → Profile → Photos settings → Backup → ON."
+                "lead": "Turn on Photos & videos:",
+                "text": "It’s on the same Backup screen. You get 15 GB free with your Google Account."
               },
               {
                 "badge": "3",
                 "tone": "green",
                 "lead": "Tap Back up now:",
-                "text": "Verify “Encrypted using your screen lock” appears beneath your backup status."
+                "text": "Use a PIN, pattern, or password screen lock first. Google uses it to encrypt some of your backup."
               }
             ]
           }
@@ -1099,7 +1099,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Open Backblaze Personal",
             "url": "https://www.backblaze.com/cloud-backup/personal",
             "screenshot": "assets/howto/bkp-backblaze.webp",
-            "screenshotAlt": "Annotated Backblaze Personal Backup showing Continuous Backup status and Private Encryption Key setting",
+            "screenshotAlt": "Illustration: Backblaze Personal Backup showing Continuous Backup status and Private Encryption Key setting",
             "caption": "backblaze.com/cloud-backup/personal — continuous offsite cloud backup.",
             "steps": [
               {
@@ -1146,7 +1146,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/bank-chase.webp",
-            "screenshotAlt": "Annotated Chase Fraud Alerts settings highlighting $1.00 transaction threshold, Wire/Zelle alerts, and New device sign-in alerts",
+            "screenshotAlt": "Illustration: Chase Fraud Alerts settings highlighting $1.00 transaction threshold, Wire/Zelle alerts, and New device sign-in alerts",
             "caption": "Chase app / web → Profile & Settings → Alerts.",
             "steps": [
               {
@@ -1181,7 +1181,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Open Amex Account Alerts",
             "url": "https://global.americanexpress.com/account-management/alerts",
             "screenshot": "assets/howto/bank-amex.webp",
-            "screenshotAlt": "Annotated Amex Account Alerts highlighting Instant Purchase Notifications, direct browser bookmarks, and credit/wallet pay",
+            "screenshotAlt": "Illustration: Amex Account Alerts highlighting Instant Purchase Notifications, direct browser bookmarks, and credit/wallet pay",
             "caption": "Amex → Account Services → Alerts & Communications (repeat for every bank/card).",
             "steps": [
               {
@@ -1220,7 +1220,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "title": "1. Enable macOS FileVault & Find My Mac",
             "subtitle": "Encrypt your Mac’s entire storage drive and activate remote wipe.",
             "linkLabel": "macOS FileVault Guide",
-            "url": "https://support.apple.com/en-us/102555",
+            "url": "https://support.apple.com/guide/mac-help/protect-data-on-your-mac-with-filevault-mh11785/mac",
             "extraLinks": [
               {
                 "label": "Open iCloud Find Devices",
@@ -1232,7 +1232,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/dev-apple-filevault.webp",
-            "screenshotAlt": "Annotated macOS Privacy & Security showing FileVault Turned On, Recovery Key saved, and Find My Mac ON",
+            "screenshotAlt": "Illustration: macOS Privacy & Security showing FileVault Turned On, Recovery Key saved, and Find My Mac ON",
             "caption": "macOS System Settings → Privacy & Security → FileVault.",
             "steps": [
               {
@@ -1261,7 +1261,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "iPhone Passcode Guide",
             "url": "https://support.apple.com/en-us/119586",
             "screenshot": "assets/howto/dev-iphone-lock.webp",
-            "screenshotAlt": "Annotated iPhone Face ID & Passcode showing 6-digit/alphanumeric code, Stolen Device Protection ON, and 2-minute Auto-Lock",
+            "screenshotAlt": "Illustration: iPhone Face ID & Passcode showing 6-digit/alphanumeric code, Stolen Device Protection ON, and 2-minute Auto-Lock",
             "caption": "iPhone Settings → Face ID & Passcode + Display & Brightness.",
             "steps": [
               {
@@ -1310,7 +1310,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/dev-windows-bitlocker.webp",
-            "screenshotAlt": "Annotated Windows Device Encryption showing BitLocker ON, 48-digit Recovery Key backup, and Windows Hello",
+            "screenshotAlt": "Illustration: Windows Device Encryption showing BitLocker ON, 48-digit Recovery Key backup, and Windows Hello",
             "caption": "Windows Settings → Privacy & security → Device encryption.",
             "steps": [
               {
@@ -1340,9 +1340,9 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Android",
         "sections": [
           {
-            "title": "Confirm Strong Screen Lock & Google Find My Device",
+            "title": "Confirm a Strong Screen Lock & Google Find Hub",
             "subtitle": "Verify 6+ digit PIN/biometric lock, Theft Detection, and remote wipe.",
-            "linkLabel": "Open Google Find My Device",
+            "linkLabel": "Open Google Find Hub",
             "url": "https://www.google.com/android/find/",
             "extraLinks": [
               {
@@ -1351,7 +1351,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/dev-android-find.webp",
-            "screenshotAlt": "Annotated Android Screen Lock and Google Find My Device remote Locate and Secure controls",
+            "screenshotAlt": "Illustration: Google Find Hub with Play sound, Mark as lost, and Factory reset, plus Android theft protection settings",
             "caption": "google.com/android/find & Android Settings → Security & privacy.",
             "steps": [
               {
@@ -1364,13 +1364,13 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
                 "badge": "2",
                 "tone": "blue",
                 "lead": "Test google.com/android/find:",
-                "text": "Confirm your phone appears online with Locate, Secure device, and Factory reset available."
+                "text": "Sign in and confirm your phone shows up. From here you can use Play sound, Mark as lost (which locks it), or Settings → Factory reset to erase it."
               },
               {
                 "badge": "3",
                 "tone": "amber",
-                "lead": "Turn ON Theft Detection Lock:",
-                "text": "Under Settings → Google → Theft protection, enable Theft Detection Lock and Offline Device Lock."
+                "lead": "Turn on theft protection:",
+                "text": "Open Settings → Google → All services → Theft protection and turn on Theft Detection Lock and Offline Device Lock."
               }
             ]
           }
@@ -1391,9 +1391,9 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "subtitle": "Recognize urgency traps, “quishing” QR codes, and voice-cloning calls.",
             "linkLabel": "Open CISA Phishing Tips",
             "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
-            "screenshot": "assets/howto/phish-cisa.webp",
-            "screenshotAlt": "Annotated CISA Phishing Red-Flag card showing spoofed domain warning, QR/spam text rules, and family safe-word defense",
-            "caption": "cisa.gov — official red flags for phishing, QR scams, and impersonation calls.",
+            "screenshot": "assets/howto/real-phish-cisa.webp",
+            "screenshotAlt": "CISA page titled Know how to spot phishing, listing three steps: Recognize, Resist, and Delete",
+            "caption": "cisa.gov: the government’s own advice on spotting phishing.",
             "steps": [
               {
                 "badge": "1",
@@ -1426,13 +1426,13 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "subtitle": "Check any questionable URL across 90+ security scanners without visiting it.",
             "linkLabel": "Open VirusTotal URL Scanner",
             "url": "https://www.virustotal.com/gui/home/url",
-            "screenshot": "assets/howto/phish-virustotal.webp",
-            "screenshotAlt": "Annotated VirusTotal URL Scanner showing URL tab, pasted suspicious link, and security vendor phishing detections",
-            "caption": "virustotal.com/gui/home/url — paste a copied link to inspect it safely.",
+            "screenshot": "assets/howto/real-phish-virustotal.webp",
+            "screenshotAlt": "VirusTotal home page with the URL tab open and the address box marked",
+            "caption": "virustotal.com: paste a copied link here to check it safely.",
             "steps": [
               {
                 "badge": "1",
-                "tone": "blue",
+                "tone": "green",
                 "lead": "Copy link without opening:",
                 "text": "Right-click (or long-press on mobile) → Copy link address, switch to the URL tab on VirusTotal, and paste it in."
               },
@@ -1467,9 +1467,9 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "subtitle": "Lightweight, Manifest-V3 content blocker by Raymond Hill.",
             "linkLabel": "Install uBlock Origin Lite",
             "url": "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh",
-            "screenshot": "assets/howto/brw-ublock-chrome.webp",
-            "screenshotAlt": "Annotated Chrome Web Store listing for uBlock Origin Lite highlighting Add to Chrome and Optimal filtering mode",
-            "caption": "Chrome Web Store — verify publisher Raymond Hill and switch to Optimal mode.",
+            "screenshot": "assets/howto/real-brw-ublock-chrome.webp",
+            "screenshotAlt": "Chrome Web Store page for uBlock Origin Lite with the Add to Chrome button marked",
+            "caption": "Chrome Web Store: uBlock Origin Lite.",
             "steps": [
               {
                 "badge": "1",
@@ -1497,7 +1497,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Chrome Safe Browsing Guide",
             "url": "https://support.google.com/chrome/answer/9890866",
             "screenshot": "assets/howto/brw-chrome-safebrowsing.webp",
-            "screenshotAlt": "Annotated Chrome Security settings showing Enhanced protection selected and Always use secure connections ON",
+            "screenshotAlt": "Illustration: Chrome Security settings showing Enhanced protection selected and Always use secure connections ON",
             "caption": "chrome://settings/security — select Enhanced protection.",
             "steps": [
               {
@@ -1526,7 +1526,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Install uBlock Origin (Firefox)",
             "url": "https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/",
             "screenshot": "assets/howto/brw-ublock-firefox.webp",
-            "screenshotAlt": "Annotated Firefox Add-ons page for uBlock Origin highlighting Add to Firefox and Allow in Private Windows",
+            "screenshotAlt": "Illustration: Firefox Add-ons page for uBlock Origin highlighting Add to Firefox and Allow in Private Windows",
             "caption": "addons.mozilla.org — official Recommended uBlock Origin add-on.",
             "steps": [
               {
@@ -1555,7 +1555,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Firefox Tracking Protection Guide",
             "url": "https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop",
             "screenshot": "assets/howto/brw-firefox-etp.webp",
-            "screenshotAlt": "Annotated Firefox Privacy & Security showing Strict Enhanced Tracking Protection, Deceptive Content check, and HTTPS-Only Mode",
+            "screenshotAlt": "Illustration: Firefox Privacy & Security showing Strict Enhanced Tracking Protection, Deceptive Content check, and HTTPS-Only Mode",
             "caption": "about:preferences#privacy — select Strict + HTTPS-Only Mode.",
             "steps": [
               {
@@ -1585,37 +1585,37 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Microsoft Edge",
         "sections": [
           {
-            "title": "1. Install uBlock Origin in Microsoft Edge",
-            "subtitle": "Install uBlock Origin from Microsoft Edge Add-ons (with uBlock Origin Lite as MV3 fallback).",
-            "linkLabel": "Install uBlock Origin (Edge)",
-            "url": "https://microsoftedge.microsoft.com/addons/detail/ublock-origin/odfafepnkmbhccpbejgmiehpchacaeak",
+            "title": "1. Install uBlock Origin Lite in Microsoft Edge",
+            "subtitle": "Made by the developer of uBlock Origin. Edge is phasing out the full version.",
+            "linkLabel": "Install uBlock Origin Lite (Edge)",
+            "url": "https://microsoftedge.microsoft.com/addons/detail/ublock-origin-lite/cimighlppcgcoapaliogpjjdehbnofhn",
             "extraLinks": [
               {
-                "label": "uBlock Origin Lite (MV3 Fallback)",
-                "url": "https://microsoftedge.microsoft.com/addons/detail/ublock-origin-lite/cimighlppcgcoapaliogpjjdehbnofhn"
+                "label": "Full uBlock Origin (being phased out)",
+                "url": "https://microsoftedge.microsoft.com/addons/detail/ublock-origin/odfafepnkmbhccpbejgmiehpchacaeak"
               }
             ],
-            "screenshot": "assets/howto/brw-ublock-edge.webp",
-            "screenshotAlt": "Authentic Microsoft Edge Add-ons store listing for uBlock Origin highlighting Get button, Allow in InPrivate, and uBlock Origin Lite MV3 fallback",
-            "caption": "microsoftedge.microsoft.com — verify developer Raymond Hill and click Get.",
+            "screenshot": "assets/howto/real-brw-ublock-edge.webp",
+            "screenshotAlt": "Microsoft Edge Add-ons page for uBlock Origin Lite with the Get button marked",
+            "caption": "Microsoft Edge Add-ons: uBlock Origin Lite. Get is gray here because we opened the page in a different browser. In Edge you can click it.",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Click Get to install uBlock Origin:",
-                "text": "Verify the developer is Raymond Hill on the Microsoft Edge Add-ons page and click Get → Add extension."
+                "lead": "Click Get:",
+                "text": "Check that the developer is Raymond Hill (gorhill), then click Get → Add extension."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Enable Allow in InPrivate & prune add-ons:",
-                "text": "Open edge://extensions, click Details under uBlock Origin, toggle “Allow in InPrivate” ON, and remove any unrecognized extensions."
+                "lead": "Allow it in InPrivate windows:",
+                "text": "Open edge://extensions, click Details under uBlock Origin Lite, and turn on Allow in InPrivate. Remove any extensions you don’t recognize."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "If your Edge build blocks MV2, use uBlock Origin Lite:",
-                "text": "Use the MV3 Fallback button above to install uBlock Origin Lite (same author) and set its filtering slider to Optimal."
+                "lead": "Set filtering to Optimal:",
+                "text": "Click the uBlock Origin Lite icon and move the slider to Optimal. The full uBlock Origin still has a store page, but it carries a warning that it may be removed soon."
               }
             ]
           },
@@ -1631,8 +1631,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/brw-edge-privacy.webp",
-            "screenshotAlt": "Authentic Edge Privacy settings highlighting Strict tracking prevention, Microsoft Defender SmartScreen ON, and Automatic HTTPS",
-            "caption": "edge://settings/privacy — select Strict + verify Microsoft Defender SmartScreen is ON.",
+            "screenshotAlt": "Illustration: Edge privacy settings with Strict tracking prevention selected and Protect from harmful sites and downloads on",
+            "caption": "edge://settings/privacy. Select Strict, then open Security and check harmful-site protection.",
             "steps": [
               {
                 "badge": "1",
@@ -1643,8 +1643,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Confirm Microsoft Defender SmartScreen is ON:",
-                "text": "Under Security, keep Microsoft Defender SmartScreen and potentially unwanted app blocking turned ON."
+                "lead": "Keep “Protect from harmful sites and downloads” on:",
+                "text": "Open Settings → Privacy, search, and services → Security. This switch controls Microsoft Defender SmartScreen."
               },
               {
                 "badge": "3",
@@ -1678,7 +1678,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/oauth-google.webp",
-            "screenshotAlt": "Annotated Google Third-party apps screen showing Delete all connections button on dormant app",
+            "screenshotAlt": "Illustration: Google Third-party apps screen showing Delete all connections button on dormant app",
             "caption": "myaccount.google.com/connections — audit and revoke unused third-party access.",
             "steps": [
               {
@@ -1701,7 +1701,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Open Microsoft App Access",
             "url": "https://account.live.com/consent/Manage",
             "screenshot": "assets/howto/oauth-microsoft.webp",
-            "screenshotAlt": "Annotated Microsoft App Permissions screen highlighting Remove these permissions button",
+            "screenshotAlt": "Illustration: Microsoft App Permissions screen highlighting Remove these permissions button",
             "caption": "account.live.com/consent/Manage — remove old OAuth grants.",
             "steps": [
               {
@@ -1736,7 +1736,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/priv-apple.webp",
-            "screenshotAlt": "Annotated iPhone Privacy settings showing Location While Using, AirDrop Contacts Only, and Tracking Off",
+            "screenshotAlt": "Illustration: iPhone Privacy settings showing Location While Using, AirDrop Contacts Only, and Tracking Off",
             "caption": "iPhone Settings → Privacy & Security + General → AirDrop.",
             "steps": [
               {
@@ -1771,7 +1771,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Android Location Guide",
             "url": "https://support.google.com/android/answer/3467281",
             "screenshot": "assets/howto/priv-android.webp",
-            "screenshotAlt": "Annotated Android Location & Permission Manager showing Allow only while using the app and Play Store only tip",
+            "screenshotAlt": "Illustration: Android Location & Permission Manager showing Allow only while using the app and Play Store only tip",
             "caption": "Android Settings → Location & Security and privacy → Permission manager.",
             "steps": [
               {
@@ -1807,19 +1807,19 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "All Platforms Hub",
         "sections": [
           {
-            "title": "Use the Privacy Settings Directory for Every Account",
-            "subtitle": "Direct links to hidden privacy controls across social, shopping & streaming sites.",
+            "title": "Use the Privacy Settings Directory for Your Other Accounts",
+            "subtitle": "Direct links to privacy controls for phones, social media, and shopping apps.",
             "linkLabel": "Open Privacy Settings Hub",
             "url": "https://www.staysafeonline.org/articles/manage-your-privacy-settings",
-            "screenshot": "assets/howto/soc-hub.webp",
-            "screenshotAlt": "Annotated StaySafeOnline Privacy Settings Hub showing social platform shortcuts and PII cleanup checklist",
-            "caption": "staysafeonline.org — maintained direct links for every major consumer platform.",
+            "screenshot": "assets/howto/real-soc-hub.webp",
+            "screenshotAlt": "National Cybersecurity Alliance page with links to social media privacy settings; the first Facebook link is marked",
+            "caption": "staysafeonline.org: privacy links for phones, social media, and shopping apps.",
             "steps": [
               {
                 "badge": "1",
-                "tone": "blue",
-                "lead": "Jump directly to each platform:",
-                "text": "Open the hub to reach privacy pages for TikTok, X, Reddit, Venmo, Amazon, and streaming apps without hunting through menus."
+                "tone": "green",
+                "lead": "Jump straight to each setting:",
+                "text": "The page links to privacy settings for Google, Microsoft, Facebook, Instagram, TikTok, Snapchat, LinkedIn, WhatsApp, Amazon, and Venmo, and says what to change in each."
               },
               {
                 "badge": "2",
@@ -1847,7 +1847,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Open Facebook Privacy Checkup",
             "url": "https://www.facebook.com/privacy/checkup/",
             "screenshot": "assets/howto/soc-facebook.webp",
-            "screenshotAlt": "Annotated Facebook Privacy Checkup showing Friends/Only me settings, disabling search engine lookup, and removing old apps",
+            "screenshotAlt": "Illustration: Facebook Privacy Checkup showing Friends/Only me settings, disabling search engine lookup, and removing old apps",
             "caption": "facebook.com/privacy/checkup/ — step through all three privacy tiles.",
             "steps": [
               {
@@ -1892,7 +1892,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/soc-linkedin.webp",
-            "screenshotAlt": "Annotated LinkedIn Privacy settings showing Email visibility Only me, hiding Connections list, and AI data opt-out",
+            "screenshotAlt": "Illustration: LinkedIn Privacy settings showing Email visibility Only me, hiding Connections list, and AI data opt-out",
             "caption": "linkedin.com/mypreferences/d/settings/email-address-visibility — direct Visibility & GenAI controls.",
             "steps": [
               {
@@ -1933,7 +1933,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/soc-instagram.webp",
-            "screenshotAlt": "Annotated Instagram Settings showing Private account ON, Manually approve tags ON, and app-based 2FA",
+            "screenshotAlt": "Illustration: Instagram Settings showing Private account ON, Manually approve tags ON, and app-based 2FA",
             "caption": "instagram.com/accounts/who_can_see_your_content/ & accountscenter.instagram.com/password_and_security/.",
             "steps": [
               {
@@ -1979,27 +1979,27 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
                 "url": "https://haveibeenpwned.com/NotifyMe"
               }
             ],
-            "screenshot": "assets/howto/breach-hibp.webp",
-            "screenshotAlt": "Annotated Have I Been Pwned email search showing pwned? button, breach list, and Notify me alert signup",
-            "caption": "haveibeenpwned.com — trusted free breach lookup and notification service.",
+            "screenshot": "assets/howto/real-breach-hibp.webp",
+            "screenshotAlt": "Have I Been Pwned home page with the email search box and Notify Me link marked",
+            "caption": "haveibeenpwned.com: free breach lookup and alerts.",
             "steps": [
               {
                 "badge": "1",
-                "tone": "blue",
+                "tone": "green",
                 "lead": "Search every email you use:",
-                "text": "Enter your primary and backup email addresses and click pwned? to see historical breaches."
+                "text": "Enter your main and backup email addresses and click Check."
               },
               {
                 "badge": "2",
-                "tone": "red",
-                "lead": "Rotate exposed AND reused passwords:",
-                "text": "Change your password on any breached service—and on EVERY other site where you ever reused that same password."
+                "tone": "blue",
+                "lead": "Sign up for Notify Me:",
+                "text": "Click Notify Me at the top of the page to get a free email if your address shows up in a future breach."
               },
               {
                 "badge": "3",
-                "tone": "green",
-                "lead": "Sign up for Notify me:",
-                "text": "Click Notify me in the top navigation so you get an instant free alert if your email appears in a future breach."
+                "tone": "red",
+                "lead": "Rotate exposed AND reused passwords:",
+                "text": "Change your password on any breached service—and on EVERY other site where you ever reused that same password."
               }
             ]
           }
@@ -2015,7 +2015,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Open Google Password Checkup",
             "url": "https://passwords.google.com/checkup/start",
             "screenshot": "assets/howto/breach-google.webp",
-            "screenshotAlt": "Annotated Google Password Checkup highlighting Compromised passwords Change password button and Reused passwords",
+            "screenshotAlt": "Illustration: Google Password Checkup highlighting Compromised passwords Change password button and Reused passwords",
             "caption": "passwords.google.com/checkup/start — prioritize Compromised passwords first.",
             "steps": [
               {
@@ -2050,7 +2050,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Apple Passwords Guide",
             "url": "https://support.apple.com/guide/iphone/automatically-fill-in-strong-passwords-iphf9219d8c9/ios",
             "screenshot": "assets/howto/breach-apple.webp",
-            "screenshotAlt": "Annotated Apple Passwords Security Recommendations showing data leak alert, Change Password button, and Detect Compromised Passwords ON",
+            "screenshotAlt": "Illustration: Apple Passwords Security Recommendations showing data leak alert, Change Password button, and Detect Compromised Passwords ON",
             "caption": "Passwords app → Security — rotate leaked and reused credentials.",
             "steps": [
               {
@@ -2091,7 +2091,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Open CISA Home Network Security",
             "url": "https://www.cisa.gov/news-events/news/home-network-security",
             "screenshot": "assets/howto/wifi-router.webp",
-            "screenshotAlt": "Annotated Home Router admin panel showing WPA3 + firmware auto-update, Guest/IoT isolation ON, and Remote Management/WPS/UPnP OFF",
+            "screenshotAlt": "Illustration: Home Router admin panel showing WPA3 + firmware auto-update, Guest/IoT isolation ON, and Remote Management/WPS/UPnP OFF",
             "caption": "Router admin app (eero / Nest / Orbi / Asus) or web console (usually 192.168.1.1).",
             "steps": [
               {
@@ -2136,7 +2136,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               }
             ],
             "screenshot": "assets/howto/wifi-dns-public.webp",
-            "screenshotAlt": "Annotated Router WAN DNS settings showing Quad9 9.9.9.9 / 149.112.112.112 and Cloudflare Malware Block 1.1.1.2 / 1.0.0.2",
+            "screenshotAlt": "Illustration: Router WAN DNS settings showing Quad9 9.9.9.9 / 149.112.112.112 and Cloudflare Malware Block 1.1.1.2 / 1.0.0.2",
             "caption": "Router WAN / Internet Settings → Custom DNS Servers.",
             "steps": [
               {
@@ -2171,7 +2171,7 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             "linkLabel": "Open NextDNS Dashboard",
             "url": "https://my.nextdns.io/",
             "screenshot": "assets/howto/wifi-nextdns.webp",
-            "screenshotAlt": "Annotated NextDNS dashboard highlighting Security Threat Feeds ON, Privacy Blocklists, and iPhone/Android/Router setup profiles",
+            "screenshotAlt": "Illustration: NextDNS dashboard highlighting Security Threat Feeds ON, Privacy Blocklists, and iPhone/Android/Router setup profiles",
             "caption": "my.nextdns.io — free tier covers up to 300,000 queries/month.",
             "steps": [
               {
@@ -2211,9 +2211,9 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
                 "url": "https://adguard-dns.io/en/dashboard/"
               }
             ],
-            "screenshot": "assets/howto/wifi-adguard-dns.webp",
-            "screenshotAlt": "Authentic AdGuard DNS view showing free Public DNS IPs 94.140.14.14 / 94.140.15.15, Private Dashboard blocklists and query log, and encrypted DoH/DoT setup",
-            "caption": "adguard-dns.io — free Public DNS (no account needed) or Private DNS (300k free queries/mo).",
+            "screenshot": "assets/howto/real-wifi-adguard-dns.webp",
+            "screenshotAlt": "AdGuard public DNS page with manual setup open and the Routers section marked",
+            "caption": "adguard-dns.io: open Routers for AdGuard’s own setup steps.",
             "steps": [
               {
                 "badge": "1",

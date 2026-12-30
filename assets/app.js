@@ -1029,6 +1029,13 @@
     document.getElementById('drawer-complete-lbl').textContent = isDone ? 'Mark Incomplete' : 'Mark Complete';
   }
 
+  // Files named real-*.webp are captures of the live page; everything else is drawn.
+  function shotLabel(src) {
+    return src.indexOf('/real-') !== -1
+      ? 'Screenshot taken December 2026.'
+      : 'Illustration. Your screen may look different.';
+  }
+
   function buildGuideSectionCard(sec, seen) {
     var card = document.createElement('section');
     card.className = 'guide-card';
@@ -1106,16 +1113,17 @@
       shotBtn.appendChild(zoomChip);
 
       shotBtn.addEventListener('click', function () {
-        openLightbox(sec.screenshot, sec.screenshotAlt || sec.title, sec.caption || sec.title);
+        openLightbox(sec.screenshot, sec.screenshotAlt || sec.title, shotLabel(sec.screenshot) + ' ' + (sec.caption || sec.title));
       });
       fig.appendChild(shotBtn);
 
-      if (sec.caption) {
-        var cap = document.createElement('figcaption');
-        cap.className = 'guide-shot-cap';
-        cap.textContent = sec.caption;
-        fig.appendChild(cap);
-      }
+      var cap = document.createElement('figcaption');
+      cap.className = 'guide-shot-cap';
+      var kind = document.createElement('strong');
+      kind.textContent = shotLabel(sec.screenshot);
+      cap.appendChild(kind);
+      if (sec.caption) cap.appendChild(document.createTextNode(' ' + sec.caption));
+      fig.appendChild(cap);
       card.appendChild(fig);
     }
 
