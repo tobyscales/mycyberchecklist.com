@@ -181,8 +181,11 @@ body {
   transition: transform 200ms cubic-bezier(0.2, 0, 0, 1), opacity 160ms ease;
 }
 .sticky-score-bar.visible { transform: translateY(0); opacity: 1; pointer-events: auto; }
-.sticky-score-inner { max-width: 860px; width: 100%; margin: 0 auto; padding: 9px 20px; display: flex; align-items: center; gap: 12px; }
-.sticky-track-wrap { flex: 1; min-width: 80px; }
+.sticky-score-inner { max-width: 860px; width: 100%; margin: 0 auto; padding: 9px 20px; display: flex; align-items: center; gap: 18px; }
+.sticky-title { font-size: 15px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.4; color: var(--ink-primary); white-space: nowrap; flex-shrink: 0; }
+.sticky-track-wrap { flex: 1; min-width: 0; }
+.sticky-track-wrap, .sticky-count { opacity: 0; transition: opacity 160ms ease; }
+.sticky-score-bar.has-progress .sticky-track-wrap, .sticky-score-bar.has-progress .sticky-count { opacity: 1; }
 .sticky-count { font-family: var(--font-ui); font-size: 12px; font-weight: 500; color: var(--ink-muted); font-variant-numeric: tabular-nums; white-space: nowrap; flex-shrink: 0; }
 
 .hero-card {
@@ -579,7 +582,8 @@ body {
 
   .card-main { padding: 14px 12px; gap: 10px; }
   .card-head { flex-direction: column; gap: 2px; }
-  .sticky-score-inner { padding: 8px 14px; gap: 10px; }
+  .sticky-score-inner { padding: 8px 14px; gap: 12px; }
+  .sticky-title { font-size: 14px; }
 }
 
 @media (max-width: 640px) {

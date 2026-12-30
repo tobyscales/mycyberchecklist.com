@@ -1301,16 +1301,17 @@
 
     var heroEl = document.getElementById('hero-card');
     var stickyBar = document.getElementById('sticky-score-bar');
+    var titleEl = document.getElementById('site-title');
+    // Copied from the heading so each site shows its own name.
+    document.getElementById('sticky-title').textContent = titleEl.textContent;
     function syncStickyBar() {
-      if (!heroEl || !stickyBar) return;
-      var show = heroEl.getBoundingClientRect().bottom < 16;
+      var show = titleEl.getBoundingClientRect().bottom < 8;
       stickyBar.classList.toggle('visible', show);
+      stickyBar.classList.toggle('has-progress', heroEl.getBoundingClientRect().bottom < 48);
       stickyBar.setAttribute('aria-hidden', String(!show));
     }
-    if ('IntersectionObserver' in window && heroEl) {
-      new IntersectionObserver(syncStickyBar, { threshold: [0, 0.05] }).observe(heroEl);
-    }
     window.addEventListener('scroll', syncStickyBar, { passive: true });
+    window.addEventListener('resize', syncStickyBar, { passive: true });
     syncStickyBar();
 
     window.addEventListener('storage', function (ev) {
