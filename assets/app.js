@@ -17,17 +17,17 @@
   // Rings run inside out: Critical is the center ring, Advanced is the outer one.
   var PRIORITIES = [
     {
-      id: 1, name: 'Critical', ringRadius: 54, defaultPoints: 4, dotClass: 'dot-p1',
+      id: 1, name: 'Critical', ringRadius: 54, defaultPoints: 4,
       desc: 'Protects your email, phone number, money, and passwords.',
       clearedMsg: 'All Critical steps done.'
     },
     {
-      id: 2, name: 'High', ringRadius: 67, defaultPoints: 3, dotClass: 'dot-p2',
+      id: 2, name: 'High', ringRadius: 67, defaultPoints: 3,
       desc: 'Catches fraud early and blocks common scams.',
       clearedMsg: 'All High steps done.'
     },
     {
-      id: 3, name: 'Advanced Security Measures', ringRadius: 80, defaultPoints: 2, dotClass: 'dot-p3',
+      id: 3, name: 'Advanced Security Measures', ringRadius: 80, defaultPoints: 2,
       desc: 'Protects your devices, files, privacy, and home network.',
       clearedMsg: 'All Advanced steps done.'
     }
@@ -321,7 +321,6 @@
     close: ['M18 6L6 18', 'M6 6l12 12'],
     dark_mode: ['M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z'],
     light_mode: ['M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10z', 'M12 1v2', 'M12 21v2', 'M4.22 4.22l1.42 1.42', 'M18.36 18.36l1.42 1.42', 'M1 12h2', 'M21 12h2', 'M4.22 19.78l1.42-1.42', 'M18.36 5.64l1.42-1.42'],
-    menu_book: ['M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z', 'M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z'],
     open_in_new: ['M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6', 'M15 3h6v6', 'M10 14L21 3'],
     shield: ['M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'],
     tips_and_updates: ['M9 18h6', 'M10 22h4', 'M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z'],
@@ -647,16 +646,8 @@
     detailsBtn.className = 'details-toggle';
     detailsBtn.id = 'toggle-' + item.id;
     detailsBtn.setAttribute('aria-haspopup', 'dialog');
-    detailsBtn.appendChild(makeIcon(hasGuide ? 'menu_book' : 'chevron_right'));
-    var dtLabel = document.createElement('span');
-    dtLabel.textContent = 'How To';
-    detailsBtn.appendChild(dtLabel);
-    if (hasGuide) {
-      var gPill = document.createElement('span');
-      gPill.className = 'guide-pill';
-      gPill.textContent = 'Step-by-step guide';
-      detailsBtn.appendChild(gPill);
-    }
+    detailsBtn.textContent = 'Show me how';
+    detailsBtn.setAttribute('aria-label', 'Show me how: ' + item.title);
     howtoBar.appendChild(detailsBtn);
     if (!hasSteps && !hasLinks && !hasGuide) howtoBar.style.display = 'none';
     body.appendChild(howtoBar);
@@ -739,12 +730,9 @@
       header.className = 'section-header';
       var titleWrap = document.createElement('div');
       titleWrap.className = 'section-title-wrap';
-      var dot = document.createElement('span');
-      dot.className = 'priority-dot ' + group.dotClass;
       var h2 = document.createElement('h2');
       h2.className = 'section-heading';
       h2.textContent = group.name;
-      titleWrap.appendChild(dot);
       titleWrap.appendChild(h2);
 
       var desc = document.createElement('p');
@@ -1201,9 +1189,6 @@
     var group = PRIORITIES.find(function (g) { return g.id === item.priority; }) || PRIORITIES[0];
     var eyebrow = document.getElementById('drawer-eyebrow');
     eyebrow.textContent = '';
-    var dot = document.createElement('span');
-    dot.className = 'priority-dot ' + group.dotClass;
-    eyebrow.appendChild(dot);
     eyebrow.appendChild(document.createTextNode('#' + item.rank + ' · ' + group.name + (item.time ? ' · ' + item.time : '')));
 
     document.getElementById('drawer-title').textContent = item.title;
