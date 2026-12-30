@@ -1,44 +1,44 @@
 /* Lazy-loaded illustrated How-To walkthrough guides for checklist items */
 window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
   "lockdown-email": {
-    "why": "Your primary inbox is the master reset switch for banking, cloud storage, mobile carriers, and social accounts. Lock it down first so an attacker cannot quietly reset passwords behind your back.",
+    "why": "Almost every site lets you reset a password by email. Someone who gets into your inbox can use that to get into everything else, and you may not notice for a while.",
     "providers": [
       {
         "id": "google",
-        "label": "Gmail / Google",
+        "label": "Gmail",
         "sections": [
           {
-            "title": "1. Check Devices, Activity & Recovery",
-            "subtitle": "Kick out unfamiliar sessions and verify your recovery phone & email.",
+            "title": "Check who’s signed in",
+            "subtitle": "",
             "linkLabel": "Open Google Security Checkup",
             "url": "https://myaccount.google.com/security-checkup",
             "screenshot": "assets/howto/email-google-security-checkup.webp",
             "screenshotAlt": "Illustration: Google Security Checkup showing Your devices Sign out button, Recent security activity, and Sign-in and recovery checks",
-            "caption": "myaccount.google.com/security-checkup: check devices, 28-day activity, and recovery details.",
+            "caption": "myaccount.google.com/security-checkup",
             "steps": [
               {
                 "badge": "1",
                 "tone": "red",
-                "lead": "Review Your devices:",
-                "text": "Expand Your devices and check every signed-in phone, laptop, and location. Click Sign out immediately on any device you no longer own or do not recognize."
+                "lead": "",
+                "text": "Open Your devices and look through the list. If there’s a phone or computer you don’t recognize, or one you no longer own, click Sign out."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Scan Recent security activity:",
-                "text": "Check the last 28 days of logins, password edits, and added security keys. Click No, it wasn’t me on anything unfamiliar to trigger Google’s emergency lockdown."
+                "lead": "",
+                "text": "Under Recent security activity, look for sign-ins or password changes you didn’t make. If you find one, click “No, it wasn’t me” and Google will help you secure the account."
               },
               {
                 "badge": "3",
                 "tone": "green",
-                "lead": "Verify Sign-in & recovery:",
-                "text": "Confirm 2-Step Verification is On (prefer passkeys or an authenticator app over SMS) and verify that your Recovery phone and Recovery email belong only to you."
+                "lead": "",
+                "text": "Make sure 2-Step Verification is on, and that the recovery phone and email are yours."
               }
             ]
           },
           {
-            "title": "2. Inspect Hidden Forwarding & Filters",
-            "subtitle": "Make sure nobody secretly forwards your password-reset emails to another inbox.",
+            "title": "Look for hidden forwarding",
+            "subtitle": "Someone who got in once may have set Gmail to keep sending them copies.",
             "linkLabel": "Open Gmail Forwarding",
             "url": "https://mail.google.com/mail/u/0/#settings/fwdandpop",
             "extraLinks": [
@@ -49,25 +49,25 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/email-gmail-forwarding.webp",
             "screenshotAlt": "Illustration: Gmail Forwarding and POP/IMAP settings highlighting Disable forwarding, Filters and Blocked Addresses tab, and suspicious forwarding addresses",
-            "caption": "Gmail Settings → Forwarding and POP/IMAP & Filters and Blocked Addresses.",
+            "caption": "Gmail settings → Forwarding and POP/IMAP",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Confirm Disable forwarding is selected:",
-                "text": "Under Forwarding, verify Disable forwarding is active unless you intentionally forward mail to an address you control."
+                "lead": "",
+                "text": "Make sure Disable forwarding is selected, unless you set up forwarding yourself."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Check Filters and Blocked Addresses:",
-                "text": "Click the Filters and Blocked Addresses tab to the left and delete any filter you didn’t create, especially rules set to “Skip the Inbox,” “Delete it,” or “Forward it to.”"
+                "lead": "",
+                "text": "Open the Filters and Blocked Addresses tab. Delete any filter you didn’t create, especially one that forwards or deletes mail."
               },
               {
                 "badge": "3",
                 "tone": "red",
-                "lead": "Remove unknown forwarding addresses:",
-                "text": "If you see any unrecognized address in the “Forward a copy of incoming mail to” dropdown, delete it and change your Google password right away."
+                "lead": "",
+                "text": "If you see an address you don’t know in the forwarding menu, remove it and change your password."
               }
             ]
           }
@@ -75,34 +75,34 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
       },
       {
         "id": "apple",
-        "label": "Apple / iCloud",
+        "label": "Apple",
         "sections": [
           {
-            "title": "Check Trusted Devices & Account Recovery",
-            "subtitle": "Remove unknown hardware and confirm Two-Factor Authentication & Recovery Contacts.",
+            "title": "Check your Apple devices",
+            "subtitle": "",
             "linkLabel": "Open Apple Devices",
             "url": "https://account.apple.com/account/manage/section/devices",
             "screenshot": "assets/howto/email-apple-devices.webp",
             "screenshotAlt": "Illustration: Apple Account Devices screen showing Remove from account button, Sign-In and Security sidebar, and iPhone/Mac Recovery Contacts path",
-            "caption": "account.apple.com: review every device tied to your Apple Account & iCloud Mail.",
+            "caption": "account.apple.com",
             "steps": [
               {
                 "badge": "1",
                 "tone": "red",
-                "lead": "Remove unrecognized devices:",
-                "text": "Open Devices in the left sidebar, click any unfamiliar or retired hardware, and select Remove from account to cut off iCloud and Find My access immediately."
+                "lead": "",
+                "text": "Open Devices. If something on the list isn’t yours, select it and choose Remove from account."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Check Sign-In and Security:",
-                "text": "Select Sign-In and Security to confirm your primary email, trusted phone numbers, and Two-Factor Authentication status."
+                "lead": "",
+                "text": "Open Sign-In and Security and check that your email address and trusted phone numbers are right."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Verify Recovery Contacts on iPhone/Mac:",
-                "text": "On a trusted Apple device, open Settings → [Your Name] → Sign-In & Security → Recovery Contacts and make sure only people you trust are listed."
+                "lead": "",
+                "text": "On your iPhone or Mac, go to Settings → your name → Sign-In & Security → Recovery Contacts. You should recognize everyone there."
               }
             ]
           }
@@ -110,52 +110,52 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
       },
       {
         "id": "microsoft",
-        "label": "Microsoft / Outlook",
+        "label": "Outlook",
         "sections": [
           {
-            "title": "Review 30-Day Sign-In Activity & Lock Down",
-            "subtitle": "Flag unauthorized sign-ins and force a sign-out across every session.",
+            "title": "Check recent sign-ins",
+            "subtitle": "",
             "linkLabel": "Open Microsoft Recent Activity",
             "url": "https://account.live.com/Activity",
             "screenshot": "assets/howto/email-microsoft-activity.webp",
             "screenshotAlt": "Illustration: Microsoft Recent activity screen highlighting This wasn’t me button, Secure your account banner, and routine sign-in rows",
-            "caption": "account.live.com/Activity: review Unusual activity and 30-day sign-in logs.",
+            "caption": "account.live.com/Activity",
             "steps": [
               {
                 "badge": "1",
                 "tone": "red",
-                "lead": "Flag Unusual activity immediately:",
-                "text": "Expand any unfamiliar sign-in under Unusual activity (check IP, country, and browser) and click This wasn’t me."
+                "lead": "",
+                "text": "Look at Unusual activity first. If a sign-in wasn’t you, click “This wasn’t me.”"
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Click Secure your account:",
-                "text": "Follow the Secure your account prompt to change your password, verify MFA methods, and trigger Sign out everywhere."
+                "lead": "",
+                "text": "Then follow Secure your account to change your password and sign out everywhere."
               },
               {
                 "badge": "3",
                 "tone": "green",
-                "lead": "Spot-check standard Recent activity:",
-                "text": "Scroll the routine Recent activity log from the past 30 days to confirm every successful sign-in matches your own devices and travel."
+                "lead": "",
+                "text": "Scroll through the rest of the last 30 days. The places and devices should all look familiar."
               }
             ]
           }
         ]
       }
     ],
-    "tip": "Still relying on a legacy ISP email (Comcast, Spectrum, AT&T, or older webmail without app-based MFA or passkeys)? Start moving banking, mobile carrier, and tax logins to a modern provider with strong MFA."
+    "tip": "If your email address came from your internet provider (Comcast, Spectrum, AT&T), check whether it supports MFA. If it doesn’t, move your bank and phone accounts to an address that does."
   },
   "carrier-sim-lock": {
-    "why": "In a SIM-swap attack, criminals trick your mobile carrier into moving your phone number to their SIM card so they can intercept SMS bank codes and password resets. A free Number Lock shuts this down.",
+    "why": "It can take one convincing phone call. A thief pretends to be you, your carrier moves your number to their phone, and your bank’s text codes start going to them. With a lock on, the number shouldn’t move until you turn the lock off.",
     "providers": [
       {
         "id": "verizon",
         "label": "Verizon",
         "sections": [
           {
-            "title": "Enable Verizon Number Lock & SIM Protection",
-            "subtitle": "Sign in directly to Verizon’s Number Lock screen and lock every mobile line.",
+            "title": "Lock your Verizon number",
+            "subtitle": "Number Lock stops transfers to another carrier. SIM Protection stops swaps to another phone. You want both.",
             "linkLabel": "Open Verizon Number Lock",
             "url": "https://www.verizon.com/digital/nsa/secure/ui/acct/privacy/numberlock",
             "extraLinks": [
@@ -170,25 +170,25 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/sim-verizon.webp",
             "screenshotAlt": "Illustration: My Verizon Number Lock screen showing Edit button, per-line On/Off toggles, Save changes, and SIM Protection sidebar item",
-            "caption": "verizon.com/digital/nsa/secure/ui/acct/privacy/numberlock: Account › Account settings › Security settings.",
+            "caption": "verizon.com/digital/nsa/secure/ui/acct/privacy/numberlock",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Click Edit and toggle every line to On:",
-                "text": "After signing in, you land on Number Lock. Click Edit (if shown) and switch each mobile line to On so no Number Transfer PIN can be generated."
+                "lead": "",
+                "text": "After you sign in, click Edit and switch every line to On."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Click Save changes & complete MFA:",
-                "text": "Confirm the one-time verification prompt to lock your lines, and also check Account PIN in the left menu to ensure it isn’t guessable."
+                "lead": "",
+                "text": "Click Save changes and enter the code Verizon sends you. While you’re there, open Account PIN in the left menu and change it if it’s easy to guess."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Also enable SIM Protection:",
-                "text": "Click SIM Protection right below Number Lock in the left sidebar (or use the SIM Protection button above) to block unauthorized SIM swaps."
+                "lead": "",
+                "text": "Open SIM Protection, just below Number Lock, and turn that on too."
               }
             ]
           }
@@ -199,8 +199,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "AT&T",
         "sections": [
           {
-            "title": "Lock Your Account in the AT&T App + Set a Passcode",
-            "subtitle": "AT&T only offers Wireless Account Lock in its app. The passcode can be set online.",
+            "title": "Lock your AT&T account",
+            "subtitle": "The lock is only in the app, and it has to be on a phone that’s part of your account.",
             "linkLabel": "Open AT&T Sign-in & Passcode",
             "url": "https://www.att.com/acctmgmt/profile/signininfo",
             "extraLinks": [
@@ -211,25 +211,19 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/sim-att.webp",
             "screenshotAlt": "Illustration: AT&T app Wireless account lock screen with a Swipe to lock slider, next to the extra security passcode setting on att.com",
-            "caption": "AT&T app → person icon → Wireless account lock, and att.com/acctmgmt/profile/signininfo.",
+            "caption": "AT&T app, and att.com/acctmgmt/profile/signininfo",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Swipe to lock in the AT&T app:",
-                "text": "Open the AT&T app, tap the person icon, scroll to Wireless account lock, then swipe to lock."
+                "lead": "",
+                "text": "In the AT&T app, tap the person icon, scroll to Wireless account lock, and swipe to lock."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Set an Extra Security Passcode online:",
-                "text": "Use the button above to open Profile → Sign-in info & Passcode → Manage extra security and set a unique 4–8 digit PIN."
-              },
-              {
-                "badge": "3",
-                "tone": "blue",
-                "lead": "Use a phone on your account:",
-                "text": "AT&T requires the app on a device that is active on your wireless account. AT&T Prepaid customers can use the lock too."
+                "lead": "",
+                "text": "On att.com, open Sign-in info and choose Manage extra security. Set a passcode of 4 to 8 digits that isn’t a birthday or an address."
               }
             ]
           }
@@ -240,8 +234,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "T-Mobile",
         "sections": [
           {
-            "title": "Enable SIM Protection & Port Out Protection",
-            "subtitle": "Jump directly to T-Mobile SIM swap prevention, then add Port Out Protection.",
+            "title": "Lock your T-Mobile number",
+            "subtitle": "",
             "linkLabel": "Open T-Mobile SIM Swap Lock",
             "url": "https://www.t-mobile.com/my-account/settings/security/fraud-block/sim-swap",
             "extraLinks": [
@@ -256,25 +250,25 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/sim-tmobile.webp",
             "screenshotAlt": "Illustration: T-Mobile Magenta web portal showing Privacy & notifications › SIM protection master toggle for all lines and Save changes button",
-            "caption": "t-mobile.com/my-account/settings/security/fraud-block/sim-swap: SIM protection & Port Out Protection.",
+            "caption": "t-mobile.com/my-account/settings/security/fraud-block/sim-swap",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Toggle SIM protection for all lines On:",
-                "text": "You land directly on T-Mobile’s SIM swap security page. Flip the master switch “Toggle SIM protection for all lines in this account” to On."
+                "lead": "",
+                "text": "Turn on “Toggle SIM protection for all lines in this account.”"
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Click Save changes:",
-                "text": "Confirm the magenta Save changes button and complete the one-time verification code prompt."
+                "lead": "",
+                "text": "Click Save changes and enter the code T-Mobile sends you."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Add Port Out Protection in the T-Life app:",
-                "text": "Open the Manage tab → See Plans → Manage add-ons → check Port Out Protection → Continue → Agree & Submit. Repeat for each line."
+                "lead": "",
+                "text": "Port Out Protection is a separate setting. In the T-Life app, open the Manage tab → See Plans → Manage add-ons, check Port Out Protection, then tap Continue and Agree & Submit. You have to do this for each line."
               }
             ]
           }
@@ -282,104 +276,104 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
       },
       {
         "id": "googlefi",
-        "label": "Google Fi & Intl",
+        "label": "Google Fi and others",
         "sections": [
           {
-            "title": "Enable Google Fi Number Lock (Web Dashboard Only)",
-            "subtitle": "Jump straight to Privacy & security on fi.google.com and lock each member’s line.",
+            "title": "Lock your Google Fi number",
+            "subtitle": "",
             "linkLabel": "Open Google Fi Number Lock",
             "url": "https://fi.google.com/account#settings/privacy",
             "screenshot": "assets/howto/sim-googlefi.webp",
             "screenshotAlt": "Illustration: Google Fi Wireless web dashboard showing left member sidebar, Phone settings › Privacy & security, Sign in to manage Number lock link, and toggle",
-            "caption": "fi.google.com/account#settings/privacy: Phone settings › Privacy & security.",
+            "caption": "fi.google.com/account#settings/privacy",
             "steps": [
               {
                 "badge": "1",
                 "tone": "blue",
-                "lead": "Click “Sign in to manage Number lock”:",
-                "text": "On a Group Plan, select each member in the left sidebar, scroll to Phone settings › Privacy & security, and click “Sign in to manage Number lock.”"
+                "lead": "",
+                "text": "Go to Phone settings → Privacy & security and click “Sign in to manage Number lock.” On a group plan, pick the person first."
               },
               {
                 "badge": "2",
                 "tone": "green",
-                "lead": "Switch Number lock toggle ON:",
-                "text": "After re-authenticating your Google Account, flip the Number lock toggle to On."
+                "lead": "",
+                "text": "Sign in again, then turn Number lock on."
               },
               {
                 "badge": "3",
                 "tone": "amber",
-                "lead": "Web-only & international note:",
-                "text": "Google Fi Number lock is only available on the web (not in the Fi mobile app). Outside the US, ask your carrier for a Port-Out PIN / PAC lock."
+                "lead": "",
+                "text": "This is only on the website, not in the Fi app. If you’re with another carrier or outside the US, ask them for a number lock or a port-out PIN."
               }
             ]
           }
         ]
       }
     ],
-    "tip": "Store your carrier Account PIN in your password manager right alongside your carrier login so you can temporarily unlock your line in seconds when upgrading phones."
+    "tip": "You’ll need to turn the lock off when you upgrade your phone or switch carriers. Keep your carrier PIN in your password manager so it’s easy to find."
   },
   "enable-mfa": {
-    "why": "Multi-factor authentication stops over 99% of automated password attacks. Passkeys and hardware keys go one step further. They only work on the real website, so even a perfect phishing page can’t steal them.",
+    "why": "A stolen password isn’t much use if the site also asks for a code from your phone. Passkeys are better still, because they only work on the real site.",
     "providers": [
       {
         "id": "google",
         "label": "Google",
         "sections": [
           {
-            "title": "1. Enable Authenticator App & Save Backup Codes",
-            "subtitle": "Upgrade off SMS to an offline authenticator app and store recovery codes.",
+            "title": "Set up an authenticator app",
+            "subtitle": "",
             "linkLabel": "Open Google 2-Step Verification",
             "url": "https://myaccount.google.com/signinoptions/twosv",
             "screenshot": "assets/howto/mfa-google-2sv.webp",
             "screenshotAlt": "Illustration: Google 2-Step Verification showing Authenticator app setup, Backup codes download, and SMS deprecation",
-            "caption": "myaccount.google.com/signinoptions/twosv: configure app codes and save offline backup codes.",
+            "caption": "myaccount.google.com/signinoptions/twosv",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Set up an Authenticator app:",
-                "text": "Click Authenticator → Set up authenticator and scan the QR code using Google Authenticator, 1Password, or Bitwarden."
+                "lead": "",
+                "text": "Click Set up authenticator and scan the QR code with an app such as Google Authenticator, 1Password, or Bitwarden."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Download 10 Backup codes:",
-                "text": "Click Backup codes and save them inside your password manager or a locked safe so losing your phone never locks you out."
+                "lead": "",
+                "text": "Click Get backup codes and save all 10 somewhere safe. They’ll get you in if you lose your phone."
               },
               {
                 "badge": "3",
                 "tone": "red",
-                "lead": "Stop relying on text messages:",
-                "text": "Once passkeys or an authenticator app are working, avoid relying on SMS text messages as your default second factor."
+                "lead": "",
+                "text": "Once the app works, use it instead of text messages. Texted codes are easier to steal."
               }
             ]
           },
           {
-            "title": "2. Create a Phishing-Resistant Passkey",
-            "subtitle": "Sign in with Face ID, Touch ID, Windows Hello, or a hardware security key.",
+            "title": "Add a passkey",
+            "subtitle": "A passkey lets you sign in with your face, fingerprint, or screen lock.",
             "linkLabel": "Open Google Passkeys",
             "url": "https://myaccount.google.com/signinoptions/passkeys",
             "screenshot": "assets/howto/mfa-google-passkeys.webp",
             "screenshotAlt": "Illustration: Google Passkeys page showing Create a passkey button and Hardware Security Key option",
-            "caption": "myaccount.google.com/signinoptions/passkeys: create synced passkeys or register hardware keys.",
+            "caption": "myaccount.google.com/signinoptions/passkeys",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Click + Create a passkey:",
-                "text": "Save a passkey to iCloud Keychain, Google Password Manager, 1Password, or Bitwarden so it syncs across your trusted devices."
+                "lead": "",
+                "text": "Click Create a passkey and save it to your phone, your computer, or your password manager."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Security keys (optional):",
-                "text": "If you use a YubiKey or Titan Key, register two keys (one for daily use, one kept safely at home as backup)."
+                "lead": "",
+                "text": "If you’d rather use a physical key like a YubiKey, add two and keep the spare at home."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Keep Skip password when possible ON:",
-                "text": "Lets your passkey replace vulnerable passwords wherever supported."
+                "lead": "",
+                "text": "Leave “Skip password when possible” on so Google asks for the passkey first."
               }
             ]
           }
@@ -390,8 +384,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Apple",
         "sections": [
           {
-            "title": "Verify Apple 2FA, Passkeys & Optional Security Keys",
-            "subtitle": "Protect your Apple Account and sync passkeys across iPhone, iPad, and Mac.",
+            "title": "Check your Apple account",
+            "subtitle": "",
             "linkLabel": "Open Apple Sign-In & Security",
             "url": "https://account.apple.com/account/manage/section/security",
             "extraLinks": [
@@ -406,25 +400,25 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/mfa-apple.webp",
             "screenshotAlt": "Illustration: Apple Sign-In & Security settings showing Two-Factor Authentication On, Security Keys, and iCloud Keychain Passkeys",
-            "caption": "iPhone / Mac Settings → [Your Name] → Sign-In & Security.",
+            "caption": "Settings → your name → Sign-In & Security",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Confirm Two-Factor Authentication is On:",
-                "text": "Open Settings → [Your Name] → Sign-In & Security and verify Two-Factor Authentication is enabled with a backup trusted phone number."
+                "lead": "",
+                "text": "Go to Settings → your name → Sign-In & Security. Two-Factor Authentication should be on. Add a second trusted phone number in case you lose the first."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Hardware security keys (optional):",
-                "text": "High-risk users can tap Security Keys to require physical FIDO2 keys instead of 6-digit codes on new devices."
+                "lead": "",
+                "text": "You can also require a physical security key here. It’s optional, and most people can skip it."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Turn ON Passwords & Keychain sync:",
-                "text": "Under iCloud → Passwords & Keychain, ensure Sync this iPhone/Mac is ON so passkeys work across all Apple devices."
+                "lead": "",
+                "text": "Go to iCloud → Passwords & Keychain and turn on syncing, so your passkeys work on all your Apple devices."
               }
             ]
           }
@@ -435,31 +429,31 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Microsoft",
         "sections": [
           {
-            "title": "Turn On Microsoft Two-Step Verification & Passkeys",
-            "subtitle": "Add a passkey or authenticator app and save your 25-character recovery code.",
+            "title": "Turn on two-step verification",
+            "subtitle": "",
             "linkLabel": "Open Microsoft Advanced Security",
             "url": "https://account.live.com/proofs/manage/additional",
             "screenshot": "assets/howto/mfa-microsoft.webp",
             "screenshotAlt": "Illustration: Microsoft Advanced security options highlighting Two-step verification ON, Add method, and Recovery code",
-            "caption": "account.microsoft.com/security → Advanced security options.",
+            "caption": "account.microsoft.com/security → Advanced security options",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Enable Two-step verification:",
-                "text": "Open Advanced security options and switch Two-step verification to ON."
+                "lead": "",
+                "text": "Open Advanced security options and turn on Two-step verification."
               },
               {
                 "badge": "2",
                 "tone": "blue",
-                "lead": "Click + Add a new way to sign in:",
-                "text": "Add Face, fingerprint, PIN, or security key (Passkey) or Use an app (TOTP)."
+                "lead": "",
+                "text": "Click “Add a new way to sign in” and pick your face, fingerprint, PIN, a security key, or an app."
               },
               {
                 "badge": "3",
                 "tone": "amber",
-                "lead": "Generate & save your Recovery code:",
-                "text": "Save the 25-character recovery code in your password manager before closing the page."
+                "lead": "",
+                "text": "Save the 25-character recovery code in your password manager before you close the page."
               }
             ]
           }
@@ -467,11 +461,11 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
       },
       {
         "id": "directory",
-        "label": "Other Sites",
+        "label": "Other sites",
         "sections": [
           {
-            "title": "See Which of Your Accounts Support MFA",
-            "subtitle": "Use 2FA Directory to see which of your accounts support passkeys or authenticator apps.",
+            "title": "Look up your other accounts",
+            "subtitle": "",
             "linkLabel": "Open 2FA Directory (US)",
             "url": "https://2fa.directory/us/",
             "extraLinks": [
@@ -487,38 +481,38 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Search your highest-value accounts:",
-                "text": "Check banking, brokerages, retirement accounts, cloud storage, tax portals, and social media."
+                "lead": "",
+                "text": "Search for your bank, your broker, and anywhere else you’d hate to lose."
               },
               {
                 "badge": "2",
                 "tone": "blue",
-                "lead": "Click the Docs icon for setup steps:",
-                "text": "“Software” means an authenticator app and “Hardware” means a security key. Use the Passkey Directory link above to check for passkeys."
+                "lead": "",
+                "text": "Click the Docs icon for that site’s own instructions. “Software” means an authenticator app and “Hardware” means a security key."
               },
               {
                 "badge": "3",
                 "tone": "amber",
-                "lead": "Follow the MFA strength order:",
-                "text": "1) Passkey / Hardware Key → 2) Authenticator App → 3) SMS (only when no stronger option exists)."
+                "lead": "",
+                "text": "If you have a choice, pick a passkey or security key first, then an app. Use text messages if that’s all they offer. The Passkey Directory link above lists sites that take passkeys."
               }
             ]
           }
         ]
       }
     ],
-    "tip": "Whenever a site displays one-time backup recovery codes during MFA setup, immediately paste them into the Notes field for that login inside your password manager."
+    "tip": "If a site gives you backup codes, save them in your password manager. You’ll want them if you ever lose your phone."
   },
   "credit-freeze": {
-    "why": "With nearly every American’s Social Security number exposed in past corporate data breaches, a free credit freeze at all three bureaus makes it much harder for someone to open a loan or credit card in your name.",
+    "why": "Your Social Security number may already have leaked in someone else’s data breach. With a freeze on, new lenders can’t see your credit report, and most won’t open an account without it.",
     "providers": [
       {
         "id": "us-freezes",
-        "label": "US Freezes (All 3)",
+        "label": "US freezes",
         "sections": [
           {
-            "title": "1. Freeze Equifax (Free)",
-            "subtitle": "First of the three required US credit bureaus.",
+            "title": "Equifax",
+            "subtitle": "You need to freeze all three. Each one is free.",
             "linkLabel": "Open myEquifax Freeze",
             "url": "https://my.equifax.com/membercenter/#/freeze",
             "extraLinks": [
@@ -529,31 +523,31 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/credit-equifax.webp",
             "screenshotAlt": "Illustration: myEquifax Security Freeze dashboard showing Place a Freeze button and FROZEN status",
-            "caption": "equifax.com: create a free myEquifax account and place a Security Freeze.",
+            "caption": "equifax.com",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Click Place a Freeze:",
-                "text": "Create or sign into your free myEquifax account and select Place a Freeze until the status reads FROZEN."
+                "lead": "",
+                "text": "Create a free myEquifax account or sign in, then click Place a Freeze."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Know how to thaw later:",
-                "text": "When applying for credit, you can schedule a temporary 1–3 day thaw online in under 2 minutes with automatic re-freeze."
+                "lead": "",
+                "text": "When you apply for a loan or a card later, come back here to lift the freeze for a few days. It turns back on by itself."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Save your login in your vault:",
-                "text": "Store your myEquifax credentials in your password manager, then repeat at Experian and TransUnion below."
+                "lead": "",
+                "text": "Save this login in your password manager, since you’ll need it again."
               }
             ]
           },
           {
-            "title": "2. Freeze Experian (Free, Skip the Paid Offers)",
-            "subtitle": "Use the free federal Security Freeze, not the paid CreditLock plan.",
+            "title": "Experian",
+            "subtitle": "",
             "linkLabel": "Open Experian Freeze Portal",
             "url": "https://usa.experian.com/mfe/regulatory/security-freeze",
             "extraLinks": [
@@ -564,31 +558,31 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/credit-experian.webp",
             "screenshotAlt": "Illustration: Experian Security Freeze Center distinguishing Free Security Freeze toggle from paid CreditLock upsell",
-            "caption": "usa.experian.com/mfe/regulatory/security-freeze: choose the free Security Freeze.",
+            "caption": "usa.experian.com/mfe/regulatory/security-freeze",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Toggle Free Security Freeze ON:",
-                "text": "Sign into the Experian Freeze Center and activate the free Security Freeze."
+                "lead": "",
+                "text": "Sign in and turn on the free Security Freeze."
               },
               {
                 "badge": "2",
                 "tone": "red",
-                "lead": "Ignore paid CreditLock prompts:",
-                "text": "Experian aggressively promotes paid CreditLock subscriptions. Click “No thanks” and stick to the free freeze."
+                "lead": "",
+                "text": "Experian will offer you CreditLock, which costs money. Click “No thanks.”"
               },
               {
                 "badge": "3",
                 "tone": "green",
-                "lead": "Confirm Frozen banner:",
-                "text": "Verify the page explicitly displays “Your Experian credit file is frozen.”"
+                "lead": "",
+                "text": "Look for the message that says your credit file is frozen."
               }
             ]
           },
           {
-            "title": "3. Freeze TransUnion (Free)",
-            "subtitle": "Third and final bureau to lock down your US credit files completely.",
+            "title": "TransUnion",
+            "subtitle": "",
             "linkLabel": "Open TransUnion Freeze Portal",
             "url": "https://service.transunion.com/",
             "extraLinks": [
@@ -599,25 +593,25 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/credit-transunion.webp",
             "screenshotAlt": "Illustration: TransUnion Service Center with the free Add Freeze button and a reminder to skip paid monitoring offers",
-            "caption": "service.transunion.com: sign in to the free TransUnion Service Center Credit Freeze.",
+            "caption": "service.transunion.com",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Click Add Freeze:",
-                "text": "Sign into the free TransUnion Service Center and click Add Freeze."
+                "lead": "",
+                "text": "Sign in to the TransUnion Service Center and click Add Freeze."
               },
               {
                 "badge": "2",
                 "tone": "red",
-                "lead": "Skip paid monitoring offers:",
-                "text": "Decline any paid credit monitoring and go straight to the free Credit Freeze."
+                "lead": "",
+                "text": "Skip any offers for paid credit monitoring."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "All 3 bureaus locked:",
-                "text": "Confirm Equifax, Experian, and TransUnion are all frozen. Freezes never hurt your credit score."
+                "lead": "",
+                "text": "That’s the last one. Check that all three now say frozen."
               }
             ]
           }
@@ -625,11 +619,11 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
       },
       {
         "id": "reports",
-        "label": "Free Reports & Kids",
+        "label": "Reports and kids",
         "sections": [
           {
-            "title": "Get Your Free Reports & Freeze Minor Children’s Credit",
-            "subtitle": "Inspect all 3 reports for unfamiliar accounts and protect children’s SSNs.",
+            "title": "Get your free reports",
+            "subtitle": "",
             "linkLabel": "Request Free Credit Reports",
             "url": "https://www.annualcreditreport.com/requestReport/landingPage.action",
             "extraLinks": [
@@ -640,25 +634,25 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/credit-annualreport.webp",
             "screenshotAlt": "Illustration: AnnualCreditReport.com showing Request your free credit reports button, audit checklist, and minor child guidance",
-            "caption": "annualcreditreport.com/requestReport/landingPage.action: direct free weekly report wizard.",
+            "caption": "annualcreditreport.com/requestReport/landingPage.action",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Request your free reports:",
-                "text": "Pull Equifax, Experian, and TransUnion reports directly from AnnualCreditReport.com (free weekly)."
+                "lead": "",
+                "text": "Request your reports from all three bureaus. You can do this every week for free."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Check 3 areas:",
-                "text": "Check Open Accounts, Hard Inquiries, and Personal Addresses for anything you don’t recognize."
+                "lead": "",
+                "text": "Look for accounts you didn’t open, lenders you never contacted, and addresses where you didn’t live."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Parents, protect your children too:",
-                "text": "Children’s clean SSNs are prime targets for synthetic identity fraud. Use the Child Credit Report guide to check and freeze minor files at all 3 bureaus."
+                "lead": "",
+                "text": "If you have kids, freeze their credit too. The Child Credit Report Guide explains how."
               }
             ]
           }
@@ -666,11 +660,11 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
       },
       {
         "id": "intl",
-        "label": "UK & Canada",
+        "label": "UK and Canada",
         "sections": [
           {
-            "title": "Credit Protection Outside the United States",
-            "subtitle": "Protective registration and fraud alerts for UK and Canadian residents.",
+            "title": "Outside the US",
+            "subtitle": "",
             "linkLabel": "Open UK: CIFAS",
             "url": "https://www.cifas.org.uk/pr",
             "extraLinks": [
@@ -686,38 +680,32 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "1",
                 "tone": "blue",
-                "lead": "United Kingdom (CIFAS):",
-                "text": "Consider CIFAS Protective Registration (£30 for 2 years), which flags participating UK banks and lenders to run extra identity verification before approving credit."
+                "lead": "",
+                "text": "In the UK, Cifas Protective Registration costs £30 for two years. It tells lenders to check more carefully before they open an account in your name."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Canada (Equifax & TransUnion):",
-                "text": "Pull free reports and place a Fraud Alert (or Credit Freeze in Quebec) on both Equifax Canada and TransUnion Canada."
-              },
-              {
-                "badge": "3",
-                "tone": "green",
-                "lead": "Annual check:",
-                "text": "Review your national credit report at least once a year for unfamiliar inquiries."
+                "lead": "",
+                "text": "In Canada, ask both Equifax and TransUnion for a fraud alert. In Quebec you can get a full freeze."
               }
             ]
           }
         ]
       }
     ],
-    "tip": "Freezing your credit does NOT affect your credit score, existing credit cards, or background checks. It only stops new accounts from being opened without you."
+    "tip": "A freeze doesn’t change your credit score or affect the cards you already have. If you apply for a loan later, you can lift it for a few days."
   },
   "password-manager": {
-    "why": "Reused passwords are the #1 reason a breach at a small retail shop turns into a drained bank account. A password manager generates unique 16–20+ character passwords automatically and refuses to autofill on lookalike phishing domains.",
+    "why": "When a small store gets hacked, thieves take the passwords they find and try them at banks. If every site has its own password, the trouble stays at that one store.",
     "providers": [
       {
         "id": "bitwarden",
         "label": "Bitwarden",
         "sections": [
           {
-            "title": "Set Up Bitwarden (Free, Open-Source, Cross-Platform)",
-            "subtitle": "Create one strong master passphrase and generate unique logins everywhere.",
+            "title": "Set up Bitwarden",
+            "subtitle": "The free plan covers everything here.",
             "linkLabel": "Open Bitwarden Vault",
             "url": "https://vault.bitwarden.com/",
             "extraLinks": [
@@ -732,25 +720,25 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/pw-bitwarden.webp",
             "screenshotAlt": "Illustration: Bitwarden vault showing 4-word master passphrase, 20-character random generator, and security question notes",
-            "caption": "bitwarden.com: free cross-platform vault + browser extension + mobile autofill.",
+            "caption": "bitwarden.com",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Create a 4–5 random word Master Passphrase:",
-                "text": "Use a memorable random phrase (e.g., copper-lantern-fjord-velvet) that you never use anywhere else, and turn on MFA for your vault."
+                "lead": "",
+                "text": "Make a master password out of four or five random words, like copper-lantern-fjord-velvet (but not that one). Don’t use it anywhere else, and turn on two-step login."
               },
               {
                 "badge": "2",
                 "tone": "blue",
-                "lead": "Generate unique 16–20+ character site passwords:",
-                "text": "Install the browser extension and phone app so logins generate and autofill automatically."
+                "lead": "",
+                "text": "Install the browser extension and the phone app. When you join a site or change a password, let Bitwarden create it."
               },
               {
                 "badge": "3",
                 "tone": "amber",
-                "lead": "Randomize security questions:",
-                "text": "For sites asking “first pet’s name” or “mother’s maiden name,” generate a random string and paste it into that login’s Vault Notes."
+                "lead": "",
+                "text": "If a site wants your first pet’s name, make something up and save it in the notes for that login."
               }
             ]
           }
@@ -761,8 +749,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "1Password",
         "sections": [
           {
-            "title": "Set Up 1Password (Polished Personal & Family Vaults)",
-            "subtitle": "Combines your Account Password with a local 34-character Secret Key.",
+            "title": "Set up 1Password",
+            "subtitle": "1Password is a paid app with a family plan.",
             "linkLabel": "Download 1Password Apps",
             "url": "https://1password.com/downloads",
             "extraLinks": [
@@ -773,43 +761,43 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/pw-1password.webp",
             "screenshotAlt": "Illustration: 1Password setup showing browser/mobile autofill, Emergency Kit PDF, and priority migration list",
-            "caption": "1password.com: family-friendly vault with passkeys, Watchtower breach alerts, and Emergency Kit.",
+            "caption": "1password.com",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Install across desktop, browser & phone:",
-                "text": "Enable system autofill on iOS/Android so 1Password checks the exact domain before filling."
+                "lead": "",
+                "text": "Install it on your computer, in your browser, and on your phone, then turn on autofill."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Print your Emergency Kit PDF:",
-                "text": "Your Secret Key is never stored on 1Password’s servers, so print the Emergency Kit and store it in a locked home safe."
+                "lead": "",
+                "text": "Print the Emergency Kit and keep it somewhere safe. It has the Secret Key you need to sign in on a new device, and 1Password can’t look that up for you."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Migrate critical accounts first:",
-                "text": "Start with primary email, mobile carrier, banking, cloud storage, and social media."
+                "lead": "",
+                "text": "Move your most important logins first: email, phone carrier, bank, cloud storage, and social media."
               }
             ]
           }
         ]
       }
     ],
-    "tip": "You don’t need to migrate 200 accounts in one sitting. Change your top 5 accounts (email, carrier, primary bank, cloud, social) today, and let your password manager capture and upgrade the rest as you log in."
+    "tip": "Don’t try to change every password today. Start with email, your phone carrier, your bank, and cloud storage, then fix the rest as you log in to them."
   },
   "auto-updates": {
-    "why": "Once Apple, Microsoft, or Google publishes a security patch, attackers reverse-engineer the fix within hours to target people who haven’t updated yet. Automatic updates close that window.",
+    "why": "When a fix comes out, attackers can study it to learn what was broken, then go after people who haven’t installed it. Letting your devices update themselves takes care of that.",
     "providers": [
       {
         "id": "apple",
-        "label": "iPhone & Mac",
+        "label": "iPhone and Mac",
         "sections": [
           {
-            "title": "Turn On Automatic Updates",
-            "subtitle": "Keep iOS, iPadOS, macOS, and App Store apps patched overnight.",
+            "title": "Update your iPhone and Mac",
+            "subtitle": "",
             "linkLabel": "Update iPhone / iPad",
             "url": "https://support.apple.com/en-us/118575",
             "extraLinks": [
@@ -820,25 +808,25 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/upd-apple.webp",
             "screenshotAlt": "Illustration: iPhone Automatic Updates screen with Automatically Install on for iPhone updates and for System Files, plus App Store app updates on",
-            "caption": "Settings / System Settings → General → Software Update → Automatic Updates.",
+            "caption": "Settings / System Settings → General → Software Update → Automatic Updates",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Turn on Automatically Install:",
-                "text": "Open Settings → General → Software Update → Automatic Updates and turn on Automatically Install under iPhone Updates."
+                "lead": "",
+                "text": "Go to Settings → General → Software Update → Automatic Updates and turn on Automatically Install under iPhone Updates."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Turn it on for System Files too:",
-                "text": "On the same screen, turn on Automatically Install under System Files. These improve your phone between full updates."
+                "lead": "",
+                "text": "Turn it on under System Files as well."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Enable automatic App Store updates:",
-                "text": "Under Settings → Apps → App Store, turn App Updates ON so browsers and messaging apps stay patched."
+                "lead": "",
+                "text": "For your apps, go to Settings → Apps → App Store and turn on App Updates."
               }
             ]
           }
@@ -849,31 +837,31 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Windows",
         "sections": [
           {
-            "title": "Turn On Windows Update & Verify Microsoft Defender",
-            "subtitle": "Install monthly security fixes and keep built-in antivirus active.",
+            "title": "Update Windows",
+            "subtitle": "",
             "linkLabel": "Windows Update Guide",
             "url": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/install-windows-updates",
             "screenshot": "assets/howto/upd-windows.webp",
             "screenshotAlt": "Illustration: Windows Update settings highlighting Check for updates, Get latest updates toggle ON, and Microsoft Defender Active",
-            "caption": "Windows Settings → Windows Update.",
+            "caption": "Windows Settings → Windows Update",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Click Check for updates:",
-                "text": "Open Settings → Windows Update and install any pending security patches and reboot."
+                "lead": "",
+                "text": "Open Settings → Windows Update and click Check for updates. Install what it finds and restart."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Enable automatic delivery:",
-                "text": "Turn ON “Get the latest updates as soon as they’re available” and avoid pausing updates indefinitely."
+                "lead": "",
+                "text": "Turn on “Get the latest updates as soon as they’re available.”"
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Confirm Microsoft Defender is Active:",
-                "text": "Under Windows Security → Virus & threat protection, verify Real-time protection is ON."
+                "lead": "",
+                "text": "In Windows Security → Virus & threat protection, check that real-time protection is on."
               }
             ]
           }
@@ -884,31 +872,31 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Android",
         "sections": [
           {
-            "title": "Check Android OS & Google Play System Updates",
-            "subtitle": "Android receives security fixes through two channels. Check both.",
+            "title": "Update your Android phone",
+            "subtitle": "The wording varies a little by phone maker.",
             "linkLabel": "Update Android Guide",
             "url": "https://support.google.com/android/answer/7680439",
             "screenshot": "assets/howto/upd-android.webp",
             "screenshotAlt": "Illustration: Android Software updates screen with the security update and Google Play system update, plus Play Store auto-update",
-            "caption": "Android Settings → System → Software updates. Wording varies by phone maker.",
+            "caption": "Settings → System → Software updates",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Install software updates:",
-                "text": "Open Settings → System → Software updates and install anything pending."
+                "lead": "",
+                "text": "Go to Settings → System → Software updates and install anything that’s waiting."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Check the Google Play system update:",
-                "text": "Open Settings → About phone → Android version → Google Play system update."
+                "lead": "",
+                "text": "Google sends some security fixes separately. Look under Settings → About phone → Android version → Google Play system update."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Enable Play Store auto-updates:",
-                "text": "In Google Play Store → Profile → Settings → Network preferences → Auto-update apps."
+                "lead": "",
+                "text": "For your apps, open the Play Store, tap your profile, then Settings → Network preferences → Auto-update apps."
               }
             ]
           }
@@ -919,101 +907,101 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Browsers",
         "sections": [
           {
-            "title": "Keep Chrome, Safari, Edge & Firefox Current",
-            "subtitle": "Web browsers face constant zero-day exploits, so relaunch whenever prompted.",
+            "title": "Update your browser",
+            "subtitle": "",
             "linkLabel": "Update Chrome Guide",
             "url": "https://support.google.com/chrome/answer/95414",
             "screenshot": "assets/howto/upd-chrome.webp",
             "screenshotAlt": "Illustration: Chrome About page highlighting Relaunch button and top-right Update indicator",
-            "caption": "Open chrome://settings/help to check and apply browser patches immediately.",
+            "caption": "chrome://settings/help",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Check chrome://settings/help:",
-                "text": "Type chrome://settings/help in the address bar and click Relaunch if an update is waiting."
+                "lead": "",
+                "text": "In Chrome, go to chrome://settings/help. If you see Relaunch, click it."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Never ignore the top-right Update pill:",
-                "text": "When Chrome, Edge, or Firefox shows a colored Update badge, restart that same day."
+                "lead": "",
+                "text": "If an Update button shows up in the corner of Chrome, Edge, or Firefox, restart the browser that day."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Tabs come right back:",
-                "text": "Relaunching takes 3 seconds and automatically reopens your existing windows and tabs."
+                "lead": "",
+                "text": "Your tabs will come back when it reopens."
               }
             ]
           }
         ]
       }
     ],
-    "tip": "If you have an older phone, tablet, or laptop that the manufacturer no longer patches (e.g., Windows 10 without ESU or a 7-year-old phone), stop using it for banking or email."
+    "tip": "If a phone or computer is too old to get updates, don’t use it for banking or email."
   },
   "encrypted-backups": {
-    "why": "Ransomware, laptop theft, liquid spills, or a dead SSD can erase years of photos and tax documents overnight. Automated encrypted backups turn a disaster into a minor inconvenience.",
+    "why": "Laptops get stolen, drives die, and ransomware locks files. If there’s a recent copy somewhere else, you can get your photos and documents back.",
     "providers": [
       {
         "id": "apple",
-        "label": "Apple (iCloud & Mac)",
+        "label": "Apple",
         "sections": [
           {
-            "title": "1. Enable iCloud Backup + Advanced Data Protection",
-            "subtitle": "Automatic nightly encrypted backups for iPhone and iPad.",
+            "title": "Back up your iPhone",
+            "subtitle": "",
             "linkLabel": "iCloud Backup Guide",
             "url": "https://support.apple.com/en-us/108366",
             "screenshot": "assets/howto/bkp-icloud.webp",
             "screenshotAlt": "Illustration: iPhone iCloud Backup settings showing Back Up This iPhone ON and Advanced Data Protection",
-            "caption": "iPhone Settings → [Your Name] → iCloud → iCloud Backup.",
+            "caption": "iPhone Settings → [Your Name] → iCloud → iCloud Backup",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Toggle Back Up This iPhone ON:",
-                "text": "Runs automatically every night when your phone is locked, charging, and on Wi-Fi."
+                "lead": "",
+                "text": "Turn on Back Up This iPhone. It runs while your phone is locked, charging, and on Wi-Fi."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Consider Advanced Data Protection:",
-                "text": "Upgrades iCloud Backups, Photos, and Drive to full end-to-end encryption (save your Recovery Key in your vault first)."
+                "lead": "",
+                "text": "If you want backups that even Apple can’t read, turn on Advanced Data Protection. Save the recovery key first, because Apple can’t get you back in without it."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Run Back Up Now once:",
-                "text": "Confirm your first backup finishes with today’s timestamp."
+                "lead": "",
+                "text": "Tap Back Up Now once to be sure it works."
               }
             ]
           },
           {
-            "title": "2. Set Up Encrypted macOS Time Machine",
-            "subtitle": "Fast local versioned backups onto an external drive.",
+            "title": "Back up your Mac",
+            "subtitle": "",
             "linkLabel": "Time Machine Guide",
             "url": "https://support.apple.com/en-us/104984",
             "screenshot": "assets/howto/bkp-timemachine.webp",
             "screenshotAlt": "Illustration: macOS Time Machine settings highlighting Add Backup Disk, Encrypt Backup toggle ON, and ransomware disconnect tip",
-            "caption": "macOS System Settings → General → Time Machine.",
+            "caption": "macOS System Settings → General → Time Machine",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Click + Add Backup Disk:",
-                "text": "Connect an external USB-C SSD/HDD and select it as your Time Machine destination."
+                "lead": "",
+                "text": "Plug in an external drive and click Add Backup Disk."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Keep Encrypt Backup ON:",
-                "text": "Always encrypt the external disk and save the disk password in your password manager."
+                "lead": "",
+                "text": "Turn on Encrypt Backup and save the password in your password manager."
               },
               {
                 "badge": "3",
                 "tone": "red",
-                "lead": "Unplug between backups:",
-                "text": "Disconnect the external drive when not actively backing up so ransomware cannot encrypt your offline copy."
+                "lead": "",
+                "text": "Unplug the drive when the backup is done, so ransomware can’t reach it."
               }
             ]
           }
@@ -1024,31 +1012,31 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Windows",
         "sections": [
           {
-            "title": "Enable Windows Backup & OneDrive Sync",
-            "subtitle": "Protect Desktop, Documents, Pictures, and PC settings automatically.",
+            "title": "Back up your PC",
+            "subtitle": "A free Microsoft account holds 5 GB. You can pay for more.",
             "linkLabel": "Windows Backup Guide",
             "url": "https://support.microsoft.com/en-us/windows/back-up-and-restore-with-windows-backup-87a81f8a-78fa-456e-b521-ac0560e32338",
             "screenshot": "assets/howto/bkp-windows.webp",
             "screenshotAlt": "Illustration: Windows Backup app showing Folders sync ON, Apps & Settings ON, and offline drive 3-2-1 tip",
-            "caption": "Start Menu → Windows Backup.",
+            "caption": "Start Menu → Windows Backup",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Turn ON Folder sync:",
-                "text": "Enable Desktop, Documents, and Pictures sync to OneDrive (includes 30-day version history against ransomware)."
+                "lead": "",
+                "text": "Turn on backup for Desktop, Documents, and Pictures. They’ll copy to OneDrive."
               },
               {
                 "badge": "2",
                 "tone": "blue",
-                "lead": "Enable Apps & Settings backup:",
-                "text": "Preserves your installed app list, preferences, and Wi-Fi profiles."
+                "lead": "",
+                "text": "Turn it on for apps and settings too, which makes setting up a new PC much quicker."
               },
               {
                 "badge": "3",
                 "tone": "amber",
-                "lead": "Add an offline encrypted drive:",
-                "text": "Periodically copy critical folders to a BitLocker-encrypted USB drive and store it unplugged."
+                "lead": "",
+                "text": "Every so often, copy the files you care about most to an encrypted USB drive and put it away."
               }
             ]
           }
@@ -1059,31 +1047,31 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Android",
         "sections": [
           {
-            "title": "Turn On Android Backup",
-            "subtitle": "Encrypted automatic backup of app data, texts, contacts, and photos.",
+            "title": "Back up your Android phone",
+            "subtitle": "",
             "linkLabel": "Android Backup Guide",
             "url": "https://support.google.com/android/answer/2819582",
             "screenshot": "assets/howto/bkp-android.webp",
             "screenshotAlt": "Illustration: Android Backup screen with Device data and Photos & videos switched on, and a Back up now button",
-            "caption": "Android Settings → Google → All services → Backup.",
+            "caption": "Android Settings → Google → All services → Backup",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Turn on Device data:",
-                "text": "Open Settings → Google → All services → Backup and turn on Device data. It covers apps, texts, call history, and settings."
+                "lead": "",
+                "text": "Go to Settings → Google → All services → Backup and turn on Device data. That covers apps, texts, call history, and settings."
               },
               {
                 "badge": "2",
                 "tone": "blue",
-                "lead": "Turn on Photos & videos:",
-                "text": "It’s on the same Backup screen. You get 15 GB free with your Google Account."
+                "lead": "",
+                "text": "Turn on Photos & videos on the same screen. You get 15 GB free."
               },
               {
                 "badge": "3",
                 "tone": "green",
-                "lead": "Tap Back up now:",
-                "text": "Use a PIN, pattern, or password screen lock first. Google uses it to encrypt some of your backup."
+                "lead": "",
+                "text": "Tap Back up now. Set a screen lock first if you don’t have one, because Google uses it to encrypt part of the backup."
               }
             ]
           }
@@ -1091,52 +1079,52 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
       },
       {
         "id": "backblaze",
-        "label": "Backblaze (3-2-1)",
+        "label": "Backblaze",
         "sections": [
           {
-            "title": "Set Up Unlimited Offsite Cloud Backup (Mac & PC)",
-            "subtitle": "Set-and-forget continuous encrypted backup covering your entire computer.",
+            "title": "Back up your whole computer",
+            "subtitle": "Backblaze is a paid service that keeps a copy of your files online.",
             "linkLabel": "Open Backblaze Personal",
             "url": "https://www.backblaze.com/cloud-backup/personal",
             "screenshot": "assets/howto/bkp-backblaze.webp",
             "screenshotAlt": "Illustration: Backblaze Personal Backup showing Continuous Backup status and Private Encryption Key setting",
-            "caption": "backblaze.com/cloud-backup/personal: continuous offsite cloud backup.",
+            "caption": "backblaze.com/cloud-backup/personal",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Install & let initial backup complete:",
-                "text": "Backblaze runs silently in the background and backs up unlimited user files and attached drives."
+                "lead": "",
+                "text": "Install it and leave your computer on until the first backup finishes. That can take days."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Set a Private Encryption Key:",
-                "text": "Under Settings → Security, add a Private Encryption Key (save it in your password manager, because Backblaze cannot reset it)."
+                "lead": "",
+                "text": "If you want to be the only one who can open the backup, set a Private Encryption Key under Settings → Security. Save it, because Backblaze can’t reset it."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Follow the 3-2-1 Rule:",
-                "text": "3 copies of important files · 2 different media (laptop + external drive) · 1 encrypted offsite cloud copy."
+                "lead": "",
+                "text": "Counting your computer and an external drive, that gives you three copies, with one of them away from home."
               }
             ]
           }
         ]
       }
     ],
-    "tip": "An untested backup isn’t a backup. Once a year, try restoring one random file from your cloud or external drive to be sure you still have the decryption key."
+    "tip": "Once a year, open a file from your backup to make sure it works."
   },
   "bank-alerts": {
-    "why": "Instant transaction alerts catch stolen cards and unauthorized transfers in seconds instead of weeks. Paying with credit or mobile wallets keeps scammers away from your checking cash.",
+    "why": "With alerts on, you can catch a bad charge the same day instead of when the statement comes. Credit cards are safer than debit online because the money doesn’t come straight out of your checking account.",
     "providers": [
       {
         "id": "chase",
-        "label": "Chase Alerts",
+        "label": "Chase",
         "sections": [
           {
-            "title": "Turn On $1 Purchase, Transfer & Login Alerts",
-            "subtitle": "Receive instant push/SMS alerts for every charge, wire, or new sign-in.",
+            "title": "Set up Chase alerts",
+            "subtitle": "",
             "linkLabel": "Open Chase Choose Alerts",
             "url": "https://secure.chase.com/web/auth/dashboard#/dashboard/profileSettings/alerts/chooseAlerts",
             "extraLinks": [
@@ -1147,25 +1135,25 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/bank-chase.webp",
             "screenshotAlt": "Illustration: Chase Fraud Alerts settings highlighting $1.00 transaction threshold, Wire/Zelle alerts, and New device sign-in alerts",
-            "caption": "Chase app / web → Profile & Settings → Alerts.",
+            "caption": "Chase app / web → Profile & Settings → Alerts",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Set single-transaction alert to $1.00:",
-                "text": "Criminals run tiny $1 “test charges” before big purchases. Look into any $1 alert you don’t recognize."
+                "lead": "",
+                "text": "Set the single-transaction alert to $1. Thieves sometimes test a card with a tiny charge first."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Enable Wire, Zelle, ACH & Card-Not-Present alerts:",
-                "text": "Turn on both Push and SMS alerts for outgoing transfers and online/phone transactions."
+                "lead": "",
+                "text": "Turn on alerts for wires, Zelle, ACH transfers, and purchases made online or by phone."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Enable Security & Login alerts:",
-                "text": "Alert on new device logins, password resets, and contact-info edits."
+                "lead": "",
+                "text": "Turn on security alerts so you hear about new sign-ins and changes to your contact info."
               }
             ]
           }
@@ -1173,52 +1161,52 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
       },
       {
         "id": "amex",
-        "label": "Amex & All Banks",
+        "label": "Amex and others",
         "sections": [
           {
-            "title": "Configure Card Alerts, Direct Bookmarks & Wallet Pay",
-            "subtitle": "Apply these three habits to Amex and every other bank or brokerage you use.",
+            "title": "Do the same at your other banks",
+            "subtitle": "This one shows Amex. Most banks have similar settings.",
             "linkLabel": "Open Amex Account Alerts",
             "url": "https://global.americanexpress.com/account-management/alerts",
             "screenshot": "assets/howto/bank-amex.webp",
             "screenshotAlt": "Illustration: Amex Account Alerts highlighting Instant Purchase Notifications, direct browser bookmarks, and credit/wallet pay",
-            "caption": "Amex → Account Services → Alerts & Communications (repeat for every bank/card).",
+            "caption": "Amex → Account Services → Alerts & Communications (repeat for every bank/card)",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Turn ON Instant Purchase Notifications:",
-                "text": "Enable Card Purchase, Foreign Transaction, and Unrecognized Sign-In alerts in every bank and credit card app."
+                "lead": "",
+                "text": "Turn on alerts for purchases, foreign transactions, and new sign-ins."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Bookmark bank URLs directly:",
-                "text": "Save direct browser bookmarks for every financial institution. Never click Google search ads to log into a bank."
+                "lead": "",
+                "text": "Bookmark each bank’s website, and only go there from the bookmark."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Pay with Credit or Apple/Google Pay:",
-                "text": "Avoid debit cards online (credit carries stronger fraud liability), use tokenized mobile wallets, and don’t store raw card numbers on retail sites."
+                "lead": "",
+                "text": "Online, pay with a credit card, Apple Pay, or Google Pay instead of a debit card."
               }
             ]
           }
         ]
       }
     ],
-    "tip": "If you ever spot an unrecognized charge, call the phone number printed on the back of your physical card, never a phone number from a text message or email."
+    "tip": "If a charge looks wrong, call the number on the back of your card. Don’t use a number from a text or email."
   },
   "disk-encryption-findmy": {
-    "why": "A lost or stolen phone or laptop shouldn’t hand over your emails, saved photos, or tax PDFs. Full-disk encryption, a 6+ digit passcode, and Find My protect your data even if the device never comes back.",
+    "why": "Your phone and laptop are probably signed in to everything. Encryption and a good passcode keep a thief from reading what’s on them.",
     "providers": [
       {
         "id": "apple",
-        "label": "Mac & iPhone",
+        "label": "Mac and iPhone",
         "sections": [
           {
-            "title": "1. Enable macOS FileVault & Find My Mac",
-            "subtitle": "Encrypt your Mac’s entire storage drive and activate remote wipe.",
+            "title": "Encrypt your Mac",
+            "subtitle": "",
             "linkLabel": "macOS FileVault Guide",
             "url": "https://support.apple.com/guide/mac-help/protect-data-on-your-mac-with-filevault-mh11785/mac",
             "extraLinks": [
@@ -1233,54 +1221,54 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/dev-apple-filevault.webp",
             "screenshotAlt": "Illustration: macOS Privacy & Security showing FileVault Turned On, Recovery Key saved, and Find My Mac ON",
-            "caption": "macOS System Settings → Privacy & Security → FileVault.",
+            "caption": "macOS System Settings → Privacy & Security → FileVault",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Turn FileVault ON:",
-                "text": "Open System Settings → Privacy & Security → FileVault and confirm status is Turned On."
+                "lead": "",
+                "text": "Go to System Settings → Privacy & Security → FileVault and turn it on."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Save your Recovery Key:",
-                "text": "Store the 24-character FileVault Recovery Key in your password manager (or link recovery to your protected Apple Account)."
+                "lead": "",
+                "text": "Save the recovery key in your password manager. If you lose both it and your password, your files are gone."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Confirm Find My Mac is ON:",
-                "text": "Under Apple Account → iCloud → Find My Mac, keep Find My Mac and Activation Lock enabled."
+                "lead": "",
+                "text": "Go to your Apple Account → iCloud → Find My Mac and turn it on."
               }
             ]
           },
           {
-            "title": "2. Set a Strong iPhone Passcode & Stolen Device Protection",
-            "subtitle": "Block shoulder-surfing thieves from taking over your Apple Account.",
+            "title": "Lock your iPhone",
+            "subtitle": "",
             "linkLabel": "iPhone Passcode Guide",
             "url": "https://support.apple.com/en-us/119586",
             "screenshot": "assets/howto/dev-iphone-lock.webp",
             "screenshotAlt": "Illustration: iPhone Face ID & Passcode showing 6-digit/alphanumeric code, Stolen Device Protection ON, and 2-minute Auto-Lock",
-            "caption": "iPhone Settings → Face ID & Passcode + Display & Brightness.",
+            "caption": "iPhone Settings → Face ID & Passcode + Display & Brightness",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Use a 6-digit or Alphanumeric Passcode:",
-                "text": "Replace 4-digit PINs under Face ID & Passcode → Change Passcode → Passcode Options."
+                "lead": "",
+                "text": "Go to Face ID & Passcode → Change Passcode → Passcode Options and pick 6 digits or more."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Turn ON Stolen Device Protection:",
-                "text": "Requires Face ID/Touch ID and a 1-hour security delay before sensitive Apple Account changes away from home."
+                "lead": "",
+                "text": "Turn on Stolen Device Protection. Away from home, it makes a thief wait an hour before changing important Apple account settings, even if they know your passcode."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Set Auto-Lock to 1–2 Minutes:",
-                "text": "Under Display & Brightness → Auto-Lock, pick 1 or 2 Minutes, and verify Find My iPhone is ON."
+                "lead": "",
+                "text": "Under Display & Brightness, set Auto-Lock to 1 or 2 minutes. Check that Find My iPhone is on too."
               }
             ]
           }
@@ -1291,8 +1279,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Windows",
         "sections": [
           {
-            "title": "Enable BitLocker / Device Encryption & Windows Hello",
-            "subtitle": "Encrypt your Windows drive and lock down sign-in.",
+            "title": "Encrypt your Windows PC",
+            "subtitle": "",
             "linkLabel": "Open BitLocker Recovery Keys",
             "url": "https://account.microsoft.com/devices/recoverykey",
             "extraLinks": [
@@ -1311,25 +1299,25 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/dev-windows-bitlocker.webp",
             "screenshotAlt": "Illustration: Windows Device Encryption showing BitLocker ON, 48-digit Recovery Key backup, and Windows Hello",
-            "caption": "Windows Settings → Privacy & security → Device encryption.",
+            "caption": "Windows Settings → Privacy & security → Device encryption",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Toggle Device encryption / BitLocker ON:",
-                "text": "Open Settings → Privacy & security → Device encryption (or Control Panel → BitLocker on Pro editions)."
+                "lead": "",
+                "text": "Go to Settings → Privacy & security → Device encryption and turn it on. If you have Windows Pro, look for BitLocker in the Control Panel."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Back up your 48-digit Recovery Key:",
-                "text": "Save a copy in your Microsoft Account AND inside your password manager vault."
+                "lead": "",
+                "text": "Save the 48-digit recovery key in your password manager as well as in your Microsoft account."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Set up Windows Hello & Find My Device:",
-                "text": "Configure fingerprint/face unlock + 6-digit PIN, 5-minute screen lock, and toggle Find my device ON."
+                "lead": "",
+                "text": "Set up a fingerprint, face, or PIN sign-in, have the screen lock after 5 minutes, and turn on Find my device."
               }
             ]
           }
@@ -1340,8 +1328,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Android",
         "sections": [
           {
-            "title": "Confirm a Strong Screen Lock & Google Find Hub",
-            "subtitle": "Verify 6+ digit PIN/biometric lock, Theft Detection, and remote wipe.",
+            "title": "Lock your Android phone",
+            "subtitle": "",
             "linkLabel": "Open Google Find Hub",
             "url": "https://www.google.com/android/find/",
             "extraLinks": [
@@ -1352,43 +1340,43 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/dev-android-find.webp",
             "screenshotAlt": "Illustration: Google Find Hub with Play sound, Mark as lost, and Factory reset, plus Android theft protection settings",
-            "caption": "google.com/android/find & Android Settings → Security & privacy.",
+            "caption": "google.com/android/find",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Set 6+ digit PIN/password + biometric:",
-                "text": "Open Settings → Security & privacy → Device unlock, set a 6+ digit PIN, and set Screen timeout to 1–2 minutes."
+                "lead": "",
+                "text": "Go to Settings → Security & privacy → Device unlock. Set a PIN of 6 digits or more, add your fingerprint, and have the screen lock after a minute or two."
               },
               {
                 "badge": "2",
                 "tone": "blue",
-                "lead": "Test google.com/android/find:",
-                "text": "Sign in and confirm your phone shows up. From here you can use Play sound, Mark as lost (which locks it), or Settings → Factory reset to erase it."
+                "lead": "",
+                "text": "Visit google.com/android/find and check that your phone shows up. If you ever lose it, this is where you make it ring, mark it as lost, or erase it."
               },
               {
                 "badge": "3",
                 "tone": "amber",
-                "lead": "Turn on theft protection:",
-                "text": "Open Settings → Google → All services → Theft protection and turn on Theft Detection Lock and Offline Device Lock."
+                "lead": "",
+                "text": "Go to Settings → Google → All services → Theft protection and turn on Theft Detection Lock and Offline Device Lock."
               }
             ]
           }
         ]
       }
     ],
-    "tip": "Never leave your recovery key on a sticky note inside your laptop bag. Store FileVault and BitLocker keys inside your password manager so you can reach them from your phone."
+    "tip": "Keep your recovery keys in your password manager, not on a note in your laptop bag."
   },
   "phishing-deepfake-defense": {
-    "why": "Even strong technical controls can be bypassed if a convincing scam text, QR code, or AI-cloned voice call tricks you into handing over a code or wiring money. Taking a few seconds to check is your best defense.",
+    "why": "None of the other steps help if someone talks you into reading out a code or sending money. Scammers know that, so they try to make you hurry.",
     "providers": [
       {
         "id": "spot",
-        "label": "Spot & Report Scams",
+        "label": "Spot a scam",
         "sections": [
           {
-            "title": "The 3-Point Phishing, QR & AI Voice Defense Routine",
-            "subtitle": "Recognize urgency traps, “quishing” QR codes, and voice-cloning calls.",
+            "title": "What to look for",
+            "subtitle": "",
             "linkLabel": "Open CISA Phishing Tips",
             "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
             "screenshot": "assets/howto/real-phish-cisa.webp",
@@ -1398,20 +1386,26 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "1",
                 "tone": "red",
-                "lead": "Pause on urgency & verify out-of-band:",
-                "text": "If a message threatens “Account suspended in 24 hours” or “Unpaid toll/IRS warrant,” never click its link or call its number. Open your own bookmark or call the number on the back of your card."
+                "lead": "",
+                "text": "Be suspicious of anything that says you have to act now, like a suspended account or an unpaid toll. Don’t use the link or phone number in the message. Look up the real one yourself."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Handle QR codes & spam texts safely:",
-                "text": "Preview the domain before tapping QR links. Delete spam texts without replying “STOP,” and mark scam emails as Spam instead of clicking “Unsubscribe.”"
+                "lead": "",
+                "text": "Before you open a QR code, check the web address your phone shows you."
               },
               {
                 "badge": "3",
                 "tone": "green",
-                "lead": "Set a family safe word:",
-                "text": "Agree in person on a secret family passphrase to verify any urgent call from a loved one asking for money or help (stops AI voice-cloning scams cold)."
+                "lead": "",
+                "text": "Don’t reply to spam texts, even to say STOP. Mark scam emails as spam."
+              },
+              {
+                "badge": "4",
+                "tone": "blue",
+                "lead": "",
+                "text": "Pick a family safe word in person. If someone calls in a panic asking for money, ask for the word."
               }
             ]
           }
@@ -1419,11 +1413,11 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
       },
       {
         "id": "scan",
-        "label": "Check Links Safely",
+        "label": "Check a link",
         "sections": [
           {
-            "title": "Inspect Suspicious Links With VirusTotal Before Clicking",
-            "subtitle": "Check any questionable URL across 90+ security scanners without visiting it.",
+            "title": "Check a link before you open it",
+            "subtitle": "",
             "linkLabel": "Open VirusTotal URL Scanner",
             "url": "https://www.virustotal.com/gui/home/url",
             "screenshot": "assets/howto/real-phish-virustotal.webp",
@@ -1433,38 +1427,38 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Copy link without opening:",
-                "text": "Right-click (or long-press on mobile) → Copy link address, switch to the URL tab on VirusTotal, and paste it in."
+                "lead": "",
+                "text": "Right-click the link, or press and hold it on a phone, and copy the address. Paste it into the URL tab."
               },
               {
                 "badge": "2",
                 "tone": "red",
-                "lead": "Check vendor detections:",
-                "text": "Even 1–2 phishing flags on a link claiming to be your bank, USPS, or IRS means delete and report it."
+                "lead": "",
+                "text": "If even one or two scanners call it phishing, delete the message. A clean result doesn’t prove the link is safe."
               },
               {
                 "badge": "3",
                 "tone": "amber",
-                "lead": "Keep private data out of scanners:",
-                "text": "Never paste URLs containing personal password-reset tokens or upload sensitive documents to public scanners."
+                "lead": "",
+                "text": "Don’t paste password-reset links or upload private documents. VirusTotal shares what people submit."
               }
             ]
           }
         ]
       }
     ],
-    "tip": "No real bank, carrier, tech-support agent, or government agency will EVER ask you to read back an MFA code, install remote-access software, or pay with gift cards or crypto."
+    "tip": "Your bank, your carrier, and the IRS won’t ask you to read back a login code or pay with gift cards. Anyone who does is a scammer."
   },
   "browser-protection": {
-    "why": "Scammers routinely buy top Google Search ads pointing to fake software downloads and lookalike bank logins. A trusted content blocker plus Enhanced Safe Browsing strips out malicious ads and warns you before malware loads.",
+    "why": "Scammers buy search ads that look like your bank or a free download. If you never see the ad, you can’t click it by mistake.",
     "providers": [
       {
         "id": "chrome",
         "label": "Chrome",
         "sections": [
           {
-            "title": "1. Install uBlock Origin Lite",
-            "subtitle": "Lightweight, Manifest-V3 content blocker by Raymond Hill.",
+            "title": "Install uBlock Origin Lite",
+            "subtitle": "",
             "linkLabel": "Install uBlock Origin Lite",
             "url": "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh",
             "screenshot": "assets/howto/real-brw-ublock-chrome.webp",
@@ -1474,43 +1468,43 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Click Add to Chrome:",
-                "text": "Install the official uBlock Origin Lite extension (verify the developer is Raymond Hill)."
+                "lead": "",
+                "text": "Click Add to Chrome."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Set Filtering Mode to Optimal:",
-                "text": "Click the uBlock Origin Lite toolbar icon and raise filtering from Basic to Optimal (or Complete)."
+                "lead": "",
+                "text": "Click its icon in the toolbar and move the slider to Optimal."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Remove unknown extensions:",
-                "text": "Visit chrome://extensions and remove any coupon, PDF, or toolbar extension you don’t actively recognize."
+                "lead": "",
+                "text": "While you’re at it, open chrome://extensions and remove anything you don’t recognize."
               }
             ]
           },
           {
-            "title": "2. Turn On Enhanced Safe Browsing & HTTPS-First",
-            "subtitle": "Real-time protection against brand-new phishing sites and malicious downloads.",
+            "title": "Turn on Enhanced protection",
+            "subtitle": "To do this, Chrome sends the sites you visit to Google. If you’d rather not share that, leave it on Standard.",
             "linkLabel": "Chrome Safe Browsing Guide",
             "url": "https://support.google.com/chrome/answer/9890866",
             "screenshot": "assets/howto/brw-chrome-safebrowsing.webp",
             "screenshotAlt": "Illustration: Chrome Security settings showing Enhanced protection selected and Always use secure connections ON",
-            "caption": "chrome://settings/security: select Enhanced protection.",
+            "caption": "chrome://settings/security",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Select Enhanced protection:",
-                "text": "Open chrome://settings/security and choose Enhanced protection for real-time phishing checks."
+                "lead": "",
+                "text": "Open chrome://settings/security and pick Enhanced protection."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Enable Always use secure connections:",
-                "text": "Toggle HTTPS-First Mode ON. Never click “Proceed anyway” past a browser certificate warning."
+                "lead": "",
+                "text": "Turn on Always use secure connections. If Chrome ever warns you about a site’s certificate, go back."
               }
             ]
           }
@@ -1521,60 +1515,60 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Firefox",
         "sections": [
           {
-            "title": "1. Install uBlock Origin for Firefox",
-            "subtitle": "Full-strength open-source blocker against malvertising and trackers.",
+            "title": "Install uBlock Origin",
+            "subtitle": "",
             "linkLabel": "Install uBlock Origin (Firefox)",
             "url": "https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/",
             "screenshot": "assets/howto/brw-ublock-firefox.webp",
             "screenshotAlt": "Illustration: Firefox Add-ons page for uBlock Origin highlighting Add to Firefox and Allow in Private Windows",
-            "caption": "addons.mozilla.org: official Recommended uBlock Origin add-on.",
+            "caption": "addons.mozilla.org",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Click + Add to Firefox:",
-                "text": "Install the official Recommended uBlock Origin extension."
+                "lead": "",
+                "text": "Click Add to Firefox. The developer should be Raymond Hill."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Allow in Private Windows:",
-                "text": "Check “Allow this extension to run in Private Windows” on the install confirmation dialog."
+                "lead": "",
+                "text": "When Firefox asks, let it run in private windows too."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Check about:addons:",
-                "text": "Remove extensions you don’t use. Fewer extensions means fewer ways in."
+                "lead": "",
+                "text": "Open about:addons and remove anything you don’t use."
               }
             ]
           },
           {
-            "title": "2. Enable Strict Tracking Protection & HTTPS-Only",
-            "subtitle": "Block cross-site trackers, cryptominers, and unencrypted HTTP connections.",
+            "title": "Turn on Firefox’s stricter settings",
+            "subtitle": "",
             "linkLabel": "Firefox Tracking Protection Guide",
             "url": "https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop",
             "screenshot": "assets/howto/brw-firefox-etp.webp",
             "screenshotAlt": "Illustration: Firefox Privacy & Security showing Strict Enhanced Tracking Protection, Deceptive Content check, and HTTPS-Only Mode",
-            "caption": "about:preferences#privacy: select Strict + HTTPS-Only Mode.",
+            "caption": "about:preferences#privacy",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Choose Strict protection:",
-                "text": "Open Settings → Privacy & Security and select Strict under Enhanced Tracking Protection."
+                "lead": "",
+                "text": "Go to Settings → Privacy & Security and pick Strict. If a site stops working, click the shield next to its address to turn this off for that site."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Keep Deceptive Content checks enabled:",
-                "text": "Confirm “Block dangerous and deceptive content” remains checked."
+                "lead": "",
+                "text": "Leave “Block dangerous and deceptive content” checked."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Enable HTTPS-Only Mode in all windows:",
-                "text": "Scroll to the bottom of Privacy & Security and enable HTTPS-Only Mode."
+                "lead": "",
+                "text": "Scroll down and turn on HTTPS-Only Mode in all windows."
               }
             ]
           }
@@ -1585,8 +1579,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Microsoft Edge",
         "sections": [
           {
-            "title": "1. Install uBlock Origin Lite in Microsoft Edge",
-            "subtitle": "Made by the developer of uBlock Origin. Edge is phasing out the full version.",
+            "title": "Install uBlock Origin Lite",
+            "subtitle": "Edge is dropping support for the full uBlock Origin, so use this version.",
             "linkLabel": "Install uBlock Origin Lite (Edge)",
             "url": "https://microsoftedge.microsoft.com/addons/detail/ublock-origin-lite/cimighlppcgcoapaliogpjjdehbnofhn",
             "extraLinks": [
@@ -1602,26 +1596,26 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Click Get:",
-                "text": "Check that the developer is Raymond Hill (gorhill), then click Get → Add extension."
+                "lead": "",
+                "text": "Click Get, then Add extension. The developer should be Raymond Hill (gorhill)."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Allow it in InPrivate windows:",
-                "text": "Open edge://extensions, click Details under uBlock Origin Lite, and turn on Allow in InPrivate. Remove any extensions you don’t recognize."
+                "lead": "",
+                "text": "Click its icon in the toolbar and move the slider to Optimal."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Set filtering to Optimal:",
-                "text": "Click the uBlock Origin Lite icon and move the slider to Optimal. The full uBlock Origin still has a store page, but it carries a warning that it may be removed soon."
+                "lead": "",
+                "text": "To use it in InPrivate windows, open edge://extensions, click Details, and turn on Allow in InPrivate."
               }
             ]
           },
           {
-            "title": "2. Turn On Strict Tracking Prevention & SmartScreen",
-            "subtitle": "Block trackers, phishing websites, and unsafe downloads in edge://settings/privacy.",
+            "title": "Turn on Edge’s stricter settings",
+            "subtitle": "",
             "linkLabel": "Edge Tracking Prevention Guide",
             "url": "https://support.microsoft.com/en-us/edge/learn-about-tracking-prevention-in-microsoft-edge",
             "extraLinks": [
@@ -1632,43 +1626,43 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/brw-edge-privacy.webp",
             "screenshotAlt": "Illustration: Edge privacy settings with Strict tracking prevention selected and Protect from harmful sites and downloads on",
-            "caption": "edge://settings/privacy. Select Strict, then open Security and check harmful-site protection.",
+            "caption": "edge://settings/privacy",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Choose Strict tracking prevention:",
-                "text": "Open edge://settings/privacy and switch Tracking prevention from Balanced to Strict."
+                "lead": "",
+                "text": "Go to edge://settings/privacy and set tracking prevention to Strict."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Keep “Protect from harmful sites and downloads” on:",
-                "text": "Open Settings → Privacy, search, and services → Security. This switch controls Microsoft Defender SmartScreen."
+                "lead": "",
+                "text": "Under Security, keep “Protect from harmful sites and downloads” on."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Enable Automatic HTTPS:",
-                "text": "Turn ON “Automatically switch to more secure connections with Automatic HTTPS” and keep “Enhance your security on the web” active."
+                "lead": "",
+                "text": "Turn on the setting that automatically switches to secure (HTTPS) connections."
               }
             ]
           }
         ]
       }
     ],
-    "tip": "If you ever see a full-screen fake “Your computer is infected, call Microsoft Support” browser popup, just force-quit the browser (Cmd+Q / Alt+F4). Never call the number."
+    "tip": "If a full-screen warning says your computer is infected, it’s fake. Quit the browser (Cmd+Q on a Mac, Alt+F4 on Windows) and don’t call the number."
   },
   "prune-apps-oauth": {
-    "why": "Every “Sign in with Google/Microsoft” button you clicked years ago may still hold live tokens to read your email, contacts, or cloud files. Removing old OAuth links and limiting phone permissions cuts them off.",
+    "why": "When you click “Sign in with Google” or “Sign in with Microsoft,” some apps also ask to see your email or files. They keep that access until you take it away.",
     "providers": [
       {
         "id": "oauth",
-        "label": "Google & Microsoft OAuth",
+        "label": "Google and Microsoft",
         "sections": [
           {
-            "title": "1. Remove Old Google Third-Party App Connections",
-            "subtitle": "Disconnect old apps that still have Gmail, Drive, or Calendar access.",
+            "title": "Disconnect old apps from Google",
+            "subtitle": "",
             "linkLabel": "Open Google App Connections",
             "url": "https://myaccount.google.com/connections",
             "extraLinks": [
@@ -1679,42 +1673,42 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/oauth-google.webp",
             "screenshotAlt": "Illustration: Google Third-party apps screen showing Delete all connections button on dormant app",
-            "caption": "myaccount.google.com/connections: review and remove unused third-party access.",
+            "caption": "myaccount.google.com/connections",
             "steps": [
               {
                 "badge": "1",
                 "tone": "red",
-                "lead": "Revoke unused or unfamiliar apps:",
-                "text": "Click any app you no longer actively use and choose Delete all connections you have with [App]."
+                "lead": "",
+                "text": "Click any app you don’t use or don’t recognize, then choose Delete all connections."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Prioritize sensitive scopes:",
-                "text": "Filter by “Access to Google Account data” first. Remove anything with Gmail, Contacts, or Drive permissions you don’t strictly need."
+                "lead": "",
+                "text": "Start with the ones under “Access to Google Account data.” Those may be able to see your mail, contacts, or files."
               }
             ]
           },
           {
-            "title": "2. Remove Old Microsoft App Permissions",
-            "subtitle": "Clean up old third-party apps connected to Outlook or OneDrive.",
+            "title": "Disconnect old apps from Microsoft",
+            "subtitle": "",
             "linkLabel": "Open Microsoft App Access",
             "url": "https://account.live.com/consent/Manage",
             "screenshot": "assets/howto/oauth-microsoft.webp",
             "screenshotAlt": "Illustration: Microsoft App Permissions screen highlighting Remove these permissions button",
-            "caption": "account.live.com/consent/Manage: remove old OAuth grants.",
+            "caption": "account.live.com/consent/Manage",
             "steps": [
               {
                 "badge": "1",
                 "tone": "red",
-                "lead": "Remove unused app grants:",
-                "text": "Click Edit on any app you no longer use and select Remove these permissions."
+                "lead": "",
+                "text": "Click Edit next to an app you don’t use and choose Remove these permissions."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Check annually:",
-                "text": "Put a quick yearly reminder on your calendar to clear out new app connections."
+                "lead": "",
+                "text": "Set a reminder to look at both lists once a year."
               }
             ]
           }
@@ -1722,11 +1716,11 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
       },
       {
         "id": "apple",
-        "label": "Apple Privacy & AirDrop",
+        "label": "Apple",
         "sections": [
           {
-            "title": "Tighten iPhone & Mac Location, AirDrop & App Tracking",
-            "subtitle": "Switch apps from “Always” location to “While Using” and lock down AirDrop.",
+            "title": "Limit what iPhone apps can see",
+            "subtitle": "",
             "linkLabel": "Apple Privacy Controls",
             "url": "https://support.apple.com/en-us/102515",
             "extraLinks": [
@@ -1737,25 +1731,25 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/priv-apple.webp",
             "screenshotAlt": "Illustration: iPhone Privacy settings showing Location While Using, AirDrop Contacts Only, and Tracking Off",
-            "caption": "iPhone Settings → Privacy & Security + General → AirDrop.",
+            "caption": "Settings → Privacy & Security, and General → AirDrop",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Trim Location Services:",
-                "text": "Under Privacy & Security → Location Services, change non-navigation apps from “Always” to “While Using” and disable Precise Location for retail/social apps."
+                "lead": "",
+                "text": "Go to Privacy & Security → Location Services. Change apps from Always to While Using unless you have a reason not to. Shopping and social apps don’t need Precise Location."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Lock down AirDrop:",
-                "text": "Open Settings → General → AirDrop and select Contacts Only or Receiving Off."
+                "lead": "",
+                "text": "Go to General → AirDrop and pick Contacts Only."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Disable cross-app Tracking & delete unused apps:",
-                "text": "Turn Privacy & Security → Tracking OFF, and uninstall apps you haven’t opened in months."
+                "lead": "",
+                "text": "Under Privacy & Security → Tracking, turn off Allow Apps to Request to Track. Then delete the apps you haven’t opened in months."
               }
             ]
           }
@@ -1763,52 +1757,52 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
       },
       {
         "id": "android",
-        "label": "Android Permissions",
+        "label": "Android",
         "sections": [
           {
-            "title": "Check Android Location & Permission Manager",
-            "subtitle": "Revoke background location, camera, microphone, and SMS access.",
+            "title": "Limit what Android apps can see",
+            "subtitle": "",
             "linkLabel": "Android Location Guide",
             "url": "https://support.google.com/android/answer/3467281",
             "screenshot": "assets/howto/priv-android.webp",
             "screenshotAlt": "Illustration: Android Location & Permission Manager showing Allow only while using the app and Play Store only tip",
-            "caption": "Android Settings → Location & Security and privacy → Permission manager.",
+            "caption": "Settings → Location, and Permission manager",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Check location permissions:",
-                "text": "Move apps out of “Allowed all the time” to “Allow only while using the app” (or “Don’t allow”)."
+                "lead": "",
+                "text": "Go to Settings → Location → App location permissions. Move anything under “Allowed all the time” to “Allow only while using the app.”"
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Check Permission manager:",
-                "text": "Review Camera, Microphone, SMS, and Contacts access and revoke anything surprising."
+                "lead": "",
+                "text": "Open Permission manager and see which apps can use your camera, microphone, texts, and contacts."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Stick to Google Play & delete unused apps:",
-                "text": "Keep “Install unknown apps” OFF and uninstall apps you no longer use."
+                "lead": "",
+                "text": "Keep “Install unknown apps” off, and delete apps you don’t use."
               }
             ]
           }
         ]
       }
     ],
-    "tip": "Financial aggregators (Plaid, Yodlee, Mint successors) often retain read-only bank access long after you stop using a budgeting app. Revoke unused financial links inside your bank’s “Connected Apps” page too."
+    "tip": "Budgeting apps can hold on to access to your bank too. Look for a “connected apps” page on your bank’s website."
   },
   "social-media-privacy": {
-    "why": "Attackers scrape public social profiles for birthdates, hometowns, family names, and travel dates to guess security questions, target spear-phishing emails, or craft convincing AI voice scams.",
+    "why": "Scammers read profiles before they call or write. Your birthday, your hometown, and your kids’ names all help them sound like someone you know.",
     "providers": [
       {
         "id": "hub",
-        "label": "All Platforms Hub",
+        "label": "Other apps",
         "sections": [
           {
-            "title": "Use the Privacy Settings Directory for Your Other Accounts",
-            "subtitle": "Direct links to privacy controls for phones, social media, and shopping apps.",
+            "title": "Check your other apps",
+            "subtitle": "",
             "linkLabel": "Open Privacy Settings Hub",
             "url": "https://www.staysafeonline.org/articles/manage-your-privacy-settings",
             "screenshot": "assets/howto/real-soc-hub.webp",
@@ -1818,20 +1812,14 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Jump straight to each setting:",
-                "text": "The page links to privacy settings for Google, Microsoft, Facebook, Instagram, TikTok, Snapchat, LinkedIn, WhatsApp, Amazon, and Venmo, and says what to change in each."
+                "lead": "",
+                "text": "This page links to the privacy settings for Google, Microsoft, Facebook, Instagram, TikTok, Snapchat, LinkedIn, WhatsApp, Amazon, and Venmo, and says what to change in each."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Remove personal info & old accounts:",
-                "text": "Hide birthdates, phone numbers, and home addresses, delete old accounts you don’t use, and post vacation photos AFTER you return home."
-              },
-              {
-                "badge": "3",
-                "tone": "green",
-                "lead": "Isolate shared logins:",
-                "text": "Never reuse a personal email or banking password on shared household streaming accounts."
+                "lead": "",
+                "text": "Hide your birthday, phone number, and address, and close accounts you don’t use."
               }
             ]
           }
@@ -1842,31 +1830,31 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Facebook",
         "sections": [
           {
-            "title": "Run the 5-Minute Facebook Privacy Checkup",
-            "subtitle": "Restrict profile details, past posts, and search-engine indexing.",
+            "title": "Run Facebook’s Privacy Checkup",
+            "subtitle": "",
             "linkLabel": "Open Facebook Privacy Checkup",
             "url": "https://www.facebook.com/privacy/checkup/",
             "screenshot": "assets/howto/soc-facebook.webp",
             "screenshotAlt": "Illustration: Facebook Privacy Checkup showing Friends/Only me settings, disabling search engine lookup, and removing old apps",
-            "caption": "facebook.com/privacy/checkup/: step through all three privacy tiles.",
+            "caption": "facebook.com/privacy/checkup/",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Who can see what you share:",
-                "text": "Set Email, Phone, and Birthday to Only me, Default Post Audience to Friends, and click Limit Past Posts."
+                "lead": "",
+                "text": "Set your email, phone, and birthday to Only me, and your posts to Friends. Click Limit Past Posts to cover the old ones."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "How people can find you:",
-                "text": "Turn OFF “Allow search engines outside of Facebook to link to your profile” and restrict phone/email lookup."
+                "lead": "",
+                "text": "Stop search engines from linking to your profile, and limit who can look you up by phone or email."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Your data settings:",
-                "text": "Remove old third-party apps and games you signed into via Facebook Login."
+                "lead": "",
+                "text": "Remove old apps and games you signed in to with Facebook."
               }
             ]
           }
@@ -1877,8 +1865,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "LinkedIn",
         "sections": [
           {
-            "title": "Tighten LinkedIn Visibility & Data Privacy",
-            "subtitle": "Keep your email and org chart out of spear-phishing scrapers.",
+            "title": "Change your LinkedIn settings",
+            "subtitle": "",
             "linkLabel": "Open LinkedIn Email Visibility",
             "url": "https://www.linkedin.com/mypreferences/d/settings/email-address-visibility",
             "extraLinks": [
@@ -1893,25 +1881,25 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/soc-linkedin.webp",
             "screenshotAlt": "Illustration: LinkedIn Privacy settings showing Email visibility Only me, hiding Connections list, and AI data opt-out",
-            "caption": "linkedin.com/mypreferences/d/settings/email-address-visibility: direct Visibility & GenAI controls.",
+            "caption": "linkedin.com/mypreferences/d/settings/email-address-visibility",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Hide your email address:",
-                "text": "Under Visibility → Who can see or download your email address, choose Only visible to me."
+                "lead": "",
+                "text": "Set who can see your email address to Only visible to me."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Hide your Connections list:",
-                "text": "Restrict “Who can see your connections” to Only you so scammers can’t map your coworkers."
+                "lead": "",
+                "text": "Set your connections list to Only you. Scammers use it to work out who your coworkers are."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Review Data privacy toggles:",
-                "text": "Opt out of third-party research, ad profiling, and Generative AI training if preferred."
+                "lead": "",
+                "text": "Under Data privacy, turn off anything you don’t want, including the use of your data to train AI."
               }
             ]
           }
@@ -1922,8 +1910,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "Instagram",
         "sections": [
           {
-            "title": "Lock Down Instagram Account Privacy & Tags",
-            "subtitle": "Set your account to Private, require tag approval, and verify app-based 2FA.",
+            "title": "Make Instagram private",
+            "subtitle": "",
             "linkLabel": "Open Instagram Account Privacy",
             "url": "https://www.instagram.com/accounts/who_can_see_your_content/",
             "extraLinks": [
@@ -1934,43 +1922,43 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/soc-instagram.webp",
             "screenshotAlt": "Illustration: Instagram Settings showing Private account ON, Manually approve tags ON, and app-based 2FA",
-            "caption": "instagram.com/accounts/who_can_see_your_content/ & accountscenter.instagram.com/password_and_security/.",
+            "caption": "instagram.com/accounts/who_can_see_your_content/",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Switch Account privacy to Private:",
-                "text": "Requires your approval before strangers can view posts, stories, or tagged locations."
+                "lead": "",
+                "text": "Turn on Private account. New people will have to ask before they can see your posts."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Turn ON Manually approve tags:",
-                "text": "Stops spam accounts from tagging you in public scam posts."
+                "lead": "",
+                "text": "Turn on Manually approve tags, so strangers can’t tag you in scam posts."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Use App-based 2FA:",
-                "text": "Under Accounts Center → Password and security → Two-factor authentication, pick Authentication app instead of SMS."
+                "lead": "",
+                "text": "Go to Accounts Center → Password and security → Two-factor authentication and pick an authentication app."
               }
             ]
           }
         ]
       }
     ],
-    "tip": "Check Venmo too. Its transactions are public by default. Open Venmo → Settings → Privacy → set Default Privacy Settings to Private and change Past Transactions to Private."
+    "tip": "Venmo payments are public unless you change that. In Venmo, go to Settings → Privacy, choose Private, and change past transactions too."
   },
   "breach-check": {
-    "why": "Automated credential-stuffing bots continuously test leaked email/password pairs from old breaches against banks, airlines, and shopping sites. Scanning once and enabling breach alerts lets you change exposed passwords before bots reach them.",
+    "why": "Thieves use software to try leaked passwords at banks, airlines, and stores. If you find out yours leaked, you can change it before it gets used.",
     "providers": [
       {
         "id": "hibp",
         "label": "Have I Been Pwned",
         "sections": [
           {
-            "title": "Scan Your Emails & Enable Free Breach Alerts",
-            "subtitle": "Check every personal email address against verified public data breaches.",
+            "title": "Look up your email address",
+            "subtitle": "",
             "linkLabel": "Open Have I Been Pwned",
             "url": "https://haveibeenpwned.com/",
             "extraLinks": [
@@ -1986,20 +1974,20 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Search every email you use:",
-                "text": "Enter your main and backup email addresses and click Check."
+                "lead": "",
+                "text": "Type in an email address you use and click Check. Do this for each one you have."
               },
               {
                 "badge": "2",
                 "tone": "blue",
-                "lead": "Sign up for Notify Me:",
-                "text": "Click Notify Me at the top of the page to get a free email if your address shows up in a future breach."
+                "lead": "",
+                "text": "Click Notify Me to get an email if your address turns up in a later breach."
               },
               {
                 "badge": "3",
                 "tone": "red",
-                "lead": "Change exposed and reused passwords:",
-                "text": "Change your password on any breached service, and anywhere else you used the same one."
+                "lead": "",
+                "text": "If a site on the list had your password, change it there and anywhere else you used it."
               }
             ]
           }
@@ -2007,34 +1995,34 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
       },
       {
         "id": "google",
-        "label": "Google Checkup",
+        "label": "Google",
         "sections": [
           {
-            "title": "Run Google Password Checkup",
-            "subtitle": "Automatically flags compromised, reused, and weak logins saved in Chrome/Google.",
+            "title": "Check passwords saved in Google",
+            "subtitle": "",
             "linkLabel": "Open Google Password Checkup",
             "url": "https://passwords.google.com/checkup/start",
             "screenshot": "assets/howto/breach-google.webp",
             "screenshotAlt": "Illustration: Google Password Checkup highlighting Compromised passwords Change password button and Reused passwords",
-            "caption": "passwords.google.com/checkup/start: prioritize Compromised passwords first.",
+            "caption": "passwords.google.com/checkup/start",
             "steps": [
               {
                 "badge": "1",
                 "tone": "red",
-                "lead": "Fix Compromised passwords immediately:",
-                "text": "Click Change password next to any compromised login and replace it with a newly generated unique password."
+                "lead": "",
+                "text": "Fix anything marked compromised first. Click Change password."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Eliminate Reused passwords:",
-                "text": "Work through financial, email, and shopping duplicates first."
+                "lead": "",
+                "text": "Next, do the reused ones, starting with banks and email."
               },
               {
                 "badge": "3",
                 "tone": "blue",
-                "lead": "Upgrade Weak passwords:",
-                "text": "Replace short or dictionary passwords with 16+ character generated passwords."
+                "lead": "",
+                "text": "Then replace the weak ones, and let your password manager make up the new ones."
               }
             ]
           }
@@ -2042,75 +2030,75 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
       },
       {
         "id": "apple",
-        "label": "Apple Passwords",
+        "label": "Apple",
         "sections": [
           {
-            "title": "Review Apple Passwords Security Recommendations",
-            "subtitle": "Built-in leak monitoring across iPhone, iPad, and Mac.",
+            "title": "Check passwords saved on your iPhone",
+            "subtitle": "",
             "linkLabel": "Apple Passwords Guide",
             "url": "https://support.apple.com/guide/iphone/automatically-fill-in-strong-passwords-iphf9219d8c9/ios",
             "screenshot": "assets/howto/breach-apple.webp",
             "screenshotAlt": "Illustration: Apple Passwords Security Recommendations showing data leak alert, Change Password button, and Detect Compromised Passwords ON",
-            "caption": "Passwords app → Security: change leaked and reused passwords.",
+            "caption": "Passwords app → Security",
             "steps": [
               {
                 "badge": "1",
                 "tone": "red",
-                "lead": "Resolve High-Priority data leaks:",
-                "text": "Open the Passwords app → Security and tap Change Password on Website for every leaked login."
+                "lead": "",
+                "text": "Open the Passwords app and go to Security. If something is marked as a data leak, tap Change Password on Website."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Clear Reused Password warnings:",
-                "text": "Ensure no critical account shares a password with any other website."
+                "lead": "",
+                "text": "Then work through the reused passwords."
               },
               {
                 "badge": "3",
                 "tone": "green",
-                "lead": "Keep Detect Compromised Passwords ON:",
-                "text": "Continuously checks saved logins privately against known breaches."
+                "lead": "",
+                "text": "Leave Detect Compromised Passwords on so it keeps checking."
               }
             ]
           }
         ]
       }
     ],
-    "tip": "If you use Bitwarden or 1Password, run their built-in Watchtower / Vault Health report too. It lists leaked, reused, and weak passwords in one place."
+    "tip": "Your password manager can check everything you’ve saved. Look for Watchtower in 1Password or Reports in Bitwarden. Some Bitwarden reports need a paid plan."
   },
   "harden-home-wifi": {
-    "why": "Your home router sits in front of every phone, laptop, and smart-home gadget you own. Changing default admin logins, isolating IoT devices, and setting malware-blocking DNS protects your whole household automatically.",
+    "why": "Everything in your house goes online through the router, and it’s easy to set one up and never look at it again.",
     "providers": [
       {
         "id": "router",
-        "label": "Router Settings",
+        "label": "Router",
         "sections": [
           {
-            "title": "Lock Down Your Home Router Admin & Wi-Fi Settings",
-            "subtitle": "Make 3 quick changes in your router’s admin app or web console.",
+            "title": "Change your router’s settings",
+            "subtitle": "Use the app that came with it, or the web address printed on the router.",
             "linkLabel": "Open CISA Home Network Security",
             "url": "https://www.cisa.gov/news-events/news/home-network-security",
             "screenshot": "assets/howto/wifi-router.webp",
             "screenshotAlt": "Illustration: Home Router admin panel showing WPA3 + firmware auto-update, Guest/IoT isolation ON, and Remote Management/WPS/UPnP OFF",
-            "caption": "Router admin app (eero / Nest / Orbi / Asus) or web console (usually 192.168.1.1).",
+            "caption": "Your router’s app or web page",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Change default logins, use WPA3 & auto-update:",
-                "text": "Replace the factory router admin password and Wi-Fi passphrase, select WPA3-Personal (or WPA2/WPA3), and turn ON Automatic Firmware Updates."
+                "lead": "",
+                "text": "Change the admin password and the Wi-Fi password. Pick WPA3 if you see it, and turn on automatic updates."
               },
               {
                 "badge": "2",
                 "tone": "amber",
-                "lead": "Isolate Guest & IoT gadgets:",
-                "text": "Enable a separate Guest / IoT Wi-Fi network for smart TVs, cameras, plugs, and visitors so a compromised gadget cannot reach your laptops."
+                "lead": "",
+                "text": "Set up a guest network for visitors, TVs, cameras, and smart plugs."
               },
               {
                 "badge": "3",
                 "tone": "red",
-                "lead": "Turn OFF Remote Management, WPS & UPnP:",
-                "text": "Disables internet-facing admin exposure and insecure auto-port-forwarding."
+                "lead": "",
+                "text": "Turn off remote management, WPS, and UPnP. Some games need UPnP, so turn it back on if something stops working."
               }
             ]
           }
@@ -2118,11 +2106,11 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
       },
       {
         "id": "public-dns",
-        "label": "Quad9 / Cloudflare DNS",
+        "label": "Quad9 or Cloudflare",
         "sections": [
           {
-            "title": "Set Free Malware-Blocking DNS on Your Router",
-            "subtitle": "Blocks known phishing and malware domains across every device on your Wi-Fi.",
+            "title": "Use a DNS that blocks bad sites",
+            "subtitle": "Pick one and enter it in your router’s internet settings.",
             "linkLabel": "Open Quad9 DNS Addresses",
             "url": "https://quad9.net/service/service-addresses-and-features/",
             "extraLinks": [
@@ -2137,25 +2125,25 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
             ],
             "screenshot": "assets/howto/wifi-dns-public.webp",
             "screenshotAlt": "Illustration: Router WAN DNS settings showing Quad9 9.9.9.9 / 149.112.112.112 and Cloudflare Malware Block 1.1.1.2 / 1.0.0.2",
-            "caption": "Router WAN / Internet Settings → Custom DNS Servers.",
+            "caption": "Your router’s internet (WAN) settings",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Option A, Quad9 (Malware & Phishing Blocking):",
-                "text": "Set Primary DNS to 9.9.9.9 and Secondary DNS to 149.112.112.112 (non-profit, no personal IP logging)."
+                "lead": "Quad9:",
+                "text": "Set the primary DNS to 9.9.9.9 and the secondary to 149.112.112.112."
               },
               {
                 "badge": "2",
                 "tone": "blue",
-                "lead": "Option B, Cloudflare Malware Block:",
-                "text": "Set Primary DNS to 1.1.1.2 and Secondary DNS to 1.0.0.2 (or 1.1.1.3 / 1.0.0.3 to also filter adult content for kids)."
+                "lead": "Cloudflare:",
+                "text": "Use 1.1.1.2 and 1.0.0.2. To block adult sites too, use 1.1.1.3 and 1.0.0.3."
               },
               {
                 "badge": "3",
                 "tone": "amber",
-                "lead": "Save & Apply:",
-                "text": "Every phone, laptop, smart TV, and guest device on your Wi-Fi immediately inherits network-wide threat blocking."
+                "lead": "",
+                "text": "Save it, then open a few websites to make sure everything still works."
               }
             ]
           }
@@ -2163,34 +2151,34 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
       },
       {
         "id": "nextdns",
-        "label": "NextDNS (Advanced)",
+        "label": "NextDNS",
         "sections": [
           {
-            "title": "Deploy Customizable Encrypted DNS With NextDNS",
-            "subtitle": "Adds newly-registered-domain blocking, tracker filters, and mobile profiles away from home.",
+            "title": "Use NextDNS",
+            "subtitle": "This takes more setup, but you choose what gets blocked. It’s free up to 300,000 lookups a month.",
             "linkLabel": "Open NextDNS Dashboard",
             "url": "https://my.nextdns.io/",
             "screenshot": "assets/howto/wifi-nextdns.webp",
             "screenshotAlt": "Illustration: NextDNS dashboard highlighting Security Threat Feeds ON, Privacy Blocklists, and iPhone/Android/Router setup profiles",
-            "caption": "my.nextdns.io: free tier covers up to 300,000 queries/month.",
+            "caption": "my.nextdns.io",
             "steps": [
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Enable Security Threat Feeds:",
-                "text": "In the Security tab, keep Threat Intelligence Feeds, Google Safe Browsing, and Newly Registered Domains (NRDs) ON."
+                "lead": "",
+                "text": "In the Security tab, turn on Threat Intelligence Feeds, Google Safe Browsing, and Newly Registered Domains."
               },
               {
                 "badge": "2",
                 "tone": "blue",
-                "lead": "Add a Privacy Blocklist:",
-                "text": "In the Privacy tab, add OISD or NextDNS Ads & Trackers to block smart-TV and in-app telemetry."
+                "lead": "",
+                "text": "In the Privacy tab, add a blocklist such as OISD or NextDNS Ads & Trackers."
               },
               {
                 "badge": "3",
                 "tone": "amber",
-                "lead": "Install on Router & Phones:",
-                "text": "Follow the Setup tab to enable encrypted DoH/DoT on your router and install the Apple/Android profile so your phone stays protected on hotel and coffee-shop Wi-Fi too."
+                "lead": "",
+                "text": "The Setup tab shows how to add it to your router and your phone. On your phone, it works away from home too."
               }
             ]
           }
@@ -2201,8 +2189,8 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
         "label": "AdGuard DNS",
         "sections": [
           {
-            "title": "Block Ads, Trackers & Phishing With AdGuard DNS",
-            "subtitle": "Use free plug-and-play public DNS IPs on your router, or a free customizable Private AdGuard DNS dashboard.",
+            "title": "Use AdGuard DNS",
+            "subtitle": "This blocks ads as well as scam sites.",
             "linkLabel": "Open AdGuard Public DNS",
             "url": "https://adguard-dns.io/en/public-dns.html",
             "extraLinks": [
@@ -2218,26 +2206,32 @@ window.__PCC_GUIDES__ = Object.assign(window.__PCC_GUIDES__ || {}, {
               {
                 "badge": "1",
                 "tone": "green",
-                "lead": "Option A, Free Public AdGuard DNS (No Account):",
-                "text": "In your router’s WAN/Internet DNS settings, enter Primary 94.140.14.14 and Secondary 94.140.15.15 to block ads, trackers, and phishing across every Wi-Fi device (or 94.140.14.15 / 94.140.15.16 for Family Protection with Safe Search & adult blocking)."
+                "lead": "",
+                "text": "Open Routers on this page and follow the steps. The addresses are 94.140.14.14 and 94.140.15.15."
               },
               {
                 "badge": "2",
                 "tone": "blue",
-                "lead": "Option B, Private AdGuard DNS Dashboard:",
-                "text": "Create a free account on adguard-dns.io/en/dashboard/ to customize blocklists (AdGuard + OISD), inspect the real-time Query Log, unblock false positives in 1 click, and apply per-device parental rules."
+                "lead": "",
+                "text": "To block adult sites too, use 94.140.14.15 and 94.140.15.16 instead."
               },
               {
                 "badge": "3",
                 "tone": "amber",
-                "lead": "Enable Encrypted DoH / DoT on Router & Phones:",
-                "text": "Use DoH (https://dns.adguard-dns.com/dns-query) or DoT (tls://dns.adguard-dns.com), or download the Private AdGuard DNS Apple/Android profile so phones stay protected away from home."
+                "lead": "",
+                "text": "If you want to see what’s being blocked or make exceptions, create an account on the Private DNS Dashboard. The free plan covers 300,000 lookups a month."
+              },
+              {
+                "badge": "4",
+                "tone": "blue",
+                "lead": "",
+                "text": "If your router or phone supports encrypted DNS, use https://dns.adguard-dns.com/dns-query (DoH) or tls://dns.adguard-dns.com (DoT)."
               }
             ]
           }
         ]
       }
     ],
-    "tip": "If your router is more than 5–6 years old and no longer gets firmware security updates, replacing it with a modern auto-updating mesh router (e.g., eero, Nest Wi-Fi, UniFi, or Asus) is one of the best home security upgrades you can make."
+    "tip": "If your router is too old to get updates, replace it with one that updates itself."
   }
 });
